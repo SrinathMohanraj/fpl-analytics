@@ -73,3 +73,11 @@ relationship 040c6a60-abf6-5ab0-8d6f-06ec34246257
 relationship 65f2c79b-13f2-5b2d-af71-6c991096bc44
 	fromColumn: fact_captain_backtest.gameweek
 	toColumn: dim_gameweek.gameweek
+
+relationship 5216bde6-bea4-5b24-8165-3842cfff3a7f
+	fromColumn: fact_top10k_ownership.player_id
+	toColumn: dim_player.player_id
+
+relationship b25d4ec4-6d90-5875-96be-d3dfee4cf68f
+	fromColumn: fact_top10k_ownership.gameweek
+	toColumn: dim_gameweek.gameweek

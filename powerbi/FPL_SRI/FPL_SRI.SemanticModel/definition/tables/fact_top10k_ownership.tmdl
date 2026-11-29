@@ -1,0 +1,190 @@
+table fact_top10k_ownership
+	lineageTag: bcf885a4-306f-5bb9-a8c7-8e26b846d900
+
+	column gameweek
+		dataType: int64
+		formatString: 0
+		lineageTag: c749b069-f663-5d41-afad-da346f98a556
+		summarizeBy: none
+		sourceColumn: gameweek
+
+		annotation SummarizationSetBy = Automatic
+
+	column player_id
+		dataType: int64
+		formatString: 0
+		lineageTag: b1a63b85-c97c-59a3-ba5c-a18a488e956a
+		summarizeBy: none
+		sourceColumn: player_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column web_name
+		dataType: string
+		lineageTag: 0deeadda-fa5c-58bf-87f6-b4faac8ea5d5
+		summarizeBy: none
+		sourceColumn: web_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: c85b3849-28c5-54c8-9713-2104fbf2a261
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column position
+		dataType: string
+		lineageTag: 0470a977-62d7-5344-833a-068912197fba
+		summarizeBy: none
+		sourceColumn: position
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_m
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1ac87d31-f665-5bb6-a168-8aa11dfc32a2
+		summarizeBy: none
+		sourceColumn: price_m
+
+		annotation SummarizationSetBy = Automatic
+
+	column sample_size
+		dataType: int64
+		formatString: 0
+		lineageTag: 3809c9d3-61d0-555b-99f1-3a0ecd698e33
+		summarizeBy: none
+		sourceColumn: sample_size
+
+		annotation SummarizationSetBy = Automatic
+
+	column owners
+		dataType: int64
+		formatString: 0
+		lineageTag: 14d5c3b2-ae35-5dea-b226-2ce2751120c4
+		summarizeBy: none
+		sourceColumn: owners
+
+		annotation SummarizationSetBy = Automatic
+
+	column ownership
+		dataType: double
+		formatString: 0%
+		lineageTag: d61391d1-5c5b-5a5c-b6d7-3ce36ad9c115
+		summarizeBy: none
+		sourceColumn: ownership
+
+		annotation SummarizationSetBy = Automatic
+
+	column effective_ownership
+		dataType: double
+		formatString: 0%
+		lineageTag: 9ad1314c-56f1-5335-ba80-a6b3762cbf34
+		summarizeBy: none
+		sourceColumn: effective_ownership
+
+		annotation SummarizationSetBy = Automatic
+
+	column captain_share
+		dataType: double
+		formatString: 0%
+		lineageTag: af894a29-c057-55e2-b4dc-1122cf610068
+		summarizeBy: none
+		sourceColumn: captain_share
+
+		annotation SummarizationSetBy = Automatic
+
+	column transfers_in
+		dataType: int64
+		formatString: 0
+		lineageTag: c2844b26-17cc-56b7-ad72-eba0e316278f
+		summarizeBy: none
+		sourceColumn: transfers_in
+
+		annotation SummarizationSetBy = Automatic
+
+	column transfers_out
+		dataType: int64
+		formatString: 0
+		lineageTag: fa99bc9f-4125-5cfe-88cd-b314f4845056
+		summarizeBy: none
+		sourceColumn: transfers_out
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_transfers
+		dataType: int64
+		formatString: 0
+		lineageTag: 19722a90-fb56-5cae-8f77-c473ee29c1c1
+		summarizeBy: none
+		sourceColumn: net_transfers
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_transfers_share
+		dataType: double
+		formatString: 0%
+		lineageTag: e46462fa-3db0-54ef-97f4-6ebecca2fc60
+		summarizeBy: none
+		sourceColumn: net_transfers_share
+
+		annotation SummarizationSetBy = Automatic
+
+	column overall_ownership
+		dataType: double
+		formatString: 0%
+		lineageTag: edf04dc5-7944-518c-a545-b3741f8473ca
+		summarizeBy: none
+		sourceColumn: overall_ownership
+
+		annotation SummarizationSetBy = Automatic
+
+	column i_own
+		dataType: boolean
+		lineageTag: 6b7cf229-b8f6-540a-af0d-26f240b5c087
+		summarizeBy: none
+		sourceColumn: i_own
+
+		annotation SummarizationSetBy = Automatic
+
+	column my_multiplier
+		dataType: int64
+		formatString: 0
+		lineageTag: 0fbc2e74-22bf-5a36-92fe-dbc9d6bb7f7c
+		summarizeBy: none
+		sourceColumn: my_multiplier
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_top10k_ownership = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "fact_top10k_ownership.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"gameweek", Int64.Type},
+				        {"player_id", Int64.Type},
+				        {"web_name", type text},
+				        {"team", type text},
+				        {"position", type text},
+				        {"price_m", type number},
+				        {"sample_size", Int64.Type},
+				        {"owners", Int64.Type},
+				        {"ownership", type number},
+				        {"effective_ownership", type number},
+				        {"captain_share", type number},
+				        {"transfers_in", Int64.Type},
+				        {"transfers_out", Int64.Type},
+				        {"net_transfers", Int64.Type},
+				        {"net_transfers_share", type number},
+				        {"overall_ownership", type number},
+				        {"i_own", type logical},
+				        {"my_multiplier", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
