@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:30:28.414658+00:00",
+  "generated_at": "2026-11-29T16:37:33.000883+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 12,
@@ -435,6 +435,16 @@
       "value_score": 0.975
     },
     {
+      "web_name": "Konsa",
+      "team_name": "Arsenal",
+      "position": "DEF",
+      "price_m": 4.9,
+      "total_points": 59,
+      "form": 5.0,
+      "points_per_million": 12.04,
+      "value_score": 0.975
+    },
+    {
       "web_name": "Tzolakis",
       "team_name": "Hull City",
       "position": "GKP",
@@ -453,16 +463,6 @@
       "form": 5.2,
       "points_per_million": 10.89,
       "value_score": 0.973
-    },
-    {
-      "web_name": "Konsa",
-      "team_name": "Arsenal",
-      "position": "DEF",
-      "price_m": 4.9,
-      "total_points": 58,
-      "form": 4.8,
-      "points_per_million": 11.84,
-      "value_score": 0.971
     }
   ],
   "value_picks_by_position": {
@@ -600,6 +600,16 @@
         "value_score": 0.982
       },
       {
+        "web_name": "Konsa",
+        "team_name": "Arsenal",
+        "position": "DEF",
+        "price_m": 4.9,
+        "total_points": 59,
+        "form": 5.0,
+        "points_per_million": 12.04,
+        "value_score": 0.975
+      },
+      {
         "web_name": "Hill",
         "team_name": "Bournemouth",
         "position": "DEF",
@@ -618,16 +628,6 @@
         "form": 5.2,
         "points_per_million": 10.89,
         "value_score": 0.973
-      },
-      {
-        "web_name": "Konsa",
-        "team_name": "Arsenal",
-        "position": "DEF",
-        "price_m": 4.9,
-        "total_points": 58,
-        "form": 4.8,
-        "points_per_million": 11.84,
-        "value_score": 0.971
       }
     ],
     "MID": [
@@ -669,7 +669,7 @@
         "total_points": 50,
         "form": 5.0,
         "points_per_million": 10.0,
-        "value_score": 0.955
+        "value_score": 0.954
       },
       {
         "web_name": "Gomez",
@@ -709,7 +709,7 @@
         "total_points": 60,
         "form": 5.0,
         "points_per_million": 10.0,
-        "value_score": 0.942
+        "value_score": 0.941
       }
     ],
     "FWD": [
@@ -771,7 +771,7 @@
         "total_points": 35,
         "form": 5.0,
         "points_per_million": 6.6,
-        "value_score": 0.87
+        "value_score": 0.869
       },
       {
         "web_name": "Strand Larsen",
@@ -781,7 +781,7 @@
         "total_points": 39,
         "form": 4.5,
         "points_per_million": 6.61,
-        "value_score": 0.853
+        "value_score": 0.851
       },
       {
         "web_name": "Muniz",
@@ -815,15 +815,6 @@
       "selected_by_percent": 4.0
     },
     {
-      "web_name": "Alysson",
-      "team_name": "Aston Villa",
-      "position": "MID",
-      "price_m": 4.9,
-      "total_points": 38,
-      "form": 7.0,
-      "selected_by_percent": 0.9
-    },
-    {
       "web_name": "Hill",
       "team_name": "Bournemouth",
       "position": "DEF",
@@ -833,13 +824,13 @@
       "selected_by_percent": 5.5
     },
     {
-      "web_name": "Van den Berg",
-      "team_name": "Brentford",
-      "position": "DEF",
+      "web_name": "Alysson",
+      "team_name": "Aston Villa",
+      "position": "MID",
       "price_m": 4.9,
-      "total_points": 27,
-      "form": 6.0,
-      "selected_by_percent": 0.2
+      "total_points": 38,
+      "form": 7.0,
+      "selected_by_percent": 0.9
     },
     {
       "web_name": "O.Dango",
@@ -851,22 +842,13 @@
       "selected_by_percent": 0.5
     },
     {
-      "web_name": "Okafor",
-      "team_name": "Leeds",
-      "position": "MID",
-      "price_m": 5.8,
-      "total_points": 46,
-      "form": 5.8,
-      "selected_by_percent": 2.5
-    },
-    {
-      "web_name": "Longstaff",
-      "team_name": "Leeds",
-      "position": "MID",
-      "price_m": 4.8,
+      "web_name": "Van den Berg",
+      "team_name": "Brentford",
+      "position": "DEF",
+      "price_m": 4.9,
       "total_points": 27,
-      "form": 5.8,
-      "selected_by_percent": 0.1
+      "form": 6.0,
+      "selected_by_percent": 0.2
     },
     {
       "web_name": "Lewis-Potter",
@@ -878,13 +860,31 @@
       "selected_by_percent": 2.2
     },
     {
-      "web_name": "E.Le F\u00e9e",
-      "team_name": "Sunderland",
-      "position": "MID",
-      "price_m": 5.7,
-      "total_points": 50,
+      "web_name": "Silva",
+      "team_name": "Bournemouth",
+      "position": "DEF",
+      "price_m": 5.1,
+      "total_points": 52,
       "form": 5.8,
-      "selected_by_percent": 3.1
+      "selected_by_percent": 4.4
+    },
+    {
+      "web_name": "Longstaff",
+      "team_name": "Leeds",
+      "position": "MID",
+      "price_m": 4.8,
+      "total_points": 27,
+      "form": 5.8,
+      "selected_by_percent": 0.1
+    },
+    {
+      "web_name": "Rudoni",
+      "team_name": "Coventry City",
+      "position": "MID",
+      "price_m": 5.0,
+      "total_points": 51,
+      "form": 5.8,
+      "selected_by_percent": 2.1
     }
   ],
   "injury_watch": [
@@ -895,6 +895,14 @@
       "price_m": 9.4,
       "status": "i",
       "chance_of_playing_next_round": 0.0
+    },
+    {
+      "web_name": "Rice",
+      "team_name": "Arsenal",
+      "position": "MID",
+      "price_m": 7.5,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Martinelli",
@@ -1033,6 +1041,14 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Kluivert",
+      "team_name": "Bournemouth",
+      "position": "MID",
+      "price_m": 5.9,
+      "status": "s",
+      "chance_of_playing_next_round": 0.0
+    },
+    {
       "web_name": "Gannon-Doak",
       "team_name": "Bournemouth",
       "position": "MID",
@@ -1150,14 +1166,6 @@
       "position": "DEF",
       "price_m": 4.5,
       "status": "u",
-      "chance_of_playing_next_round": 0.0
-    },
-    {
-      "web_name": "Costinha",
-      "team_name": "Brighton",
-      "position": "DEF",
-      "price_m": 4.5,
-      "status": "s",
       "chance_of_playing_next_round": 0.0
     },
     {
@@ -1449,6 +1457,14 @@
       "chance_of_playing_next_round": 75.0
     },
     {
+      "web_name": "Disasi",
+      "team_name": "Crystal Palace",
+      "position": "DEF",
+      "price_m": 4.4,
+      "status": "n",
+      "chance_of_playing_next_round": 0.0
+    },
+    {
       "web_name": "Sosa",
       "team_name": "Crystal Palace",
       "position": "DEF",
@@ -1470,14 +1486,6 @@
       "position": "MID",
       "price_m": 6.2,
       "status": "i",
-      "chance_of_playing_next_round": 0.0
-    },
-    {
-      "web_name": "Yeremy",
-      "team_name": "Crystal Palace",
-      "position": "MID",
-      "price_m": 5.5,
-      "status": "s",
       "chance_of_playing_next_round": 0.0
     },
     {
@@ -1518,14 +1526,6 @@
       "position": "DEF",
       "price_m": 4.5,
       "status": "u",
-      "chance_of_playing_next_round": 0.0
-    },
-    {
-      "web_name": "Mateta",
-      "team_name": "Crystal Palace",
-      "position": "FWD",
-      "price_m": 6.3,
-      "status": "s",
       "chance_of_playing_next_round": 0.0
     },
     {
@@ -2345,14 +2345,6 @@
       "chance_of_playing_next_round": 0.0
     },
     {
-      "web_name": "Danso",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 5.0,
-      "status": "n",
-      "chance_of_playing_next_round": 0.0
-    },
-    {
       "web_name": "Patterson",
       "team_name": "Sunderland",
       "position": "GKP",
@@ -2718,14 +2710,14 @@
         "position": "FWD",
         "on_bench": false,
         "fixtures": "LEE (H) FDR 3",
-        "expected_points": 3.31,
-        "form": 1.5,
-        "season_ppg": 6.55,
+        "expected_points": 3.23,
+        "form": 1.75,
+        "season_ppg": 6.08,
         "threat": 2.11,
-        "minutes_security": 0.75,
+        "minutes_security": 0.76,
         "fixture_factor": 1.05,
         "availability": 1.0,
-        "reason": "6.5 pts/game this season, 1.5 in last 4; average fixture; xGI 0.54/GW"
+        "reason": "6.1 pts/game this season, 1.8 in last 4; average fixture; xGI 0.54/GW"
       },
       {
         "gameweek": 13,
@@ -2752,14 +2744,14 @@
         "position": "DEF",
         "on_bench": true,
         "fixtures": "BRE (A) FDR 4",
-        "expected_points": 2.47,
-        "form": 4.75,
-        "season_ppg": 5.8,
+        "expected_points": 2.4,
+        "form": 5.0,
+        "season_ppg": 5.36,
         "threat": 0.06,
-        "minutes_security": 0.75,
+        "minutes_security": 0.76,
         "fixture_factor": 0.85,
         "availability": 1.0,
-        "reason": "5.8 pts/game this season, 4.8 in last 4; tough fixture"
+        "reason": "5.4 pts/game this season, 5.0 in last 4; tough fixture"
       },
       {
         "gameweek": 13,
@@ -2769,14 +2761,14 @@
         "position": "DEF",
         "on_bench": false,
         "fixtures": "BRE (A) FDR 4",
-        "expected_points": 1.94,
-        "form": 3.25,
-        "season_ppg": 5.27,
+        "expected_points": 1.91,
+        "form": 3.5,
+        "season_ppg": 4.92,
         "threat": 0.1,
-        "minutes_security": 0.69,
+        "minutes_security": 0.7,
         "fixture_factor": 0.85,
         "availability": 1.0,
-        "reason": "5.3 pts/game this season, 3.2 in last 4; tough fixture; minutes at risk"
+        "reason": "4.9 pts/game this season, 3.5 in last 4; tough fixture"
       },
       {
         "gameweek": 13,
