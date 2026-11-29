@@ -135,6 +135,8 @@ def fetch_top_sample(gameweek: int, my_rank: int | None) -> dict:
     ids = [m["entry"] for m in managers]
     picks = _parallel(lambda e: fetch.get_entry_picks(e, gameweek), ids)
     transfers = _parallel(fetch.get_entry_transfers, ids)
+    # history = free transfers, bank and chips used, for the planner (plans.py)
+    histories = _parallel(fetch.get_entry_history, ids)
 
     # two table pages either side of my rank, to read how many ranks a point is worth
     around = {}
@@ -149,6 +151,7 @@ def fetch_top_sample(gameweek: int, my_rank: int | None) -> dict:
         "managers": managers,
         "picks": dict(zip(ids, picks)),
         "transfers": dict(zip(ids, transfers)),
+        "histories": dict(zip(ids, histories)),
         "around_me": [p["standings"]["results"] for p in around.values() if p],
         "top_pages": [p["standings"]["results"] for p in standings if p],
     }
@@ -251,7 +254,8 @@ def selling_prices(entry_picks: dict, entry_transfers: list, bootstrap: dict) ->
     elements = {e["id"]: e for e in bootstrap["elements"]}
     bought: dict[int, int] = {}
     for t in sorted(entry_transfers or [], key=lambda t: t.get("time") or ""):
-        bought[t["element_in"]] = t["element_in_cost"]
+        if t.get("element_in_cost") is not None:
+            bought[t["element_in"]] = t["element_in_cost"]
     out = {}
     for pk in entry_picks["picks"]:
         pid = pk["element"]
@@ -581,6 +585,7 @@ def run(raw: dict, my_entry_id: int, powerbi_dir: Path, out_paths: list[Path],
 
     suggestions = pd.DataFrame(columns=SUGGESTION_COLUMNS)
     follow = pd.DataFrame(columns=SUGGESTION_COLUMNS)
+    proj = None
     bank = raw["entry_picks"].get("entry_history", {}).get("bank", 0) / 10
     ft = free_transfers_estimate(raw["entry_history"], next_gw)
     if horizon:
@@ -603,10 +608,23 @@ def run(raw: dict, my_entry_id: int, powerbi_dir: Path, out_paths: list[Path],
     both = both[["list"] + SUGGESTION_COLUMNS]
     both.to_csv(powerbi_dir / "fact_transfer_suggestion.csv", index=False, encoding="utf-8")
 
+    # top-10k planner: trends, projected EO, inferred plans (failure-tolerant)
+    from . import plans
+    try:
+        planner = plans.run(
+            sample, own, proj, players, tables["fact_team_fixture"], tables["dim_team"],
+            bootstrap, raw["entry_picks"], next_gw, rpp, HAUL_POINTS, powerbi_dir,
+            sell_fn=lambda picks, tr: selling_prices(picks, tr, bootstrap),
+            ft_estimate=free_transfers_estimate)
+    except Exception as exc:  # noqa: BLE001 - the suggester still works without it
+        print(f"Top-10k planner skipped: {exc}")
+        planner = None
+
     me = {"overall_rank": my_rank, "total_points": entry.get("summary_overall_points"),
           "bank_m": bank, "free_transfers": ft}
     payload = build_payload(own, suggestions, follow, bootstrap, me, sample_size, gameweek,
                             next_gw, horizon, rpp)
+    payload["planner"] = planner
     text = json.dumps(payload, indent=2, default=str)
     for path in out_paths:
         path.parent.mkdir(parents=True, exist_ok=True)

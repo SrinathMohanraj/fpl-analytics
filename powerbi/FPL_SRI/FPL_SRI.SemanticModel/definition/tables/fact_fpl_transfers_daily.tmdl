@@ -1,0 +1,111 @@
+table fact_fpl_transfers_daily
+	lineageTag: a564e60e-1b4a-57c8-9059-63eaa8777972
+
+	column snapshot_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 82e651dc-0f61-5099-86cf-e926f1e1ec27
+		summarizeBy: none
+		sourceColumn: snapshot_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column gameweek
+		dataType: double
+		formatString: 0.0
+		lineageTag: af46ebca-bdd7-5b16-90a0-60327a18859c
+		summarizeBy: none
+		sourceColumn: gameweek
+
+		annotation SummarizationSetBy = Automatic
+
+	column player_id
+		dataType: int64
+		formatString: 0
+		lineageTag: cb046cac-13b9-5053-b1d6-be2f6b50f693
+		summarizeBy: none
+		sourceColumn: player_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column web_name
+		dataType: string
+		lineageTag: 08611394-dfb8-5779-b302-3f706c6c001a
+		summarizeBy: none
+		sourceColumn: web_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: d945506e-13a6-5a44-89ca-299f5488a199
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column position
+		dataType: string
+		lineageTag: fda906e6-a637-5041-a7d0-22d21ff8fa90
+		summarizeBy: none
+		sourceColumn: position
+
+		annotation SummarizationSetBy = Automatic
+
+	column transfers_in_event
+		dataType: int64
+		formatString: 0
+		lineageTag: 600d9dcd-acf8-526d-8e21-44d30e59554b
+		summarizeBy: none
+		sourceColumn: transfers_in_event
+
+		annotation SummarizationSetBy = Automatic
+
+	column transfers_out_event
+		dataType: int64
+		formatString: 0
+		lineageTag: f36edae7-ca16-5ba8-a8f9-83068d695127
+		summarizeBy: none
+		sourceColumn: transfers_out_event
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_transfers
+		dataType: int64
+		formatString: 0
+		lineageTag: d6b53f78-2aa5-5143-8723-fbd9876ab39c
+		summarizeBy: none
+		sourceColumn: net_transfers
+
+		annotation SummarizationSetBy = Automatic
+
+	column selected_by_percent
+		dataType: double
+		formatString: 0.0
+		lineageTag: 97b20042-b440-5da2-987b-71026fc65e29
+		summarizeBy: none
+		sourceColumn: selected_by_percent
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_fpl_transfers_daily = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "fact_fpl_transfers_daily.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"snapshot_date", type date},
+				        {"gameweek", type number},
+				        {"player_id", Int64.Type},
+				        {"web_name", type text},
+				        {"team", type text},
+				        {"position", type text},
+				        {"transfers_in_event", Int64.Type},
+				        {"transfers_out_event", Int64.Type},
+				        {"net_transfers", Int64.Type},
+				        {"selected_by_percent", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

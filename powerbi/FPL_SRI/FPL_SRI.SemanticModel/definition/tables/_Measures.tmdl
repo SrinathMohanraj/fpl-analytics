@@ -486,6 +486,108 @@ table _Measures
 		formatString: #,0
 		lineageTag: ba9bb309-1fee-5a3d-a51a-d1d4e7225917
 
+	measure 'Planner Gameweek' = CALCULATE ( MAX ( fact_top10k_xeo[gameweek] ), ALL ( fact_top10k_xeo ) )
+		formatString: 0
+		lineageTag: 2a020eb6-4a73-58e6-9f6a-8c75f045be36
+
+	measure 'xEO %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[xeo] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: 53125eb9-59fe-5b9c-881d-a202cd99e0bb
+
+	measure 'xOwn %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[xown] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: e750d817-7463-56e3-b725-bba55f96abb8
+
+	measure 'xCaptain %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[xcaptain] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: 2a427b38-083c-5a84-b6c9-407f2c75cad9
+
+	measure 'Own Now %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[own_now] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: fc0418ab-9df9-5c9b-a207-559f1159e83c
+
+	measure 'Predicted In %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[predicted_in] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: 139d31a8-2570-5acf-a12e-77c62c0d6a6a
+
+	measure 'Predicted Out %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[predicted_out] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: f7992df9-7463-5b1b-a662-3935dd43e973
+
+	measure 'My Multiplier (Plan)' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[my_multiplier] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0
+		lineageTag: 11a969ae-e115-54b3-8cba-ceb616f9b05d
+
+	measure 'Exposure Pts' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( SUM ( fact_top10k_xeo[exposure_pts] ), fact_top10k_xeo[gameweek] = g )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 3dfc80ad-1ac9-5fd7-94ab-dce00c99d956
+
+	measure 'xEO Haul Risk (Places)' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[haul_risk_ranks] ), fact_top10k_xeo[gameweek] = g )
+		formatString: #,0
+		lineageTag: 4d3c8bee-a802-5ff4-a9a2-c559489376a6
+
+	measure 'Expected Edge Pts' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( SUM ( fact_top10k_xeo[exposure_pts] ), fact_top10k_xeo[gameweek] = g, ALL ( fact_top10k_xeo ) )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: ca915932-87d8-58a9-9189-38d97bf7aa3f
+
+	measure 'Expected Edge Places' = ROUND ( [Expected Edge Pts] * [Ranks per Point], 0 )
+		formatString: +#,0;-#,0;0
+		lineageTag: 6c52d500-2182-5e91-9517-e9fc9539c14c
+
+	measure 'FPL Net Transfers' = SUM ( fact_fpl_transfers_daily[net_transfers] )
+		formatString: +#,0;-#,0;0
+		lineageTag: 7f4bc4ef-dfb4-5187-8306-ff04f6338c1b
+
+	measure 'Plan Value' = MAX ( fact_top10k_plan_summary[value] )
+		formatString: 0.00
+		lineageTag: 9064c095-63d5-5cf9-944d-869ce8112c1d
+
+	measure 'Top 10k 2+ FT %' = CALCULATE ( MAX ( fact_top10k_plan_summary[value] ), fact_top10k_plan_summary[metric] = "ft_2plus_share" )
+		formatString: 0%
+		lineageTag: 305dfffc-24b4-5f84-a63f-ed2674a3a3f7
+
+	measure 'Top 10k Wildcard Left %' = CALCULATE ( MAX ( fact_top10k_plan_summary[value] ), fact_top10k_plan_summary[metric] = "wildcard_left_share" )
+		formatString: 0%
+		lineageTag: 0317a13d-b4c5-5c2a-81d6-887f734a2769
+
+	measure 'Top 10k Free Hit Left %' = CALCULATE ( MAX ( fact_top10k_plan_summary[value] ), fact_top10k_plan_summary[metric] = "freehit_left_share" )
+		formatString: 0%
+		lineageTag: 0a91ce9e-50f8-5a07-a2c7-b1a34ead7901
+
+	measure 'Top 10k Avg Bank' = CALCULATE ( MAX ( fact_top10k_plan_summary[value] ), fact_top10k_plan_summary[metric] = "bank_avg" )
+		formatString: £0.0m
+		lineageTag: 7150d081-ee7f-55fb-95da-268134b2743b
+
 	column Column1
 		dataType: string
 		isHidden

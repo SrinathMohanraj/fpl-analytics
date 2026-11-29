@@ -9,7 +9,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["BaseUrl","dim_team","dim_player","dim_gameweek","fact_player_gw","fact_my_squad","fact_my_gw","fact_team_fixture","fact_value_daily","fact_price_daily","dim_league_entry","fact_league_gw","fact_league_picks","fact_captain_pick","fact_captain_backtest","fact_top10k_ownership","fact_transfer_suggestion","_Measures"]
+annotation PBI_QueryOrder = ["BaseUrl","dim_team","dim_player","dim_gameweek","fact_player_gw","fact_my_squad","fact_my_gw","fact_team_fixture","fact_value_daily","fact_price_daily","dim_league_entry","fact_league_gw","fact_league_picks","fact_captain_pick","fact_captain_backtest","fact_top10k_ownership","fact_transfer_suggestion","fact_top10k_xeo","fact_fpl_transfers_daily","fact_fixture_swing","fact_top10k_plan_summary","_Measures"]
 
 ref table dim_team
 ref table dim_player
@@ -27,4 +27,8 @@ ref table fact_captain_pick
 ref table fact_captain_backtest
 ref table fact_top10k_ownership
 ref table fact_transfer_suggestion
+ref table fact_top10k_xeo
+ref table fact_fpl_transfers_daily
+ref table fact_fixture_swing
+ref table fact_top10k_plan_summary
 ref table _Measures

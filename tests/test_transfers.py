@@ -156,6 +156,11 @@ def test_run_writes_csvs_and_payload(tmp_path):
     assert payload["horizon"] == [4, 5, 6]
     assert payload["top10k_bought"][0]["web_name"] == "P34"
     assert payload["verdict"]
+    # the top-10k planner ran and wrote its tables
+    assert payload["planner"]["xeo"]
+    for name in ("fact_top10k_xeo", "fact_fixture_swing", "fact_fpl_transfers_daily",
+                 "fact_top10k_plan_summary"):
+        assert (tmp_path / f"{name}.csv").exists()
 
 
 def test_ownership_history_keeps_older_gameweeks(tmp_path):

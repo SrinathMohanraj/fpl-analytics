@@ -45,6 +45,13 @@ explorer. Runs itself on a schedule via GitHub Actions.
   the top 10k's most-bought players. Power BI: `fact_top10k_ownership.csv`
   (one row per player per gameweek, history kept) and
   `fact_transfer_suggestion.csv`.
+- **Top 10k planner**: a model of the next deadline. Each sampled top-10k
+  manager's likely transfers (from their free transfers, bank and expected
+  points), best XI and captain give projected effective ownership (xEO), so
+  the dashboard shows my exposure to each player, the biggest threats to my
+  rank and my expected edge on the top 10k. Also: top-10k ownership gameweek
+  to gameweek, everyone's transfers day by day, fixture swings, and how many
+  of the top 10k still have each chip.
 - Refreshes itself automatically: a scheduled GitHub Action re-runs the
   pipeline, commits the new data, and redeploys the dashboard — no manual
   step required once it's set up.
@@ -73,6 +80,8 @@ src/fpl_analytics/
 │                 #   head-to-head differentials, league ownership)
 ├── transfers.py  # transfer suggester (top-10k ownership and moves,
 │                 #   expected points gain, rank impact and haul risk)
+├── plans.py      # top-10k planner (trends, projected EO, likely moves,
+│                 #   fixture swings, chips and free transfers left)
 └── pipeline.py   # orchestrates the four stages, exports dashboard.json
 ```
 

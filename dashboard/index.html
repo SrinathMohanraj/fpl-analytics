@@ -406,6 +406,57 @@
     </div>
   </section>
 
+  <section class="panel" id="planner-panel" style="display:none">
+    <h2 id="plan-title">Top 10k planner</h2>
+    <p class="panel-sub">How the top 10k are moving and what they're likely to field next. This is a model: it applies each sampled manager's likely transfers (they roll 1 free transfer unless a swap gains 2+ expected points over 3 gameweeks, and use up to 2 when they have more), picks their best XI and gives their armband to a high scorer. FPL hides everyone's moves until the deadline, so check it against the real top-10k numbers after it.</p>
+    <div class="captain-callout" id="plan-edge"></div>
+
+    <div class="sub-head">Projected effective ownership at the deadline (xEO)</div>
+    <p class="panel-sub">xEO = chance he's in their XI plus chance he's captained. "Me" assumes my best XI and the captain picker's choice. Exposure = (my multiplier − xEO) × his expected points: what I expect to gain (+) or lose (−) on the top 10k from him.</p>
+    <div class="table-scroll">
+      <table class="data-table" id="plan-xeo">
+        <thead><tr><th>Player</th><th class="num">Exp. pts</th><th class="num">Own now</th><th class="num">xOwn</th><th class="num">xCaptain</th><th class="num">xEO</th><th class="num">Me</th><th class="num">Exposure</th><th class="num">If he hauls</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="h2h-grid" style="margin-top:20px">
+      <div>
+        <h3>Biggest threats to my rank</h3>
+        <p class="panel-sub" style="margin-bottom:8px">Players the top 10k will field more than I do, by points I expect to lose.</p>
+        <table class="data-table" id="plan-threats"><thead><tr><th>Player</th><th class="num">xEO</th><th class="num">Me</th><th class="num">Exp. loss</th><th class="num">If he hauls</th></tr></thead><tbody></tbody></table>
+      </div>
+      <div>
+        <h3>Likely top-10k transfers</h3>
+        <p class="panel-sub" style="margin-bottom:8px">Most common moves in the model, share of sampled managers.</p>
+        <table class="data-table" id="plan-pairs"><thead><tr><th>Out</th><th>In</th><th class="num">Share</th></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+
+    <div class="sub-head">Trends</div>
+    <div class="h2h-grid">
+      <div>
+        <h3 id="plan-gw-title">Top 10k ownership, gameweek to gameweek</h3>
+        <table class="data-table" id="plan-gw"><thead><tr><th>Player</th><th class="num">Was</th><th class="num">Now</th><th class="num">Change</th></tr></thead><tbody></tbody></table>
+      </div>
+      <div>
+        <h3>Everyone, day by day since the deadline</h3>
+        <div class="table-scroll"><table class="data-table" id="plan-daily"><thead></thead><tbody></tbody></table></div>
+      </div>
+    </div>
+
+    <div class="sub-head">What the top 10k have to plan with</div>
+    <div class="xfer-stats" id="plan-resources"></div>
+    <div class="sub-head">Fixture swings: next 3 gameweeks vs the 3 after</div>
+    <p class="panel-sub">Average difficulty (a blank counts as 5). Clubs turning hard are where top-10k sales are likely; clubs turning easy are likely targets. "Top 10k assets" = players per manager from that club.</p>
+    <div class="table-scroll">
+      <table class="data-table" id="plan-swings">
+        <thead><tr><th>Club</th><th class="num">Next 3</th><th class="num">After</th><th class="num">Swing</th><th>Outlook</th><th class="num">Top 10k assets</th><th>Mine</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
   <section class="panel">
     <h2>Value picks</h2>
     <p class="panel-sub">Blended score: 60% points-per-£m (season-long output) + 40% form-per-£m (recent form). Minutes ≥ 90, available only.</p>
@@ -1082,11 +1133,83 @@
         '</td><td class="num bad">' + (p.haul_cost_ranks ? "−" + num(p.haul_cost_ranks) + " places" : "—") + "</td></tr>";
     }).join("") || '<tr><td colspan="3" class="muted">I own every big top-10k player.</td></tr>';
 
+    renderPlanner(d.planner, d);
     document.querySelector("#xfer-exposure tbody").innerHTML = (d.my_exposure || []).map(function (p) {
       var cls = p.exposure > 0.05 ? "good" : (p.exposure < -0.05 ? "bad" : "");
       return "<tr><td>" + esc(p.web_name) + ' <span class="muted">' + esc(p.team) + '</span></td><td class="num">' +
         (p.my_multiplier ? "x" + p.my_multiplier : '<span class="muted">bench</span>') + '</td><td class="num">' + pct(p.effective_ownership) +
         '</td><td class="num ' + cls + '">' + signed(p.exposure, 2) + "</td></tr>";
+    }).join("");
+  }
+
+  // ---- top-10k planner ----------------------------------------------------
+  function renderPlanner(p, d) {
+    if (!p || !p.xeo || !p.xeo.length) return;
+    document.getElementById("planner-panel").style.display = "";
+    document.getElementById("plan-title").textContent = "Top 10k planner · GW" + p.next_gameweek;
+    var edge = p.expected_edge_pts;
+    document.getElementById("plan-edge").innerHTML =
+      '<span class="big" style="font-size:16px">Expected edge on the top 10k in GW' + p.next_gameweek + ": " + signed(edge, 1) + " pts" +
+      (p.expected_edge_ranks !== null && p.expected_edge_ranks !== undefined ? " (about " + signed(p.expected_edge_ranks) + " places)" : "") + "</span>" +
+      '<span class="small">If I field my best XI and the picker\'s captain. Below 0 means the field\'s picks are expected to outscore mine.</span>';
+    function hauls(r) { return r.haul_risk_ranks ? "−" + num(r.haul_risk_ranks) : '<span class="muted">—</span>'; }
+    function me(m) { return m ? "x" + m : '<span class="muted">—</span>'; }
+    document.querySelector("#plan-xeo tbody").innerHTML = p.xeo.map(function (r) {
+      var cls = r.exposure_pts > 0.05 ? "good" : (r.exposure_pts < -0.05 ? "bad" : "");
+      var move = r.xown - r.own_now;
+      return "<tr><td>" + esc(r.web_name) + ' <span class="muted">' + esc(r.team) + "</span></td>" +
+        '<td class="num">' + Number(r.xp_next).toFixed(1) + '</td><td class="num">' + pct(r.own_now) + "</td>" +
+        '<td class="num">' + pct(r.xown) + (Math.abs(move) >= 0.01 ? ' <span class="move ' + (move > 0 ? "up" : "down") + '">' + signed(Math.round(move * 100)) + "</span>" : "") + "</td>" +
+        '<td class="num">' + pct(r.xcaptain) + '</td><td class="num"><strong>' + pct(r.xeo) + "</strong></td>" +
+        '<td class="num">' + me(r.my_multiplier) + '</td><td class="num ' + cls + '">' + signed(r.exposure_pts, 1) + "</td>" +
+        '<td class="num bad">' + hauls(r) + "</td></tr>";
+    }).join("");
+    document.querySelector("#plan-threats tbody").innerHTML = (p.threats || []).map(function (r) {
+      return "<tr><td>" + esc(r.web_name) + ' <span class="muted">' + esc(r.team) + '</span></td><td class="num">' + pct(r.xeo) +
+        '</td><td class="num">' + me(r.my_multiplier) + '</td><td class="num bad">' + signed(r.exposure_pts, 1) + '</td><td class="num bad">' + hauls(r) + "</td></tr>";
+    }).join("") || '<tr><td colspan="5" class="muted">None: I field everything they do.</td></tr>';
+    document.querySelector("#plan-pairs tbody").innerHTML = (p.predicted_pairs || []).map(function (r) {
+      return "<tr><td>" + esc(r.out) + "</td><td>" + esc(r.in) + '</td><td class="num">' + pct(r.share) + "</td></tr>";
+    }).join("") || '<tr><td colspan="3" class="muted">Most of them roll their transfer.</td></tr>';
+
+    var g = p.gw_trend || {};
+    document.getElementById("plan-gw-title").textContent = g.from_gw ?
+      "Top 10k ownership, GW" + g.from_gw + " to GW" + g.to_gw : "Top 10k ownership, gameweek to gameweek";
+    var gwRows = (g.risers || []).concat(g.fallers || []);
+    document.querySelector("#plan-gw tbody").innerHTML = gwRows.map(function (r) {
+      return "<tr><td>" + esc(r.web_name) + ' <span class="muted">' + esc(r.team) + "</span>" + (r.i_own ? ' <span class="pos-pill">mine</span>' : "") +
+        '</td><td class="num">' + pct(r.was) + '</td><td class="num">' + pct(r.ownership) +
+        '</td><td class="num ' + (r.change > 0 ? "good" : "bad") + '">' + signed(Math.round(r.change * 100)) + " pts</td></tr>";
+    }).join("") || '<tr><td colspan="4" class="muted">Needs two gameweeks of top-10k data; the next deadline adds the second.</td></tr>';
+
+    var dt = p.daily_trend || {}, dates = dt.dates || [];
+    function short(s) { return new Date(s + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }); }
+    document.querySelector("#plan-daily thead").innerHTML = "<tr><th>Player</th>" + dates.map(function (x) {
+      return '<th class="num">' + short(x) + "</th>"; }).join("") + "</tr>";
+    var daily = (dt.risers || []).slice(0, 5).concat((dt.fallers || []).slice(0, 5));
+    document.querySelector("#plan-daily tbody").innerHTML = daily.map(function (r) {
+      return "<tr><td>" + esc(r.web_name) + ' <span class="muted">' + esc(r.team) + "</span></td>" + r.by_day.map(function (v) {
+        return '<td class="num ' + (v > 0 ? "good" : (v < 0 ? "bad" : "")) + '">' + (v === null ? "—" : signed(Math.round(v / 1000)) + "k") + "</td>";
+      }).join("") + "</tr>";
+    }).join("") || '<tr><td class="muted">No data yet.</td></tr>';
+
+    var sm = {};
+    (p.summary || []).forEach(function (r) { sm[r.metric] = r; });
+    var tiles = [["ft_2plus_share", true], ["bank_avg", false], ["wildcard_left_share", true],
+                 ["freehit_left_share", true], ["bboost_left_share", true], ["3xc_left_share", true]];
+    document.getElementById("plan-resources").innerHTML = tiles.filter(function (t) { return sm[t[0]]; }).map(function (t) {
+      var r = sm[t[0]];
+      var v = t[1] ? pct(r.value) : "£" + Number(r.value).toFixed(1) + "m";
+      return '<div class="stat-tile"><div class="label">' + esc(r.label) + '</div><div class="value">' + v + "</div></div>";
+    }).join("");
+
+    document.querySelector("#plan-swings tbody").innerHTML = (p.fixture_swings || []).map(function (r) {
+      var cls = r.swing >= 0.67 ? "bad" : (r.swing <= -0.67 ? "good" : "");
+      var fx = function (n) { return n === 3 ? "" : ' <span class="muted">(' + n + " games)</span>"; };
+      return "<tr><td>" + esc(r.team) + '</td><td class="num">' + Number(r.fdr_next).toFixed(1) + fx(r.fixtures_next) +
+        '</td><td class="num">' + Number(r.fdr_after).toFixed(1) + fx(r.fixtures_after) +
+        '</td><td class="num ' + cls + '">' + signed(r.swing, 1) + '</td><td class="' + cls + '">' + esc(r.outlook) +
+        '</td><td class="num">' + Number(r.top10k_assets_per_manager).toFixed(2) + "</td><td>" + (r.i_own ? '<span class="pos-pill">mine</span>' : "") + "</td></tr>";
     }).join("");
   }
 })();

@@ -1,0 +1,210 @@
+table fact_top10k_xeo
+	lineageTag: 4bab65e7-717b-5b2c-b863-d464511aea99
+
+	column gameweek
+		dataType: int64
+		formatString: 0
+		lineageTag: 035dfc40-2537-536b-b882-44b4adf2ccb1
+		summarizeBy: none
+		sourceColumn: gameweek
+
+		annotation SummarizationSetBy = Automatic
+
+	column player_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d788546-5217-53cd-9c67-2d27bb6eeea9
+		summarizeBy: none
+		sourceColumn: player_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column web_name
+		dataType: string
+		lineageTag: 214ec0e8-6c31-5723-a22f-67bddda8232a
+		summarizeBy: none
+		sourceColumn: web_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: 3b52f671-20d5-524f-ba3c-3bbf34fc55a8
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column position
+		dataType: string
+		lineageTag: ed7f9543-7ee3-5eca-af04-cb3ae8d440c1
+		summarizeBy: none
+		sourceColumn: position
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_m
+		dataType: double
+		formatString: 0.0
+		lineageTag: 5fa77ed5-cbb4-5593-a3cf-f008afcf274d
+		summarizeBy: none
+		sourceColumn: price_m
+
+		annotation SummarizationSetBy = Automatic
+
+	column xp_next
+		dataType: double
+		formatString: 0.0
+		lineageTag: 0554a706-8b1c-5c03-a266-8161d610ad89
+		summarizeBy: none
+		sourceColumn: xp_next
+
+		annotation SummarizationSetBy = Automatic
+
+	column own_now
+		dataType: double
+		formatString: 0%
+		lineageTag: 5b7546a0-a511-5d88-9414-e81075bdf614
+		summarizeBy: none
+		sourceColumn: own_now
+
+		annotation SummarizationSetBy = Automatic
+
+	column eo_now
+		dataType: double
+		formatString: 0%
+		lineageTag: 01551553-6294-57da-9c74-93d2149bf621
+		summarizeBy: none
+		sourceColumn: eo_now
+
+		annotation SummarizationSetBy = Automatic
+
+	column predicted_in
+		dataType: double
+		formatString: 0%
+		lineageTag: f64d5bb6-bafc-5857-9ab5-9ce1ad25c641
+		summarizeBy: none
+		sourceColumn: predicted_in
+
+		annotation SummarizationSetBy = Automatic
+
+	column predicted_out
+		dataType: double
+		formatString: 0%
+		lineageTag: b052387f-1e58-5462-9924-e1f323b0453a
+		summarizeBy: none
+		sourceColumn: predicted_out
+
+		annotation SummarizationSetBy = Automatic
+
+	column xown
+		dataType: double
+		formatString: 0%
+		lineageTag: 834b7a9b-75cc-5046-b020-e7feb3dbdea1
+		summarizeBy: none
+		sourceColumn: xown
+
+		annotation SummarizationSetBy = Automatic
+
+	column xstart
+		dataType: double
+		formatString: 0%
+		lineageTag: 0cb37483-b432-50c5-bcbd-f21cb1f67d42
+		summarizeBy: none
+		sourceColumn: xstart
+
+		annotation SummarizationSetBy = Automatic
+
+	column xcaptain
+		dataType: double
+		formatString: 0%
+		lineageTag: b282da26-a51d-5470-ac74-23fba6d625e6
+		summarizeBy: none
+		sourceColumn: xcaptain
+
+		annotation SummarizationSetBy = Automatic
+
+	column xeo
+		dataType: double
+		formatString: 0%
+		lineageTag: 600572fa-20f5-547b-9fb3-5a23b9f02621
+		summarizeBy: none
+		sourceColumn: xeo
+
+		annotation SummarizationSetBy = Automatic
+
+	column fpl_net_this_week
+		dataType: int64
+		formatString: 0
+		lineageTag: bf987fa6-20f5-59df-8345-a34142d935e2
+		summarizeBy: none
+		sourceColumn: fpl_net_this_week
+
+		annotation SummarizationSetBy = Automatic
+
+	column my_multiplier
+		dataType: int64
+		formatString: 0
+		lineageTag: 52b062fc-7828-585a-8355-3a6503a03a5f
+		summarizeBy: none
+		sourceColumn: my_multiplier
+
+		annotation SummarizationSetBy = Automatic
+
+	column exposure_pts
+		dataType: double
+		formatString: 0.0
+		lineageTag: a4ba4bca-5a8d-55df-ba6b-2181b74ceed9
+		summarizeBy: none
+		sourceColumn: exposure_pts
+
+		annotation SummarizationSetBy = Automatic
+
+	column haul_risk_ranks
+		dataType: double
+		formatString: 0.0
+		lineageTag: bb4d948f-0aa4-5518-ae5a-abe7627e3f54
+		summarizeBy: none
+		sourceColumn: haul_risk_ranks
+
+		annotation SummarizationSetBy = Automatic
+
+	column i_own
+		dataType: boolean
+		lineageTag: 4b84b2d6-7200-56a5-91bb-921622d51422
+		summarizeBy: none
+		sourceColumn: i_own
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_top10k_xeo = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "fact_top10k_xeo.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"gameweek", Int64.Type},
+				        {"player_id", Int64.Type},
+				        {"web_name", type text},
+				        {"team", type text},
+				        {"position", type text},
+				        {"price_m", type number},
+				        {"xp_next", type number},
+				        {"own_now", type number},
+				        {"eo_now", type number},
+				        {"predicted_in", type number},
+				        {"predicted_out", type number},
+				        {"xown", type number},
+				        {"xstart", type number},
+				        {"xcaptain", type number},
+				        {"xeo", type number},
+				        {"fpl_net_this_week", Int64.Type},
+				        {"my_multiplier", Int64.Type},
+				        {"exposure_pts", type number},
+				        {"haul_risk_ranks", type number},
+				        {"i_own", type logical}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

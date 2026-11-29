@@ -1,0 +1,198 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "name": "9b7adc7bb67b7cf66712",
+  "position": {
+    "x": 24,
+    "y": 220,
+    "z": 2000,
+    "height": 240,
+    "width": 760,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_top10k_xeo"
+                    }
+                  },
+                  "Property": "web_name"
+                }
+              },
+              "queryRef": "fact_top10k_xeo.web_name",
+              "nativeQueryRef": "web_name",
+              "displayName": "Player"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_top10k_xeo"
+                    }
+                  },
+                  "Property": "team"
+                }
+              },
+              "queryRef": "fact_top10k_xeo.team",
+              "nativeQueryRef": "team",
+              "displayName": "Team"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Own Now %"
+                }
+              },
+              "queryRef": "_Measures.Own Now %",
+              "nativeQueryRef": "Own Now %",
+              "displayName": "Own now"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "xOwn %"
+                }
+              },
+              "queryRef": "_Measures.xOwn %",
+              "nativeQueryRef": "xOwn %",
+              "displayName": "xOwn"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "xCaptain %"
+                }
+              },
+              "queryRef": "_Measures.xCaptain %",
+              "nativeQueryRef": "xCaptain %",
+              "displayName": "xCaptain"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "xEO %"
+                }
+              },
+              "queryRef": "_Measures.xEO %",
+              "nativeQueryRef": "xEO %",
+              "displayName": "xEO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "My Multiplier (Plan)"
+                }
+              },
+              "queryRef": "_Measures.My Multiplier (Plan)",
+              "nativeQueryRef": "My Multiplier (Plan)",
+              "displayName": "Me"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Exposure Pts"
+                }
+              },
+              "queryRef": "_Measures.Exposure Pts",
+              "nativeQueryRef": "Exposure Pts",
+              "displayName": "Exposure"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "xEO Haul Risk (Places)"
+                }
+              },
+              "queryRef": "_Measures.xEO Haul Risk (Places)",
+              "nativeQueryRef": "xEO Haul Risk (Places)",
+              "displayName": "If he hauls"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "xEO %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Projected EO at the deadline (xEO)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,111 @@
+table fact_fixture_swing
+	lineageTag: 8b532c1d-da74-5147-831a-05d0ab357046
+
+	column team_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f84d030-6a04-54c3-b877-ca96a5f11cf5
+		summarizeBy: none
+		sourceColumn: team_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: 7f95db82-6654-56fe-b604-3965813dc78b
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column fdr_next
+		dataType: double
+		formatString: 0.0
+		lineageTag: 7f4837c9-eb93-5c4e-9537-be66f39ea214
+		summarizeBy: none
+		sourceColumn: fdr_next
+
+		annotation SummarizationSetBy = Automatic
+
+	column fdr_after
+		dataType: double
+		formatString: 0.0
+		lineageTag: 00a07057-e8fa-5731-ac30-0291a5963bd3
+		summarizeBy: none
+		sourceColumn: fdr_after
+
+		annotation SummarizationSetBy = Automatic
+
+	column swing
+		dataType: double
+		formatString: 0.0
+		lineageTag: 0ef5c208-82cf-50d7-a790-8f5194fbd8c0
+		summarizeBy: none
+		sourceColumn: swing
+
+		annotation SummarizationSetBy = Automatic
+
+	column fixtures_next
+		dataType: int64
+		formatString: 0
+		lineageTag: 028c2c01-fbd7-5f30-906e-f0b70b8039c7
+		summarizeBy: none
+		sourceColumn: fixtures_next
+
+		annotation SummarizationSetBy = Automatic
+
+	column fixtures_after
+		dataType: int64
+		formatString: 0
+		lineageTag: afa3fa28-04bb-5837-84c7-12b031250295
+		summarizeBy: none
+		sourceColumn: fixtures_after
+
+		annotation SummarizationSetBy = Automatic
+
+	column outlook
+		dataType: string
+		lineageTag: f350e895-5e10-5ae6-a59f-f82b65a1ce00
+		summarizeBy: none
+		sourceColumn: outlook
+
+		annotation SummarizationSetBy = Automatic
+
+	column top10k_assets_per_manager
+		dataType: double
+		formatString: 0.0
+		lineageTag: f1822834-f859-5cc0-bece-4250a58b311b
+		summarizeBy: none
+		sourceColumn: top10k_assets_per_manager
+
+		annotation SummarizationSetBy = Automatic
+
+	column i_own
+		dataType: boolean
+		lineageTag: f86f2a25-af73-585e-ba3a-829539568bf0
+		summarizeBy: none
+		sourceColumn: i_own
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_fixture_swing = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "fact_fixture_swing.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"team_id", Int64.Type},
+				        {"team", type text},
+				        {"fdr_next", type number},
+				        {"fdr_after", type number},
+				        {"swing", type number},
+				        {"fixtures_next", Int64.Type},
+				        {"fixtures_after", Int64.Type},
+				        {"outlook", type text},
+				        {"top10k_assets_per_manager", type number},
+				        {"i_own", type logical}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
