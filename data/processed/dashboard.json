@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:55:18.034610+00:00",
+  "generated_at": "2026-11-29T16:30:28.414658+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 12,
@@ -322,17 +322,7 @@
       "total_points": 62,
       "form": 7.5,
       "points_per_million": 13.78,
-      "value_score": 0.998
-    },
-    {
-      "web_name": "Tzolakis",
-      "team_name": "Hull City",
-      "position": "GKP",
-      "price_m": 4.7,
-      "total_points": 66,
-      "form": 6.0,
-      "points_per_million": 14.04,
-      "value_score": 0.997
+      "value_score": 0.999
     },
     {
       "web_name": "Van Hecke",
@@ -342,17 +332,7 @@
       "total_points": 70,
       "form": 8.0,
       "points_per_million": 13.46,
-      "value_score": 0.995
-    },
-    {
-      "web_name": "Ajayi",
-      "team_name": "Hull City",
-      "position": "DEF",
-      "price_m": 4.2,
-      "total_points": 54,
-      "form": 5.0,
-      "points_per_million": 12.86,
-      "value_score": 0.987
+      "value_score": 0.996
     },
     {
       "web_name": "McBurnie",
@@ -372,7 +352,7 @@
       "total_points": 61,
       "form": 5.2,
       "points_per_million": 13.26,
-      "value_score": 0.985
+      "value_score": 0.986
     },
     {
       "web_name": "Robertson",
@@ -392,7 +372,7 @@
       "total_points": 66,
       "form": 5.8,
       "points_per_million": 12.69,
-      "value_score": 0.981
+      "value_score": 0.982
     },
     {
       "web_name": "Kinsky",
@@ -402,7 +382,7 @@
       "total_points": 53,
       "form": 5.2,
       "points_per_million": 11.78,
-      "value_score": 0.98
+      "value_score": 0.982
     },
     {
       "web_name": "Verbruggen",
@@ -412,7 +392,7 @@
       "total_points": 61,
       "form": 5.2,
       "points_per_million": 12.71,
-      "value_score": 0.98
+      "value_score": 0.981
     },
     {
       "web_name": "Evanilson",
@@ -422,7 +402,7 @@
       "total_points": 74,
       "form": 7.8,
       "points_per_million": 11.21,
-      "value_score": 0.977
+      "value_score": 0.979
     },
     {
       "web_name": "Trafford",
@@ -432,7 +412,7 @@
       "total_points": 63,
       "form": 5.2,
       "points_per_million": 12.35,
-      "value_score": 0.974
+      "value_score": 0.976
     },
     {
       "web_name": "Hill",
@@ -442,7 +422,7 @@
       "total_points": 60,
       "form": 7.0,
       "points_per_million": 10.53,
-      "value_score": 0.973
+      "value_score": 0.975
     },
     {
       "web_name": "Barry",
@@ -452,7 +432,17 @@
       "total_points": 59,
       "form": 7.2,
       "points_per_million": 10.35,
-      "value_score": 0.972
+      "value_score": 0.975
+    },
+    {
+      "web_name": "Tzolakis",
+      "team_name": "Hull City",
+      "position": "GKP",
+      "price_m": 4.7,
+      "total_points": 60,
+      "form": 4.5,
+      "points_per_million": 12.77,
+      "value_score": 0.974
     },
     {
       "web_name": "Kayode",
@@ -462,21 +452,21 @@
       "total_points": 49,
       "form": 5.2,
       "points_per_million": 10.89,
+      "value_score": 0.973
+    },
+    {
+      "web_name": "Konsa",
+      "team_name": "Arsenal",
+      "position": "DEF",
+      "price_m": 4.9,
+      "total_points": 58,
+      "form": 4.8,
+      "points_per_million": 11.84,
       "value_score": 0.971
     }
   ],
   "value_picks_by_position": {
     "GKP": [
-      {
-        "web_name": "Tzolakis",
-        "team_name": "Hull City",
-        "position": "GKP",
-        "price_m": 4.7,
-        "total_points": 66,
-        "form": 6.0,
-        "points_per_million": 14.04,
-        "value_score": 0.997
-      },
       {
         "web_name": "Kinsky",
         "team_name": "Spurs",
@@ -485,7 +475,7 @@
         "total_points": 53,
         "form": 5.2,
         "points_per_million": 11.78,
-        "value_score": 0.98
+        "value_score": 0.982
       },
       {
         "web_name": "Verbruggen",
@@ -495,7 +485,7 @@
         "total_points": 61,
         "form": 5.2,
         "points_per_million": 12.71,
-        "value_score": 0.98
+        "value_score": 0.981
       },
       {
         "web_name": "Trafford",
@@ -505,6 +495,16 @@
         "total_points": 63,
         "form": 5.2,
         "points_per_million": 12.35,
+        "value_score": 0.976
+      },
+      {
+        "web_name": "Tzolakis",
+        "team_name": "Hull City",
+        "position": "GKP",
+        "price_m": 4.7,
+        "total_points": 60,
+        "form": 4.5,
+        "points_per_million": 12.77,
         "value_score": 0.974
       },
       {
@@ -515,7 +515,7 @@
         "total_points": 48,
         "form": 5.5,
         "points_per_million": 9.6,
-        "value_score": 0.955
+        "value_score": 0.956
       },
       {
         "web_name": "Roefs",
@@ -525,7 +525,7 @@
         "total_points": 45,
         "form": 5.5,
         "points_per_million": 9.38,
-        "value_score": 0.953
+        "value_score": 0.954
       },
       {
         "web_name": "Petrovi\u0107",
@@ -535,7 +535,7 @@
         "total_points": 38,
         "form": 4.0,
         "points_per_million": 8.44,
-        "value_score": 0.922
+        "value_score": 0.923
       },
       {
         "web_name": "Horn\u00ed\u010dek",
@@ -545,7 +545,7 @@
         "total_points": 42,
         "form": 4.5,
         "points_per_million": 8.4,
-        "value_score": 0.921
+        "value_score": 0.922
       }
     ],
     "DEF": [
@@ -557,7 +557,7 @@
         "total_points": 62,
         "form": 7.5,
         "points_per_million": 13.78,
-        "value_score": 0.998
+        "value_score": 0.999
       },
       {
         "web_name": "Van Hecke",
@@ -567,17 +567,17 @@
         "total_points": 70,
         "form": 8.0,
         "points_per_million": 13.46,
-        "value_score": 0.995
+        "value_score": 0.996
       },
       {
-        "web_name": "Ajayi",
-        "team_name": "Hull City",
+        "web_name": "Justin",
+        "team_name": "Leeds",
         "position": "DEF",
-        "price_m": 4.2,
-        "total_points": 54,
-        "form": 5.0,
-        "points_per_million": 12.86,
-        "value_score": 0.987
+        "price_m": 4.6,
+        "total_points": 61,
+        "form": 5.2,
+        "points_per_million": 13.26,
+        "value_score": 0.986
       },
       {
         "web_name": "Robertson",
@@ -590,16 +590,6 @@
         "value_score": 0.985
       },
       {
-        "web_name": "Justin",
-        "team_name": "Leeds",
-        "position": "DEF",
-        "price_m": 4.6,
-        "total_points": 61,
-        "form": 5.2,
-        "points_per_million": 13.26,
-        "value_score": 0.985
-      },
-      {
         "web_name": "Muharemovi\u0107",
         "team_name": "Leeds",
         "position": "DEF",
@@ -607,7 +597,7 @@
         "total_points": 66,
         "form": 5.8,
         "points_per_million": 12.69,
-        "value_score": 0.981
+        "value_score": 0.982
       },
       {
         "web_name": "Hill",
@@ -617,7 +607,7 @@
         "total_points": 60,
         "form": 7.0,
         "points_per_million": 10.53,
-        "value_score": 0.973
+        "value_score": 0.975
       },
       {
         "web_name": "Kayode",
@@ -627,6 +617,16 @@
         "total_points": 49,
         "form": 5.2,
         "points_per_million": 10.89,
+        "value_score": 0.973
+      },
+      {
+        "web_name": "Konsa",
+        "team_name": "Arsenal",
+        "position": "DEF",
+        "price_m": 4.9,
+        "total_points": 58,
+        "form": 4.8,
+        "points_per_million": 11.84,
         "value_score": 0.971
       }
     ],
@@ -639,7 +639,7 @@
         "total_points": 51,
         "form": 5.8,
         "points_per_million": 10.2,
-        "value_score": 0.966
+        "value_score": 0.968
       },
       {
         "web_name": "Lewis-Potter",
@@ -649,7 +649,7 @@
         "total_points": 58,
         "form": 5.8,
         "points_per_million": 10.55,
-        "value_score": 0.964
+        "value_score": 0.965
       },
       {
         "web_name": "Tavernier",
@@ -669,7 +669,7 @@
         "total_points": 50,
         "form": 5.0,
         "points_per_million": 10.0,
-        "value_score": 0.953
+        "value_score": 0.955
       },
       {
         "web_name": "Gomez",
@@ -679,7 +679,7 @@
         "total_points": 56,
         "form": 4.2,
         "points_per_million": 10.98,
-        "value_score": 0.947
+        "value_score": 0.948
       },
       {
         "web_name": "Wirtz",
@@ -689,7 +689,7 @@
         "total_points": 67,
         "form": 9.0,
         "points_per_million": 8.82,
-        "value_score": 0.946
+        "value_score": 0.947
       },
       {
         "web_name": "Slater",
@@ -702,14 +702,14 @@
         "value_score": 0.945
       },
       {
-        "web_name": "Gro\u00df",
-        "team_name": "Brighton",
+        "web_name": "Barnes",
+        "team_name": "Newcastle",
         "position": "MID",
-        "price_m": 6.4,
-        "total_points": 76,
-        "form": 4.5,
-        "points_per_million": 11.88,
-        "value_score": 0.941
+        "price_m": 6.0,
+        "total_points": 60,
+        "form": 5.0,
+        "points_per_million": 10.0,
+        "value_score": 0.942
       }
     ],
     "FWD": [
@@ -731,7 +731,7 @@
         "total_points": 74,
         "form": 7.8,
         "points_per_million": 11.21,
-        "value_score": 0.977
+        "value_score": 0.979
       },
       {
         "web_name": "Barry",
@@ -741,7 +741,7 @@
         "total_points": 59,
         "form": 7.2,
         "points_per_million": 10.35,
-        "value_score": 0.972
+        "value_score": 0.975
       },
       {
         "web_name": "Calvert-Lewin",
@@ -751,7 +751,7 @@
         "total_points": 55,
         "form": 5.0,
         "points_per_million": 9.02,
-        "value_score": 0.926
+        "value_score": 0.927
       },
       {
         "web_name": "N.Jackson",
@@ -761,7 +761,7 @@
         "total_points": 58,
         "form": 6.0,
         "points_per_million": 7.95,
-        "value_score": 0.898
+        "value_score": 0.899
       },
       {
         "web_name": "Delap",
@@ -771,7 +771,17 @@
         "total_points": 35,
         "form": 5.0,
         "points_per_million": 6.6,
-        "value_score": 0.871
+        "value_score": 0.87
+      },
+      {
+        "web_name": "Strand Larsen",
+        "team_name": "Crystal Palace",
+        "position": "FWD",
+        "price_m": 5.9,
+        "total_points": 39,
+        "form": 4.5,
+        "points_per_million": 6.61,
+        "value_score": 0.853
       },
       {
         "web_name": "Muniz",
@@ -781,17 +791,7 @@
         "total_points": 27,
         "form": 5.5,
         "points_per_million": 5.09,
-        "value_score": 0.828
-      },
-      {
-        "web_name": "Isak",
-        "team_name": "Liverpool",
-        "position": "FWD",
-        "price_m": 9.4,
-        "total_points": 68,
-        "form": 4.2,
-        "points_per_million": 7.23,
-        "value_score": 0.82
+        "value_score": 0.827
       }
     ]
   },
@@ -833,15 +833,6 @@
       "selected_by_percent": 5.5
     },
     {
-      "web_name": "O.Dango",
-      "team_name": "Brentford",
-      "position": "MID",
-      "price_m": 6.2,
-      "total_points": 43,
-      "form": 6.0,
-      "selected_by_percent": 0.5
-    },
-    {
       "web_name": "Van den Berg",
       "team_name": "Brentford",
       "position": "DEF",
@@ -851,22 +842,22 @@
       "selected_by_percent": 0.2
     },
     {
-      "web_name": "Lewis-Potter",
+      "web_name": "O.Dango",
       "team_name": "Brentford",
       "position": "MID",
-      "price_m": 5.5,
-      "total_points": 58,
-      "form": 5.8,
-      "selected_by_percent": 2.2
+      "price_m": 6.2,
+      "total_points": 43,
+      "form": 6.0,
+      "selected_by_percent": 0.5
     },
     {
-      "web_name": "Muharemovi\u0107",
+      "web_name": "Okafor",
       "team_name": "Leeds",
-      "position": "DEF",
-      "price_m": 5.2,
-      "total_points": 66,
+      "position": "MID",
+      "price_m": 5.8,
+      "total_points": 46,
       "form": 5.8,
-      "selected_by_percent": 9.3
+      "selected_by_percent": 2.5
     },
     {
       "web_name": "Longstaff",
@@ -878,24 +869,25 @@
       "selected_by_percent": 0.1
     },
     {
-      "web_name": "Kluivert",
-      "team_name": "Bournemouth",
+      "web_name": "Lewis-Potter",
+      "team_name": "Brentford",
       "position": "MID",
-      "price_m": 5.9,
-      "total_points": 45,
+      "price_m": 5.5,
+      "total_points": 58,
       "form": 5.8,
-      "selected_by_percent": 1.3
+      "selected_by_percent": 2.2
+    },
+    {
+      "web_name": "E.Le F\u00e9e",
+      "team_name": "Sunderland",
+      "position": "MID",
+      "price_m": 5.7,
+      "total_points": 50,
+      "form": 5.8,
+      "selected_by_percent": 3.1
     }
   ],
   "injury_watch": [
-    {
-      "web_name": "Raya",
-      "team_name": "Arsenal",
-      "position": "GKP",
-      "price_m": 6.2,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
-    },
     {
       "web_name": "Saka",
       "team_name": "Arsenal",
@@ -2590,11 +2582,11 @@
         "position": "DEF",
         "on_bench": false,
         "fixtures": "FUL (H) FDR 2",
-        "expected_points": 6.06,
+        "expected_points": 6.11,
         "form": 8.0,
         "season_ppg": 5.83,
-        "threat": 1.92,
-        "minutes_security": 0.99,
+        "threat": 1.93,
+        "minutes_security": 1.0,
         "fixture_factor": 1.2,
         "availability": 1.0,
         "reason": "5.8 pts/game this season, 8.0 in last 4; easy fixture"
@@ -2641,14 +2633,14 @@
         "position": "MID",
         "on_bench": false,
         "fixtures": "BHA (H) FDR 4",
-        "expected_points": 4.45,
+        "expected_points": 4.5,
         "form": 6.0,
         "season_ppg": 6.33,
-        "threat": 2.1,
-        "minutes_security": 0.99,
+        "threat": 2.11,
+        "minutes_security": 1.0,
         "fixture_factor": 0.9,
         "availability": 1.0,
-        "reason": "6.3 pts/game this season, 6.0 in last 4; tough fixture; xGI 0.53/GW"
+        "reason": "6.3 pts/game this season, 6.0 in last 4; tough fixture; xGI 0.54/GW"
       },
       {
         "gameweek": 13,
@@ -2675,11 +2667,11 @@
         "position": "MID",
         "on_bench": false,
         "fixtures": "BOU (A) FDR 4",
-        "expected_points": 4.09,
+        "expected_points": 4.12,
         "form": 4.5,
         "season_ppg": 6.33,
         "threat": 2.62,
-        "minutes_security": 0.99,
+        "minutes_security": 1.0,
         "fixture_factor": 0.85,
         "availability": 1.0,
         "reason": "6.3 pts/game this season, 4.5 in last 4; tough fixture; xGI 0.65/GW"
@@ -2692,14 +2684,14 @@
         "position": "DEF",
         "on_bench": false,
         "fixtures": "BOU (A) FDR 4",
-        "expected_points": 3.67,
+        "expected_points": 3.72,
         "form": 4.5,
         "season_ppg": 6.5,
-        "threat": 1.94,
-        "minutes_security": 0.91,
+        "threat": 1.96,
+        "minutes_security": 0.92,
         "fixture_factor": 0.85,
         "availability": 1.0,
-        "reason": "6.5 pts/game this season, 4.5 in last 4; tough fixture; xGI 0.44/GW"
+        "reason": "6.5 pts/game this season, 4.5 in last 4; tough fixture; xGI 0.45/GW"
       },
       {
         "gameweek": 13,
@@ -2709,11 +2701,11 @@
         "position": "DEF",
         "on_bench": true,
         "fixtures": "MUN (H) FDR 3",
-        "expected_points": 3.51,
+        "expected_points": 3.54,
         "form": 4.25,
         "season_ppg": 4.75,
         "threat": 0.48,
-        "minutes_security": 0.99,
+        "minutes_security": 1.0,
         "fixture_factor": 1.05,
         "availability": 1.0,
         "reason": "4.8 pts/game this season, 4.2 in last 4; average fixture"
