@@ -1,0 +1,153 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "name": "df9c05ea62bc9cf24ea2",
+  "position": {
+    "x": 796,
+    "y": 220,
+    "z": 2002,
+    "height": 240,
+    "width": 460,
+    "tabOrder": 2002
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_fixture_swing"
+                    }
+                  },
+                  "Property": "team"
+                }
+              },
+              "queryRef": "fact_fixture_swing.team",
+              "nativeQueryRef": "team",
+              "displayName": "Club"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_fixture_swing"
+                    }
+                  },
+                  "Property": "fdr_next"
+                }
+              },
+              "queryRef": "fact_fixture_swing.fdr_next",
+              "nativeQueryRef": "fdr_next",
+              "displayName": "Next 3"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_fixture_swing"
+                    }
+                  },
+                  "Property": "fdr_after"
+                }
+              },
+              "queryRef": "fact_fixture_swing.fdr_after",
+              "nativeQueryRef": "fdr_after",
+              "displayName": "After"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_fixture_swing"
+                    }
+                  },
+                  "Property": "swing"
+                }
+              },
+              "queryRef": "fact_fixture_swing.swing",
+              "nativeQueryRef": "swing",
+              "displayName": "Swing"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_fixture_swing"
+                    }
+                  },
+                  "Property": "outlook"
+                }
+              },
+              "queryRef": "fact_fixture_swing.outlook",
+              "nativeQueryRef": "outlook",
+              "displayName": "Outlook"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_fixture_swing"
+                    }
+                  },
+                  "Property": "top10k_assets_per_manager"
+                }
+              },
+              "queryRef": "fact_fixture_swing.top10k_assets_per_manager",
+              "nativeQueryRef": "top10k_assets_per_manager",
+              "displayName": "Top 10k assets"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_fixture_swing"
+                  }
+                },
+                "Property": "swing"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Fixture swings (next 3 vs the 3 after)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

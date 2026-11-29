@@ -380,6 +380,214 @@ table _Measures
 		formatString: £0.0
 		lineageTag: 07cf6d20-9c7a-5e1a-9d2e-f55a2d7bcfa5
 
+	measure 'Top 10k Latest GW' = CALCULATE ( MAX ( fact_top10k_ownership[gameweek] ), ALL ( fact_top10k_ownership ) )
+		formatString: 0
+		lineageTag: 2585d371-3cad-5021-8237-05a324b2639c
+
+	measure 'Top 10k Sample Size' =
+			VAR g = [Top 10k Latest GW]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_ownership[sample_size] ), ALL ( fact_top10k_ownership ), fact_top10k_ownership[gameweek] = g )
+		formatString: 0
+		lineageTag: 60fbd1b3-a7bc-5394-87bf-7b546d10165d
+
+	measure 'Top 10k Ownership %' =
+			VAR g = [Top 10k Latest GW]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_ownership[ownership] ), fact_top10k_ownership[gameweek] = g )
+		formatString: 0%
+		lineageTag: 7da41ba7-585b-5092-b6ca-f1cb1f686b01
+
+	measure 'Top 10k EO %' =
+			VAR g = [Top 10k Latest GW]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_ownership[effective_ownership] ), fact_top10k_ownership[gameweek] = g )
+		formatString: 0%
+		lineageTag: 811d3e7a-1753-54ee-a1a0-5f45c555a2ca
+
+	measure 'Top 10k Captain %' =
+			VAR g = [Top 10k Latest GW]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_ownership[captain_share] ), fact_top10k_ownership[gameweek] = g )
+		formatString: 0%
+		lineageTag: 2390dfcf-96ac-5d57-9422-11c9b2aab2db
+
+	measure 'Overall Ownership %' =
+			VAR g = [Top 10k Latest GW]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_ownership[overall_ownership] ), fact_top10k_ownership[gameweek] = g )
+		formatString: 0.0%
+		lineageTag: b2bf8055-2817-5000-86c8-31784d0fe2bc
+
+	measure 'Top 10k Net Bought %' =
+			VAR g = [Top 10k Latest GW]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_ownership[net_transfers_share] ), fact_top10k_ownership[gameweek] = g )
+		formatString: +0%;-0%;0%
+		lineageTag: 2a2dc7a8-f577-5d93-985d-a7e9fa49ace2
+
+	measure 'Top 10k EO Not Owned' =
+			VAR g = [Top 10k Latest GW]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_ownership[effective_ownership] ), fact_top10k_ownership[i_own] = FALSE (), fact_top10k_ownership[gameweek] = g )
+		formatString: 0%
+		lineageTag: 8a1fb638-3144-51c3-99d8-8fbafb371755
+
+	measure 'Haul Cost (Places)' =
+			VAR rpp = MAX ( fact_transfer_suggestion[ranks_per_point] )
+			RETURN
+			    IF ( NOT ISBLANK ( [Top 10k EO Not Owned] ), - ROUND ( 12 * [Top 10k EO Not Owned] * rpp, 0 ) )
+		formatString: #,0
+		lineageTag: f9b93bd8-95d1-5c45-b2ce-e809c2a81738
+
+	measure 'Best Transfer' =
+			VAR r = FILTER ( fact_transfer_suggestion, fact_transfer_suggestion[list] = "best_points" && fact_transfer_suggestion[rank] = 1 )
+			RETURN
+			    COALESCE ( MAXX ( r, fact_transfer_suggestion[out_name] & " → " & fact_transfer_suggestion[in_name] ), "Roll the transfer" )
+		lineageTag: 78489c6a-4353-5f76-a359-4d35c37ec9bb
+
+	measure 'Best Transfer Gain' = MAXX ( FILTER ( fact_transfer_suggestion, fact_transfer_suggestion[list] = "best_points" && fact_transfer_suggestion[rank] = 1 ), fact_transfer_suggestion[net_gain] )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 95f715f6-acbf-53df-ab4d-3437eed24a4a
+
+	measure 'Best Transfer Places' = MAXX ( FILTER ( fact_transfer_suggestion, fact_transfer_suggestion[list] = "best_points" && fact_transfer_suggestion[rank] = 1 ), fact_transfer_suggestion[expected_rank_change] )
+		formatString: +#,0;-#,0;0
+		lineageTag: 6ab562ed-41f5-5880-a7c4-5f40f5c3c0a8
+
+	measure 'Ranks per Point' = MAX ( fact_transfer_suggestion[ranks_per_point] )
+		formatString: #,0
+		lineageTag: b8cbfcb9-e217-5d83-8ce5-4823e6cb41e5
+
+	measure 'Transfer Gain (Best)' = CALCULATE ( SUM ( fact_transfer_suggestion[net_gain] ), fact_transfer_suggestion[list] = "best_points" )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: fe3dc16d-3a19-5881-a1a4-cd16330e01ed
+
+	measure 'Transfer Places (Best)' = CALCULATE ( SUM ( fact_transfer_suggestion[expected_rank_change] ), fact_transfer_suggestion[list] = "best_points" )
+		formatString: +#,0;-#,0;0
+		lineageTag: 0241cf92-1d77-5584-b2ae-745c5c7befd6
+
+	measure 'Transfer Gain (Follow)' = CALCULATE ( SUM ( fact_transfer_suggestion[net_gain] ), fact_transfer_suggestion[list] = "follow_top10k" )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: fdcda6d4-172c-520a-b194-13e4286a4755
+
+	measure 'Transfer Places (Follow)' = CALCULATE ( SUM ( fact_transfer_suggestion[expected_rank_change] ), fact_transfer_suggestion[list] = "follow_top10k" )
+		formatString: +#,0;-#,0;0
+		lineageTag: 709a1f1f-16ec-57cd-a93a-b6d7f835479b
+
+	measure 'Incoming Top 10k EO' = MAX ( fact_transfer_suggestion[eo_in] )
+		formatString: 0%
+		lineageTag: c727d447-965a-5278-9d8a-be97337a5fa9
+
+	measure 'Haul Risk Covered' = MAX ( fact_transfer_suggestion[risk_removed_ranks] )
+		formatString: #,0
+		lineageTag: 8482e002-fa8b-5855-8ab5-2951321f2b51
+
+	measure 'Haul Risk Added' = MAX ( fact_transfer_suggestion[risk_added_ranks] )
+		formatString: #,0
+		lineageTag: ba9bb309-1fee-5a3d-a51a-d1d4e7225917
+
+	measure 'Planner Gameweek' = CALCULATE ( MAX ( fact_top10k_xeo[gameweek] ), ALL ( fact_top10k_xeo ) )
+		formatString: 0
+		lineageTag: 2a020eb6-4a73-58e6-9f6a-8c75f045be36
+
+	measure 'xEO %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[xeo] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: 53125eb9-59fe-5b9c-881d-a202cd99e0bb
+
+	measure 'xOwn %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[xown] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: e750d817-7463-56e3-b725-bba55f96abb8
+
+	measure 'xCaptain %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[xcaptain] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: 2a427b38-083c-5a84-b6c9-407f2c75cad9
+
+	measure 'Own Now %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[own_now] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: fc0418ab-9df9-5c9b-a207-559f1159e83c
+
+	measure 'Predicted In %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[predicted_in] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: 139d31a8-2570-5acf-a12e-77c62c0d6a6a
+
+	measure 'Predicted Out %' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[predicted_out] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0%
+		lineageTag: f7992df9-7463-5b1b-a662-3935dd43e973
+
+	measure 'My Multiplier (Plan)' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[my_multiplier] ), fact_top10k_xeo[gameweek] = g )
+		formatString: 0
+		lineageTag: 11a969ae-e115-54b3-8cba-ceb616f9b05d
+
+	measure 'Exposure Pts' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( SUM ( fact_top10k_xeo[exposure_pts] ), fact_top10k_xeo[gameweek] = g )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 3dfc80ad-1ac9-5fd7-94ab-dce00c99d956
+
+	measure 'xEO Haul Risk (Places)' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( MAX ( fact_top10k_xeo[haul_risk_ranks] ), fact_top10k_xeo[gameweek] = g )
+		formatString: #,0
+		lineageTag: 4d3c8bee-a802-5ff4-a9a2-c559489376a6
+
+	measure 'Expected Edge Pts' =
+			VAR g = [Planner Gameweek]
+			RETURN
+			    CALCULATE ( SUM ( fact_top10k_xeo[exposure_pts] ), fact_top10k_xeo[gameweek] = g, ALL ( fact_top10k_xeo ) )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: ca915932-87d8-58a9-9189-38d97bf7aa3f
+
+	measure 'Expected Edge Places' = ROUND ( [Expected Edge Pts] * [Ranks per Point], 0 )
+		formatString: +#,0;-#,0;0
+		lineageTag: 6c52d500-2182-5e91-9517-e9fc9539c14c
+
+	measure 'FPL Net Transfers' = SUM ( fact_fpl_transfers_daily[net_transfers] )
+		formatString: +#,0;-#,0;0
+		lineageTag: 7f4bc4ef-dfb4-5187-8306-ff04f6338c1b
+
+	measure 'Plan Value' = MAX ( fact_top10k_plan_summary[value] )
+		formatString: 0.00
+		lineageTag: 9064c095-63d5-5cf9-944d-869ce8112c1d
+
+	measure 'Top 10k 2+ FT %' = CALCULATE ( MAX ( fact_top10k_plan_summary[value] ), fact_top10k_plan_summary[metric] = "ft_2plus_share" )
+		formatString: 0%
+		lineageTag: 305dfffc-24b4-5f84-a63f-ed2674a3a3f7
+
+	measure 'Top 10k Wildcard Left %' = CALCULATE ( MAX ( fact_top10k_plan_summary[value] ), fact_top10k_plan_summary[metric] = "wildcard_left_share" )
+		formatString: 0%
+		lineageTag: 0317a13d-b4c5-5c2a-81d6-887f734a2769
+
+	measure 'Top 10k Free Hit Left %' = CALCULATE ( MAX ( fact_top10k_plan_summary[value] ), fact_top10k_plan_summary[metric] = "freehit_left_share" )
+		formatString: 0%
+		lineageTag: 0a91ce9e-50f8-5a07-a2c7-b1a34ead7901
+
+	measure 'Top 10k Avg Bank' = CALCULATE ( MAX ( fact_top10k_plan_summary[value] ), fact_top10k_plan_summary[metric] = "bank_avg" )
+		formatString: £0.0m
+		lineageTag: 7150d081-ee7f-55fb-95da-268134b2743b
+
 	column Column1
 		dataType: string
 		isHidden

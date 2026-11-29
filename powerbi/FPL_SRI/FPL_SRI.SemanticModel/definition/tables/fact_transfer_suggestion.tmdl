@@ -1,0 +1,306 @@
+table fact_transfer_suggestion
+	lineageTag: 2e1be3c6-0b3d-5ec9-86aa-3a58300e309b
+
+	column list
+		dataType: string
+		lineageTag: c916fb9a-c4a2-5122-9152-3a615948f7ca
+		summarizeBy: none
+		sourceColumn: list
+
+		annotation SummarizationSetBy = Automatic
+
+	column rank
+		dataType: int64
+		formatString: 0
+		lineageTag: c60c0113-e061-52f0-b58e-2ef24d60a303
+		summarizeBy: none
+		sourceColumn: rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column next_gameweek
+		dataType: double
+		formatString: 0.0
+		lineageTag: da8d7c64-f979-5ff0-adfc-3150a97d00ce
+		summarizeBy: none
+		sourceColumn: next_gameweek
+
+		annotation SummarizationSetBy = Automatic
+
+	column horizon_gws
+		dataType: int64
+		formatString: 0
+		lineageTag: dce001aa-0d5c-5ef1-b2a1-fa3d55b76dea
+		summarizeBy: none
+		sourceColumn: horizon_gws
+
+		annotation SummarizationSetBy = Automatic
+
+	column out_player_id
+		dataType: int64
+		formatString: 0
+		lineageTag: b604ce97-33bc-5670-a93f-880125ff8985
+		summarizeBy: none
+		sourceColumn: out_player_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column out_name
+		dataType: string
+		lineageTag: 57441180-4d4e-5ee6-b7d9-3c119e5e2a11
+		summarizeBy: none
+		sourceColumn: out_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column in_player_id
+		dataType: int64
+		formatString: 0
+		lineageTag: b2e95d57-f3c6-5cfd-bb21-5f38990fadac
+		summarizeBy: none
+		sourceColumn: in_player_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column in_name
+		dataType: string
+		lineageTag: 6f88a8ab-6ba8-508a-a6fe-a9c1b55c3f3d
+		summarizeBy: none
+		sourceColumn: in_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column position
+		dataType: string
+		lineageTag: e7ccdc59-efbc-51fa-aab9-19c8e629de4b
+		summarizeBy: none
+		sourceColumn: position
+
+		annotation SummarizationSetBy = Automatic
+
+	column in_team
+		dataType: string
+		lineageTag: 2d652276-62b0-54de-8115-a03fd4948492
+		summarizeBy: none
+		sourceColumn: in_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column sell_price_m
+		dataType: double
+		formatString: 0.0
+		lineageTag: 20b749ca-8d09-544b-a366-203d0a56cdb2
+		summarizeBy: none
+		sourceColumn: sell_price_m
+
+		annotation SummarizationSetBy = Automatic
+
+	column buy_price_m
+		dataType: double
+		formatString: 0.0
+		lineageTag: b8086614-2f83-5689-8d66-81a50e8fd095
+		summarizeBy: none
+		sourceColumn: buy_price_m
+
+		annotation SummarizationSetBy = Automatic
+
+	column bank_after_m
+		dataType: double
+		formatString: 0.0
+		lineageTag: 3748e5ef-23eb-53fc-98e6-113cdbb1571c
+		summarizeBy: none
+		sourceColumn: bank_after_m
+
+		annotation SummarizationSetBy = Automatic
+
+	column xp_out
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1c1af72d-8620-5d14-82e5-84bb546c3e18
+		summarizeBy: none
+		sourceColumn: xp_out
+
+		annotation SummarizationSetBy = Automatic
+
+	column xp_in
+		dataType: double
+		formatString: 0.0
+		lineageTag: ac8c0700-4752-5377-b8be-236461c762cf
+		summarizeBy: none
+		sourceColumn: xp_in
+
+		annotation SummarizationSetBy = Automatic
+
+	column xp_gain
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6324ae5c-7095-5283-a346-4f0f3560bdb5
+		summarizeBy: none
+		sourceColumn: xp_gain
+
+		annotation SummarizationSetBy = Automatic
+
+	column hit_cost
+		dataType: double
+		formatString: 0.0
+		lineageTag: ff44376a-acfc-587d-ae5e-adeedbb03f28
+		summarizeBy: none
+		sourceColumn: hit_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_gain
+		dataType: double
+		formatString: 0.0
+		lineageTag: 2f49e7e9-baf4-592c-8b12-2a144466ee84
+		summarizeBy: none
+		sourceColumn: net_gain
+
+		annotation SummarizationSetBy = Automatic
+
+	column ranks_per_point
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1cb793c6-c2ae-57b2-bd18-0cb1f0b2dd90
+		summarizeBy: none
+		sourceColumn: ranks_per_point
+
+		annotation SummarizationSetBy = Automatic
+
+	column expected_rank_change
+		dataType: double
+		formatString: 0.0
+		lineageTag: affc0fb2-2ddd-5e9f-83e1-969862968123
+		summarizeBy: none
+		sourceColumn: expected_rank_change
+
+		annotation SummarizationSetBy = Automatic
+
+	column eo_out
+		dataType: double
+		formatString: 0%
+		lineageTag: 02338aad-b4a4-552f-a977-7b8b6ff87e07
+		summarizeBy: none
+		sourceColumn: eo_out
+
+		annotation SummarizationSetBy = Automatic
+
+	column eo_in
+		dataType: double
+		formatString: 0%
+		lineageTag: d46949d5-d31c-5d07-b599-156e6aa3f9cb
+		summarizeBy: none
+		sourceColumn: eo_in
+
+		annotation SummarizationSetBy = Automatic
+
+	column own_in_top10k
+		dataType: double
+		formatString: 0%
+		lineageTag: 023e2285-0498-5998-a5cc-bdd65fe66229
+		summarizeBy: none
+		sourceColumn: own_in_top10k
+
+		annotation SummarizationSetBy = Automatic
+
+	column own_in_overall
+		dataType: double
+		formatString: 0%
+		lineageTag: 0d6f6fcf-69a4-541a-bfcd-9e61c335d4c2
+		summarizeBy: none
+		sourceColumn: own_in_overall
+
+		annotation SummarizationSetBy = Automatic
+
+	column top10k_net_transfers_share
+		dataType: double
+		formatString: 0%
+		lineageTag: c0a22167-0574-5176-94b6-90023cb16240
+		summarizeBy: none
+		sourceColumn: top10k_net_transfers_share
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_added_ranks
+		dataType: double
+		formatString: 0.0
+		lineageTag: ce7a3795-4317-516d-b948-9884b51aabbd
+		summarizeBy: none
+		sourceColumn: risk_added_ranks
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_removed_ranks
+		dataType: double
+		formatString: 0.0
+		lineageTag: 80e4c83f-612a-5fc5-b033-61dbee636df9
+		summarizeBy: none
+		sourceColumn: risk_removed_ranks
+
+		annotation SummarizationSetBy = Automatic
+
+	column style
+		dataType: string
+		lineageTag: f7db250a-c29e-513f-a967-4dcde45f1226
+		summarizeBy: none
+		sourceColumn: style
+
+		annotation SummarizationSetBy = Automatic
+
+	column fixtures_in
+		dataType: string
+		lineageTag: 4b3a3eea-15f1-5778-a91a-6474f8f83469
+		summarizeBy: none
+		sourceColumn: fixtures_in
+
+		annotation SummarizationSetBy = Automatic
+
+	column reason
+		dataType: string
+		lineageTag: 3f9555f1-4be0-5105-bf60-8030bf58e6f3
+		summarizeBy: none
+		sourceColumn: reason
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_transfer_suggestion = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "fact_transfer_suggestion.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"list", type text},
+				        {"rank", Int64.Type},
+				        {"next_gameweek", type number},
+				        {"horizon_gws", Int64.Type},
+				        {"out_player_id", Int64.Type},
+				        {"out_name", type text},
+				        {"in_player_id", Int64.Type},
+				        {"in_name", type text},
+				        {"position", type text},
+				        {"in_team", type text},
+				        {"sell_price_m", type number},
+				        {"buy_price_m", type number},
+				        {"bank_after_m", type number},
+				        {"xp_out", type number},
+				        {"xp_in", type number},
+				        {"xp_gain", type number},
+				        {"hit_cost", type number},
+				        {"net_gain", type number},
+				        {"ranks_per_point", type number},
+				        {"expected_rank_change", type number},
+				        {"eo_out", type number},
+				        {"eo_in", type number},
+				        {"own_in_top10k", type number},
+				        {"own_in_overall", type number},
+				        {"top10k_net_transfers_share", type number},
+				        {"risk_added_ranks", type number},
+				        {"risk_removed_ranks", type number},
+				        {"style", type text},
+				        {"fixtures_in", type text},
+				        {"reason", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

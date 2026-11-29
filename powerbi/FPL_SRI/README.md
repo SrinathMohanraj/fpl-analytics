@@ -1,10 +1,10 @@
 # FPL_SRI Power BI project
 
 A ready-made Power BI project (PBIP) with the whole report already built:
-the 14 tables loaded from this repo's `data/powerbi/` CSVs (7 star-schema
-tables plus the daily history tables `fact_value_daily` and `fact_price_daily`, the three rival tracker tables and the two captain picker tables),
-the 19 relationships, all measures from `measures.dax` plus a few extras, the
-`fpl_theme.json` theme, and seven pages:
+the 20 tables loaded from this repo's `data/powerbi/` CSVs (7 star-schema
+tables plus the daily history tables `fact_value_daily` and `fact_price_daily`, the three rival tracker tables, the two captain picker tables, the two transfer suggester tables and the four top-10k planner tables),
+the 24 relationships, all measures from `measures.dax` plus a few extras, the
+`fpl_theme.json` theme, and nine pages:
 
 1. **Season overview**: total points, overall rank, rank change, team value,
    bench points wasted and hits cards, the inverted overall rank line (log
@@ -24,6 +24,21 @@ the 19 relationships, all measures from `measures.dax` plus a few extras, the
    (picker's captain vs yours vs the best starter per gameweek).
 7. **Rivals**: your league rank, points behind the leader, standings,
    league rank by gameweek per team, and who the league owns and captains.
+8. **Transfers**: the best transfer with its expected points gain and
+   roughly how many places it's worth, places per point at your rank, the
+   best transfers by expected points, "follow the top 10k" swaps, top-10k
+   ownership and EO against everyone's, and the top-10k players you don't own
+   with what their haul would cost you. Uses `fact_top10k_ownership` (one row
+   per player per gameweek; the measures show the latest gameweek) and
+   `fact_transfer_suggestion` (the `list` column says best_points or
+   follow_top10k).
+9. **Top 10k planner**: projected effective ownership at the next deadline
+   (xEO, from a model of the top 10k's likely transfers, XIs and captains)
+   with my exposure, the expected edge on the top 10k in points and places,
+   everyone's net transfers day by day, fixture swings, and the top 10k's
+   free transfers, bank and chips left. Tables: `fact_top10k_xeo`,
+   `fact_fpl_transfers_daily`, `fact_fixture_swing`,
+   `fact_top10k_plan_summary`.
 
 The daily history tables (used on the Team value page) have these measures: **Team Value Today**, **Team Value Change Today**, **Team
 Value Change Since Tracking**, **Price Change**, **My Squad Price Change** and

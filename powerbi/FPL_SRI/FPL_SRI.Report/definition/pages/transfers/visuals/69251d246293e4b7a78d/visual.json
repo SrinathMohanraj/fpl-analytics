@@ -1,0 +1,198 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "name": "69251d246293e4b7a78d",
+  "position": {
+    "x": 24,
+    "y": 220,
+    "z": 2000,
+    "height": 240,
+    "width": 760,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_transfer_suggestion"
+                    }
+                  },
+                  "Property": "out_name"
+                }
+              },
+              "queryRef": "fact_transfer_suggestion.out_name",
+              "nativeQueryRef": "out_name",
+              "displayName": "Out"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_transfer_suggestion"
+                    }
+                  },
+                  "Property": "in_name"
+                }
+              },
+              "queryRef": "fact_transfer_suggestion.in_name",
+              "nativeQueryRef": "in_name",
+              "displayName": "In"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_transfer_suggestion"
+                    }
+                  },
+                  "Property": "position"
+                }
+              },
+              "queryRef": "fact_transfer_suggestion.position",
+              "nativeQueryRef": "position",
+              "displayName": "Pos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Transfer Gain (Best)"
+                }
+              },
+              "queryRef": "_Measures.Transfer Gain (Best)",
+              "nativeQueryRef": "Transfer Gain (Best)",
+              "displayName": "Exp. pts"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Transfer Places (Best)"
+                }
+              },
+              "queryRef": "_Measures.Transfer Places (Best)",
+              "nativeQueryRef": "Transfer Places (Best)",
+              "displayName": "≈ places"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Incoming Top 10k EO"
+                }
+              },
+              "queryRef": "_Measures.Incoming Top 10k EO",
+              "nativeQueryRef": "Incoming Top 10k EO",
+              "displayName": "Top 10k EO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Haul Risk Covered"
+                }
+              },
+              "queryRef": "_Measures.Haul Risk Covered",
+              "nativeQueryRef": "Haul Risk Covered",
+              "displayName": "Covers"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Haul Risk Added"
+                }
+              },
+              "queryRef": "_Measures.Haul Risk Added",
+              "nativeQueryRef": "Haul Risk Added",
+              "displayName": "Risks"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_transfer_suggestion"
+                    }
+                  },
+                  "Property": "reason"
+                }
+              },
+              "queryRef": "fact_transfer_suggestion.reason",
+              "nativeQueryRef": "reason",
+              "displayName": "Why"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Transfer Gain (Best)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Best transfers by expected points'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

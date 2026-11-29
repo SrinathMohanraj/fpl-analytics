@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "name": "46b878dfec7c9df7e8f8",
+  "position": {
+    "x": 24,
+    "y": 470,
+    "z": 2001,
+    "height": 238,
+    "width": 760,
+    "tabOrder": 2001
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_fpl_transfers_daily"
+                    }
+                  },
+                  "Property": "web_name"
+                }
+              },
+              "queryRef": "fact_fpl_transfers_daily.web_name",
+              "nativeQueryRef": "web_name",
+              "displayName": "Player"
+            }
+          ]
+        },
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_fpl_transfers_daily"
+                    }
+                  },
+                  "Property": "snapshot_date"
+                }
+              },
+              "queryRef": "fact_fpl_transfers_daily.snapshot_date",
+              "nativeQueryRef": "snapshot_date",
+              "displayName": "Day"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "FPL Net Transfers"
+                }
+              },
+              "queryRef": "_Measures.FPL Net Transfers",
+              "nativeQueryRef": "FPL Net Transfers",
+              "displayName": "Net transfers"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Everyone's net transfers, day by day'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "name": "0adf5972c4b000b4fb9b",
+  "position": {
+    "x": 796,
+    "y": 220,
+    "z": 2002,
+    "height": 240,
+    "width": 460,
+    "tabOrder": 2002
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_top10k_ownership"
+                    }
+                  },
+                  "Property": "web_name"
+                }
+              },
+              "queryRef": "fact_top10k_ownership.web_name",
+              "nativeQueryRef": "web_name",
+              "displayName": "Player"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_top10k_ownership"
+                    }
+                  },
+                  "Property": "team"
+                }
+              },
+              "queryRef": "fact_top10k_ownership.team",
+              "nativeQueryRef": "team",
+              "displayName": "Team"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Top 10k Ownership %"
+                }
+              },
+              "queryRef": "_Measures.Top 10k Ownership %",
+              "nativeQueryRef": "Top 10k Ownership %",
+              "displayName": "Top 10k own"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Top 10k EO %"
+                }
+              },
+              "queryRef": "_Measures.Top 10k EO %",
+              "nativeQueryRef": "Top 10k EO %",
+              "displayName": "EO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Overall Ownership %"
+                }
+              },
+              "queryRef": "_Measures.Overall Ownership %",
+              "nativeQueryRef": "Overall Ownership %",
+              "displayName": "Overall own"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Top 10k Net Bought %"
+                }
+              },
+              "queryRef": "_Measures.Top 10k Net Bought %",
+              "nativeQueryRef": "Top 10k Net Bought %",
+              "displayName": "Net bought"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Top 10k EO %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top 10k ownership vs everyone'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

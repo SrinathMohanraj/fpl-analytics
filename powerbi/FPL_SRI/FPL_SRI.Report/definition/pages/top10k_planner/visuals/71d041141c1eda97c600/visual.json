@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "name": "71d041141c1eda97c600",
+  "position": {
+    "x": 796,
+    "y": 470,
+    "z": 2003,
+    "height": 238,
+    "width": 460,
+    "tabOrder": 2003
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_top10k_plan_summary"
+                    }
+                  },
+                  "Property": "label"
+                }
+              },
+              "queryRef": "fact_top10k_plan_summary.label",
+              "nativeQueryRef": "label",
+              "displayName": "Top 10k resources"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Plan Value"
+                }
+              },
+              "queryRef": "_Measures.Plan Value",
+              "nativeQueryRef": "Plan Value",
+              "displayName": "Value"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'What the top 10k have to plan with'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

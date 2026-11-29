@@ -73,3 +73,23 @@ relationship 040c6a60-abf6-5ab0-8d6f-06ec34246257
 relationship 65f2c79b-13f2-5b2d-af71-6c991096bc44
 	fromColumn: fact_captain_backtest.gameweek
 	toColumn: dim_gameweek.gameweek
+
+relationship 5216bde6-bea4-5b24-8165-3842cfff3a7f
+	fromColumn: fact_top10k_ownership.player_id
+	toColumn: dim_player.player_id
+
+relationship b25d4ec4-6d90-5875-96be-d3dfee4cf68f
+	fromColumn: fact_top10k_ownership.gameweek
+	toColumn: dim_gameweek.gameweek
+
+relationship b0129b68-3937-5ebb-a595-f2f8450d0e54
+	fromColumn: fact_top10k_xeo.player_id
+	toColumn: dim_player.player_id
+
+relationship 298537ad-99ad-5461-b4bb-4727f23db0a1
+	fromColumn: fact_fpl_transfers_daily.player_id
+	toColumn: dim_player.player_id
+
+relationship 1bad60af-c530-5ccc-8832-807eff00f13b
+	fromColumn: fact_fixture_swing.team_id
+	toColumn: dim_team.team_id

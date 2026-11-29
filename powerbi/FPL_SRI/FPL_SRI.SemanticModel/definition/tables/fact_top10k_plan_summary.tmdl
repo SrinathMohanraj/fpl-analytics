@@ -1,0 +1,42 @@
+table fact_top10k_plan_summary
+	lineageTag: 5539f058-a4ac-56b2-ad53-abad0be17ff1
+
+	column metric
+		dataType: string
+		lineageTag: 1bfb897f-6160-567b-b430-fe210a944dc6
+		summarizeBy: none
+		sourceColumn: metric
+
+		annotation SummarizationSetBy = Automatic
+
+	column value
+		dataType: double
+		formatString: 0.0
+		lineageTag: 02907cac-f81d-57e8-8c33-8af64f046f21
+		summarizeBy: none
+		sourceColumn: value
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: 6556dbe1-e616-58f3-b7b2-8260404da825
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_top10k_plan_summary = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "fact_top10k_plan_summary.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"metric", type text},
+				        {"value", type number},
+				        {"label", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
