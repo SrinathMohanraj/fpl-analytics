@@ -1,0 +1,183 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "name": "fd1d7df0e3d652269a76",
+  "position": {
+    "x": 24,
+    "y": 220,
+    "z": 2000,
+    "height": 488,
+    "width": 740,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_pick"
+                    }
+                  },
+                  "Property": "slot"
+                }
+              },
+              "queryRef": "fact_lineup_pick.slot",
+              "nativeQueryRef": "slot",
+              "displayName": "#"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_pick"
+                    }
+                  },
+                  "Property": "role"
+                }
+              },
+              "queryRef": "fact_lineup_pick.role",
+              "nativeQueryRef": "role",
+              "displayName": "Role"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_pick"
+                    }
+                  },
+                  "Property": "web_name"
+                }
+              },
+              "queryRef": "fact_lineup_pick.web_name",
+              "nativeQueryRef": "web_name",
+              "displayName": "Player"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_pick"
+                    }
+                  },
+                  "Property": "position"
+                }
+              },
+              "queryRef": "fact_lineup_pick.position",
+              "nativeQueryRef": "position",
+              "displayName": "Pos"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_pick"
+                    }
+                  },
+                  "Property": "fixtures"
+                }
+              },
+              "queryRef": "fact_lineup_pick.fixtures",
+              "nativeQueryRef": "fixtures",
+              "displayName": "Fixture"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Lineup XP"
+                }
+              },
+              "queryRef": "_Measures.Lineup XP",
+              "nativeQueryRef": "Lineup XP",
+              "displayName": "Exp. pts"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_pick"
+                    }
+                  },
+                  "Property": "change"
+                }
+              },
+              "queryRef": "fact_lineup_pick.change",
+              "nativeQueryRef": "change",
+              "displayName": "Change"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_pick"
+                    }
+                  },
+                  "Property": "reason"
+                }
+              },
+              "queryRef": "fact_lineup_pick.reason",
+              "nativeQueryRef": "reason",
+              "displayName": "Why"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_lineup_pick"
+                  }
+                },
+                "Property": "slot"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Recommended XI and bench order'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

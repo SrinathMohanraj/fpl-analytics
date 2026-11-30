@@ -588,6 +588,54 @@ table _Measures
 		formatString: £0.0m
 		lineageTag: 7150d081-ee7f-55fb-95da-268134b2743b
 
+	measure 'Lineup Gameweek' = MAX ( fact_lineup_pick[gameweek] )
+		formatString: 0
+		lineageTag: a1ead982-b0d0-5bc3-943e-88e0d9501ce6
+
+	measure 'Lineup Formation' =
+			VAR s = FILTER ( fact_lineup_pick, fact_lineup_pick[starts] = TRUE () )
+			RETURN
+			    COUNTROWS ( FILTER ( s, fact_lineup_pick[position] = "DEF" ) ) & "-"
+			    & COUNTROWS ( FILTER ( s, fact_lineup_pick[position] = "MID" ) ) & "-"
+			    & COUNTROWS ( FILTER ( s, fact_lineup_pick[position] = "FWD" ) )
+		lineageTag: 7aaea884-5595-5f18-95e0-05f9df582016
+
+	measure 'Lineup Expected Points' = CALCULATE ( SUM ( fact_lineup_pick[expected_points] ), fact_lineup_pick[starts] = TRUE () )
+		formatString: 0.0
+		lineageTag: beef6e85-f775-5f07-915c-ee1c84a07399
+
+	measure 'Current XI Expected Points' = CALCULATE ( SUM ( fact_lineup_pick[expected_points] ), fact_lineup_pick[currently_starting] = TRUE () )
+		formatString: 0.0
+		lineageTag: 61dbb23a-d5a9-5403-a9b6-9e4a7590f29b
+
+	measure 'Lineup xP Gain' = [Lineup Expected Points] - [Current XI Expected Points]
+		formatString: +0.0;-0.0;0.0
+		lineageTag: cd261cd8-5a8c-551b-8b07-3c8b00082230
+
+	measure 'Lineup Changes' = CALCULATE ( COUNTROWS ( fact_lineup_pick ), fact_lineup_pick[change] = "Start him" ) + 0
+		formatString: 0
+		lineageTag: ff5ee49c-cae3-52ed-bee7-49c4acae58c1
+
+	measure 'Lineup XP' = SUM ( fact_lineup_pick[expected_points] )
+		formatString: 0.0
+		lineageTag: 1e128f48-66c5-5937-91bc-152394cd1c39
+
+	measure 'Backtest My Bench Points' = SUM ( fact_lineup_backtest[my_bench_points] )
+		formatString: 0
+		lineageTag: a43eebb4-c134-55af-ac00-5f83fee9be00
+
+	measure 'Decider Bench Points' = SUM ( fact_lineup_backtest[decider_bench_points] )
+		formatString: 0
+		lineageTag: 4a76aef8-a8a9-5926-a9b5-b51ac709ff6d
+
+	measure 'Hindsight Bench Points' = SUM ( fact_lineup_backtest[best_bench_points] )
+		formatString: 0
+		lineageTag: 52dd58b6-ac33-5db0-bbe4-dc515c330c34
+
+	measure 'Bench Points Saved' = SUM ( fact_lineup_backtest[decider_vs_me] )
+		formatString: +0;-0;0
+		lineageTag: 70c68007-1474-5204-bc54-a692d941a739
+
 	column Column1
 		dataType: string
 		isHidden

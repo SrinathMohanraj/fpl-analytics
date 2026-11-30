@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "name": "4c27bf8523a358029b4f",
+  "position": {
+    "x": 776,
+    "y": 220,
+    "z": 2001,
+    "height": 488,
+    "width": 480,
+    "tabOrder": 2001
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_backtest"
+                    }
+                  },
+                  "Property": "gameweek"
+                }
+              },
+              "queryRef": "fact_lineup_backtest.gameweek",
+              "nativeQueryRef": "gameweek"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Backtest My Bench Points"
+                }
+              },
+              "queryRef": "_Measures.Backtest My Bench Points",
+              "nativeQueryRef": "Backtest My Bench Points",
+              "displayName": "Your bench"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Decider Bench Points"
+                }
+              },
+              "queryRef": "_Measures.Decider Bench Points",
+              "nativeQueryRef": "Decider Bench Points",
+              "displayName": "Decider's bench"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Hindsight Bench Points"
+                }
+              },
+              "queryRef": "_Measures.Hindsight Bench Points",
+              "nativeQueryRef": "Hindsight Bench Points",
+              "displayName": "Perfect hindsight"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Backtest: bench points left by gameweek'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

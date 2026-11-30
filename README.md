@@ -34,6 +34,15 @@ explorer. Runs itself on a schedule via GitHub Actions.
   the picker against the captains I actually chose. Also exported for Power BI
   as `data/powerbi/fact_captain_pick.csv` and `fact_captain_backtest.csv`.
   Refresh it from the saved CSVs without the API: `python -m fpl_analytics.captain`.
+- **Starting XI decider**: picks the legal XI (1 GK, 3-5 DEF, 2-5 MID,
+  1-3 FWD) with the most expected points from my 15 for the next gameweek,
+  orders the bench so the most useful sub comes on first, and explains each
+  close call (under 1 expected point apart). The backtest replays every past
+  gameweek with only the data known before its deadline, runs both line-ups
+  (mine and the decider's) through FPL's automatic substitution rules with the
+  real minutes, and compares the bench points left. Power BI:
+  `fact_lineup_pick.csv` and `fact_lineup_backtest.csv`. Refresh offline with
+  `python -m fpl_analytics.lineup`.
 - **Transfer suggester**: samples 400 managers spread across the top 10,000
   of the Overall league each day and shows what they bought and sold at the
   last deadline, their ownership and effective ownership (EO) next to

@@ -1,0 +1,192 @@
+table fact_lineup_pick
+	lineageTag: 865f5e69-2fdf-5c34-ae88-cb3bdb0aa7b0
+
+	column gameweek
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ae779c0-b5e6-5a42-bbff-773846d65fa6
+		summarizeBy: none
+		sourceColumn: gameweek
+
+		annotation SummarizationSetBy = Automatic
+
+	column slot
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c3715f5-3b51-55fc-b98b-40e995ecb9a9
+		summarizeBy: none
+		sourceColumn: slot
+
+		annotation SummarizationSetBy = Automatic
+
+	column role
+		dataType: string
+		lineageTag: 8cc7e2fa-49ef-5538-8404-cd9dfd9742e4
+		summarizeBy: none
+		sourceColumn: role
+
+		annotation SummarizationSetBy = Automatic
+
+	column player_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 6685db66-1a8b-51b7-a37b-ebe575898dae
+		summarizeBy: none
+		sourceColumn: player_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column web_name
+		dataType: string
+		lineageTag: 8684cc7b-ade8-5830-b3e9-e3624b6d7e4b
+		summarizeBy: none
+		sourceColumn: web_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column position
+		dataType: string
+		lineageTag: 5c47fe77-e378-598c-be07-4c5e8ee4ee7a
+		summarizeBy: none
+		sourceColumn: position
+
+		annotation SummarizationSetBy = Automatic
+
+	column fixtures
+		dataType: string
+		lineageTag: 8fbc5ebc-58fc-5d5e-a4f1-88d455893aeb
+		summarizeBy: none
+		sourceColumn: fixtures
+
+		annotation SummarizationSetBy = Automatic
+
+	column expected_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6be86957-cd93-5ecf-a5bf-d02dba0112bd
+		summarizeBy: none
+		sourceColumn: expected_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column starts
+		dataType: boolean
+		lineageTag: 2ba3024d-7680-509d-a02b-347e6f28d889
+		summarizeBy: none
+		sourceColumn: starts
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_captain
+		dataType: boolean
+		lineageTag: 86028b7a-8d6b-52df-8e47-1b6bd4dbd364
+		summarizeBy: none
+		sourceColumn: is_captain
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_vice_captain
+		dataType: boolean
+		lineageTag: cc6df876-ad30-58d9-ab68-9a7bf4c76e30
+		summarizeBy: none
+		sourceColumn: is_vice_captain
+
+		annotation SummarizationSetBy = Automatic
+
+	column currently_starting
+		dataType: boolean
+		lineageTag: 5088b2ef-cd5e-52c7-8df9-54268bfb47b2
+		summarizeBy: none
+		sourceColumn: currently_starting
+
+		annotation SummarizationSetBy = Automatic
+
+	column change
+		dataType: string
+		lineageTag: e61f2630-6ae6-5788-a545-a487f49c1323
+		summarizeBy: none
+		sourceColumn: change
+
+		annotation SummarizationSetBy = Automatic
+
+	column borderline
+		dataType: boolean
+		lineageTag: a7de2db2-77d3-526a-934e-51629d2db558
+		summarizeBy: none
+		sourceColumn: borderline
+
+		annotation SummarizationSetBy = Automatic
+
+	column rival
+		dataType: string
+		lineageTag: ae62044c-8a0a-57af-8af4-cd16fe9ecb8b
+		summarizeBy: none
+		sourceColumn: rival
+
+		annotation SummarizationSetBy = Automatic
+
+	column margin
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1175a1b5-2f55-5ffe-9285-1df6481cce35
+		summarizeBy: none
+		sourceColumn: margin
+
+		annotation SummarizationSetBy = Automatic
+
+	column minutes_security
+		dataType: double
+		formatString: 0.0
+		lineageTag: 755aae85-5ac4-59bb-a15c-da4aa447f6fd
+		summarizeBy: none
+		sourceColumn: minutes_security
+
+		annotation SummarizationSetBy = Automatic
+
+	column availability
+		dataType: double
+		formatString: 0.0
+		lineageTag: e3bd0499-00a9-5aab-988e-99f4138cb716
+		summarizeBy: none
+		sourceColumn: availability
+
+		annotation SummarizationSetBy = Automatic
+
+	column reason
+		dataType: string
+		lineageTag: 5af1cc07-003d-5d80-aeaf-aaa138dffb10
+		summarizeBy: none
+		sourceColumn: reason
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_lineup_pick = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "fact_lineup_pick.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"gameweek", Int64.Type},
+				        {"slot", Int64.Type},
+				        {"role", type text},
+				        {"player_id", Int64.Type},
+				        {"web_name", type text},
+				        {"position", type text},
+				        {"fixtures", type text},
+				        {"expected_points", type number},
+				        {"starts", type logical},
+				        {"is_captain", type logical},
+				        {"is_vice_captain", type logical},
+				        {"currently_starting", type logical},
+				        {"change", type text},
+				        {"borderline", type logical},
+				        {"rival", type text},
+				        {"margin", type number},
+				        {"minutes_security", type number},
+				        {"availability", type number},
+				        {"reason", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

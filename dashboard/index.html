@@ -117,6 +117,7 @@
 
   .chart-row { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; }
   @media (max-width: 820px) { .chart-row { grid-template-columns: 1fr; } }
+  .chart-row > *, .h2h-grid > * { min-width: 0; }
 
   .legend { display: flex; gap: 16px; font-size: 12.5px; color: var(--text-secondary); margin-bottom: 10px; }
   .legend .key { display: inline-flex; align-items: center; gap: 6px; }
@@ -356,6 +357,30 @@
     </div>
   </section>
 
+  <section class="panel" id="lineup-panel" style="display:none">
+    <h2 id="lineup-title">Starting XI decider</h2>
+    <p class="panel-sub">The legal XI (1 GK, 3-5 DEF, 2-5 MID, 1-3 FWD) with the most expected points from my 15, using the captain picker's model, then the bench in order so the most useful sub comes on first. Close calls (under 1 expected point apart) say what tipped them. Based on my latest squad, so transfers show up after the deadline.</p>
+    <div class="captain-callout" id="lineup-callout"></div>
+    <div class="table-scroll">
+      <table class="data-table" id="lineup-table">
+        <thead>
+          <tr><th>Role</th><th>Player</th><th>Pos</th><th>Fixture</th><th class="num">Exp. pts</th><th>Change</th><th>Why</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="sub-head">Would it have helped? Backtest against my real line-ups</div>
+    <p class="panel-sub" id="lineup-bt-sub"></p>
+    <div class="table-scroll">
+      <table class="data-table" id="lineup-bt-table">
+        <thead>
+          <tr><th>GW</th><th class="num">My bench</th><th class="num">Decider bench</th><th class="num">Saved</th><th>Decider started</th><th>Decider benched</th><th class="num">Hindsight bench</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
   <section class="panel" id="transfer-panel" style="display:none">
     <h2 id="xfer-title">Transfer suggester</h2>
     <p class="panel-sub" id="xfer-sub"></p>
@@ -467,6 +492,7 @@
       <button class="filter-btn" data-pos="MID">MID</button>
       <button class="filter-btn" data-pos="FWD">FWD</button>
     </div>
+    <div class="table-scroll">
     <table class="data-table" id="value-table">
       <thead>
         <tr>
@@ -477,28 +503,33 @@
       </thead>
       <tbody></tbody>
     </table>
+    </div>
   </section>
 
   <div class="chart-row">
     <section class="panel">
       <h2>Differentials</h2>
       <p class="panel-sub">Low-ownership players (≤10% selected) still producing — climb-the-rank picks.</p>
+      <div class="table-scroll">
       <table class="data-table" id="diff-table">
         <thead>
           <tr><th>Player</th><th>Team</th><th class="num">Price</th><th class="num">Form</th><th class="num">Owned</th></tr>
         </thead>
         <tbody></tbody>
       </table>
+      </div>
     </section>
     <section class="panel">
       <h2>Injury watch</h2>
       <p class="panel-sub">Players flagged doubtful or unavailable.</p>
+      <div class="table-scroll">
       <table class="data-table" id="injury-table">
         <thead>
           <tr><th>Player</th><th>Team</th><th>Status</th><th class="num">Chance</th></tr>
         </thead>
         <tbody></tbody>
       </table>
+      </div>
     </section>
   </div>
 
@@ -565,6 +596,7 @@
     renderDiffTable(d.differentials);
     renderInjuryTable(d.injury_watch);
     renderCaptainPicker(d.captain_picker);
+    renderLineup(d.lineup_decider);
   }
 
   // ---- stat tiles -----------------------------------------------------
@@ -847,6 +879,60 @@
         "</td><td>" + r.my_captain + '</td><td class="num">' + r.my_points + "</td>" +
         '<td class="num ' + cls + '">' + (d > 0 ? "+" : "") + d + "</td>" +
         "<td>" + r.best_captain + '</td><td class="num">' + r.best_points + "</td></tr>";
+    }).join("");
+  }
+
+  // ---- starting XI decider -----------------------------------------------
+  function renderLineup(lu) {
+    if (!lu || !lu.lineup || !lu.lineup.length) return;  // needs per-gameweek data
+    document.getElementById("lineup-panel").style.display = "";
+    document.getElementById("lineup-title").textContent = "Starting XI decider · GW" + lu.next_gameweek;
+    var s = lu.summary || {};
+    var rows = lu.lineup;
+    var xi = rows.filter(function (r) { return r.starts; });
+    var shape = ["DEF", "MID", "FWD"].map(function (p) {
+      return xi.filter(function (r) { return r.position === p; }).length;
+    }).join("-");
+    var moves = rows.filter(function (r) { return r.change === "Start him"; }).map(function (r) { return r.web_name; });
+    var outs = rows.filter(function (r) { return r.change === "Bench him"; }).map(function (r) { return r.web_name; });
+    var gain = (s.next_gw_xp_decider || 0) - (s.next_gw_xp_current || 0);
+    document.getElementById("lineup-callout").innerHTML =
+      '<span class="big">' + shape + "</span>" +
+      '<span class="small">' + (s.next_gw_xp_decider != null ? s.next_gw_xp_decider.toFixed(1) + " expected pts from the XI" : "") + "</span>" +
+      '<span class="small">' + (moves.length
+        ? "Start <strong>" + moves.join(", ") + "</strong> for <strong>" + outs.join(", ") + "</strong> (+" + gain.toFixed(1) + " xP vs my current XI)"
+        : "My current XI is already the best one") + "</span>";
+
+    var maxXp = Math.max.apply(null, rows.map(function (r) { return r.expected_points; }).concat([1]));
+    document.querySelector("#lineup-table tbody").innerHTML = rows.map(function (r) {
+      var w = Math.round(60 * r.expected_points / maxXp);
+      var badge = r.is_captain ? ' <span class="pos-pill">C</span>' : (r.is_vice_captain ? ' <span class="pos-pill">V</span>' : "");
+      var cls = r.change === "Start him" ? "good" : (r.change === "Bench him" ? "bad" : "");
+      return '<tr class="' + (r.starts ? "" : "on-bench") + '"><td>' + r.role + "</td>" +
+        "<td>" + r.web_name + badge + (r.borderline ? ' <span class="pos-pill">close call</span>' : "") + "</td>" +
+        '<td><span class="pos-pill">' + r.position + "</span></td><td>" + r.fixtures + "</td>" +
+        '<td class="num"><div class="xp-cell"><span class="xp-bar" style="width:' + w + 'px"></span>' +
+        r.expected_points.toFixed(1) + "</div></td>" +
+        '<td class="' + cls + '">' + (r.change || "") + "</td>" +
+        '<td class="why">' + r.reason + "</td></tr>";
+    }).join("");
+
+    var bt = lu.backtest || [];
+    if (!bt.length) { document.getElementById("lineup-bt-sub").textContent = "Not enough gameweeks yet."; return; }
+    var saved = s.points_saved;
+    document.getElementById("lineup-bt-sub").textContent =
+      "GW" + s.from_gw + " to GW" + s.to_gw + " (Bench Boost weeks skipped), choosing from the 15 I actually had and using only data from before each deadline. " +
+      "Both line-ups go through FPL's automatic substitutions with the real minutes. I left " + s.my_bench_points + " pts on the bench; the decider would have left " +
+      s.decider_bench_points + " (" + (saved >= 0 ? saved + " saved" : (-saved) + " worse") + "). It was better in " + s.decider_better_weeks +
+      " weeks and worse in " + s.decider_worse_weeks + ". Even perfect hindsight leaves " + s.best_bench_points +
+      " on the bench, so " + s.max_saveable + " was the most anyone could have saved. Points are without the armband.";
+    document.querySelector("#lineup-bt-table tbody").innerHTML = bt.map(function (r) {
+      var d = r.decider_vs_me;
+      var cls = d > 0 ? "good" : (d < 0 ? "bad" : "");
+      return "<tr><td>" + r.gameweek + '</td><td class="num">' + r.my_bench_points + '</td><td class="num">' + r.decider_bench_points +
+        '</td><td class="num ' + cls + '">' + (d > 0 ? "+" : "") + d + "</td>" +
+        '<td class="why">' + (r.decider_started || "same XI") + '</td><td class="why">' + (r.decider_benched || "") + "</td>" +
+        '<td class="num">' + r.best_bench_points + "</td></tr>";
     }).join("");
   }
 

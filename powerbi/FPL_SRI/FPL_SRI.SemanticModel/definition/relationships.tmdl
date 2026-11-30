@@ -93,3 +93,15 @@ relationship 298537ad-99ad-5461-b4bb-4727f23db0a1
 relationship 1bad60af-c530-5ccc-8832-807eff00f13b
 	fromColumn: fact_fixture_swing.team_id
 	toColumn: dim_team.team_id
+
+relationship d4e05d9a-abee-5c01-8734-dfa8af475bf5
+	fromColumn: fact_lineup_pick.player_id
+	toColumn: dim_player.player_id
+
+relationship 8e85f2d9-aacc-5de9-9d74-f6b85c40b49e
+	fromColumn: fact_lineup_pick.gameweek
+	toColumn: dim_gameweek.gameweek
+
+relationship a662cd6c-9fff-5b97-91af-4f7b238e59c1
+	fromColumn: fact_lineup_backtest.gameweek
+	toColumn: dim_gameweek.gameweek
