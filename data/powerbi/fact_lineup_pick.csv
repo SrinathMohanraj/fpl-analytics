@@ -11,6 +11,6 @@ gameweek,slot,role,player_id,web_name,position,fixtures,expected_points,starts,i
 13,10,Start,79,Evanilson,FWD,BHA (H) FDR 4,4.53,True,False,False,True,,False,Konsa,1.38,0.92,1.0,"6.2 pts/game this season, 7.8 in last 4; tough fixture; xGI 0.69/GW"
 13,11,Start,249,Barry,FWD,AVL (A) FDR 3,4.3,True,False,False,False,Start him,False,Konsa,1.15,0.91,1.0,"4.9 pts/game this season, 7.2 in last 4; average fixture; xGI 0.71/GW"
 13,12,Bench GK,497,Dubravka,GKP,FUL (H) FDR 2,0.0,False,False,False,False,,False,Trafford,2.57,0.0,1.0,Backup keeper (only comes on if the starter doesn't play)
-13,13,Bench 1,31,Konsa,DEF,BRE (A) FDR 4,3.15,False,False,False,False,,True,Hall,0.39,1.0,1.0,Close call: 0.4 xP behind Hall. Easier fixture (MUN (H) FDR 3); Konsa has better season (5.4 pts/game).
+13,13,Bench 1,31,Konsa,DEF,BRE (A) FDR 4,3.15,False,False,False,True,Bench him,True,Hall,0.39,1.0,1.0,Close call: 0.4 xP behind Hall. Easier fixture (MUN (H) FDR 3); Konsa has better season (5.4 pts/game).
 13,14,Bench 2,8,Calafiori,DEF,BRE (A) FDR 4,2.14,False,False,False,True,Bench him,False,Hall,1.4,0.81,1.0,"4.8 pts/game this season, 3.2 in last 4; tough fixture"
-13,15,Bench 3,399,Cherki,MID,LEE (H) FDR 3,1.45,False,False,False,True,Bench him,False,Groß,2.69,0.4,1.0,"5.5 pts/game this season, 2.8 in last 4; average fixture; minutes at risk"
+13,15,Bench 3,399,Cherki,MID,LEE (H) FDR 3,1.45,False,False,False,False,,False,Groß,2.69,0.4,1.0,"5.5 pts/game this season, 2.8 in last 4; average fixture; minutes at risk"
