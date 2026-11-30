@@ -123,3 +123,13 @@ def test_run_writes_tables_and_keeps_older_gameweek_picks(tmp_path):
     lg = json.loads(out.read_text())["leagues"][0]
     assert lg["my_rank"] == 1 and lg["rank_trend"][str(ME)] == [2, 1]
     assert payload["leagues"][0]["template_players_i_miss"][0]["player_id"] == 4
+
+
+def test_latest_gameweek_uses_live_league_total():
+    # History lags: it still says 60 + 5 = 65 for me, the league table says 110.
+    raw = {**LEAGUE_RAW, "histories": {**LEAGUE_RAW["histories"], ME: _history([60, 5])}}
+    gw = rivals.build_fact_league_gw(raw, ME)
+    row = gw[(gw["gameweek"] == 2) & (gw["entry_id"] == ME)].iloc[0]
+    assert row["total_points"] == 110 and row["points"] == 50
+    gw1 = gw[(gw["gameweek"] == 1) & (gw["entry_id"] == ME)].iloc[0]
+    assert gw1["total_points"] == 60

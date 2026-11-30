@@ -143,10 +143,19 @@ def build_fact_league_gw(league_raw: dict, my_entry_id: int) -> pd.DataFrame:
     """
     league_id = league_raw["league"]["id"]
     rows = []
+    live_totals = {m["entry"]: m.get("total") for m in league_raw["members"]}
     for eid, hist in league_raw["histories"].items():
         chips = {c["event"]: c["name"] for c in hist.get("chips", [])}
-        for gw in hist.get("current", []):
+        current = hist.get("current", [])
+        for i, gw in enumerate(current):
             cost = gw.get("event_transfers_cost", 0)
+            # The history endpoint can lag during a live gameweek; the league
+            # table's running total matches the FPL website, so use it for
+            # the latest gameweek and back out that week's points from it.
+            live = live_totals.get(int(eid))
+            if i == len(current) - 1 and live is not None and live != gw["total_points"]:
+                prev = current[i - 1]["total_points"] if i else 0
+                gw = {**gw, "total_points": live, "points": live - prev + cost}
             rows.append({
                 "league_entry_key": _key(league_id, eid),
                 "league_id": league_id,

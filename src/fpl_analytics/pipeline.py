@@ -99,7 +99,7 @@ def run_from_raw(entry_id: int, raw_dir: Path = DEFAULT_RAW_DIR,
 def _process(entry_id: int, raw: dict, processed_dir: Path, is_demo: bool) -> Path:
     # 2. Clean -------------------------------------------------------------
     players = clean.players_df(raw["bootstrap"])
-    history = clean.entry_history_df(raw["entry_history"])
+    history = clean.apply_entry_summary(clean.entry_history_df(raw["entry_history"]), raw["entry"])
     picks = clean.entry_picks_df(raw["entry_picks"], players)
 
     # 3. Analyze -------------------------------------------------------------

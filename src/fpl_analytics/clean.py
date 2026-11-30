@@ -69,6 +69,29 @@ def entry_history_df(entry_history: dict) -> pd.DataFrame:
     return df[list(rename.values())].copy()
 
 
+def apply_entry_summary(history: pd.DataFrame, entry: dict) -> pd.DataFrame:
+    """Overwrite the current gameweek's row with the manager overview's live figures.
+
+    FPL's `entry/{id}/history/` endpoint can lag hours behind during a live
+    gameweek (it showed GW12 = 9 pts while the site showed 55). The
+    `entry/{id}/` overview carries the same numbers as the FPL website, so we
+    trust it for the current gameweek.
+    """
+    gw = entry.get("current_event")
+    if gw is None or history.empty or gw not in set(history["gameweek"]):
+        return history
+    df = history.copy()
+    mask = df["gameweek"] == gw
+    for col, key in (("points", "summary_event_points"),
+                     ("gw_rank", "summary_event_rank"),
+                     ("total_points", "summary_overall_points"),
+                     ("overall_rank", "summary_overall_rank")):
+        val = entry.get(key)
+        if val is not None:
+            df.loc[mask, col] = val
+    return df
+
+
 def entry_picks_df(entry_picks: dict, players: pd.DataFrame) -> pd.DataFrame:
     """Current gameweek squad: who's playing, captain/vice, bench order."""
     df = pd.DataFrame(entry_picks["picks"]).rename(columns={"position": "squad_slot"})
