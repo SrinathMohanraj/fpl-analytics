@@ -38,7 +38,12 @@ jobs:
     outputs:
       changed: ${{ steps.diff.outputs.changed }}
     steps:
+      # Check out the latest master, not the commit the run was started from:
+      # runs queue behind each other, and an earlier run may have pushed fresh
+      # data while this one waited.
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
@@ -82,6 +87,13 @@ jobs:
           git config user.name "fpl-analytics-bot"
           git config user.email "actions@users.noreply.github.com"
           git commit -m "chore: refresh FPL data [skip ci]"
+          # If another run pushed first, replay this run's data on top of it
+          # (keeping this run's newer files) instead of failing.
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "Push rejected (attempt $attempt); rebasing onto the latest master."
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+          done
           git push
 
       - name: Upload Pages artifact
