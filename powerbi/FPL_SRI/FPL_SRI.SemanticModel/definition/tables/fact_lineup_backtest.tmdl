@@ -1,0 +1,142 @@
+table fact_lineup_backtest
+	lineageTag: 9d60d05d-9297-52c1-866f-842c39331afa
+
+	column gameweek
+		dataType: int64
+		formatString: 0
+		lineageTag: c1fc7629-b674-516d-b424-9af64c71d0f7
+		summarizeBy: none
+		sourceColumn: gameweek
+
+		annotation SummarizationSetBy = Automatic
+
+	column squad_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: 78207ba3-2d5c-512f-b5f3-1cbd070845a6
+		summarizeBy: none
+		sourceColumn: squad_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column my_xi_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: 38a17463-d3c2-5fca-a743-3b2fb6f4e993
+		summarizeBy: none
+		sourceColumn: my_xi_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column my_bench_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: 0686ec8a-b143-5415-8763-f428a46552fd
+		summarizeBy: none
+		sourceColumn: my_bench_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column official_bench_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: 913fcff5-6653-5fbd-bc6a-7df64705352e
+		summarizeBy: none
+		sourceColumn: official_bench_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column decider_xi_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: 3feeb177-3d80-50ce-8ebe-f5bb7a739e65
+		summarizeBy: none
+		sourceColumn: decider_xi_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column decider_bench_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: e20ed1a0-17ee-56e7-ab4e-6660acd6c776
+		summarizeBy: none
+		sourceColumn: decider_bench_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column best_xi_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: fc0934f7-c328-5bbc-8d48-b89c1cbc69da
+		summarizeBy: none
+		sourceColumn: best_xi_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column best_bench_points
+		dataType: double
+		formatString: 0.0
+		lineageTag: bf650169-b9d3-594b-b5a5-1430e5aace68
+		summarizeBy: none
+		sourceColumn: best_bench_points
+
+		annotation SummarizationSetBy = Automatic
+
+	column decider_vs_me
+		dataType: double
+		formatString: 0.0
+		lineageTag: d42b6b58-e4bc-50d9-b8b4-a63ca1803a7a
+		summarizeBy: none
+		sourceColumn: decider_vs_me
+
+		annotation SummarizationSetBy = Automatic
+
+	column decider_started
+		dataType: string
+		lineageTag: 79953114-9760-5322-a551-1f955b5f22bd
+		summarizeBy: none
+		sourceColumn: decider_started
+
+		annotation SummarizationSetBy = Automatic
+
+	column decider_benched
+		dataType: string
+		lineageTag: b3d4815d-69c5-54fb-948b-90103c2449bc
+		summarizeBy: none
+		sourceColumn: decider_benched
+
+		annotation SummarizationSetBy = Automatic
+
+	column decider_auto_subs
+		dataType: int64
+		formatString: 0
+		lineageTag: 4931cdc0-f58b-5c68-8a12-2d96eb6b9ef0
+		summarizeBy: none
+		sourceColumn: decider_auto_subs
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_lineup_backtest = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(BaseUrl & "fact_lineup_backtest.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"gameweek", Int64.Type},
+				        {"squad_points", type number},
+				        {"my_xi_points", type number},
+				        {"my_bench_points", type number},
+				        {"official_bench_points", type number},
+				        {"decider_xi_points", type number},
+				        {"decider_bench_points", type number},
+				        {"best_xi_points", type number},
+				        {"best_bench_points", type number},
+				        {"decider_vs_me", type number},
+				        {"decider_started", type text},
+				        {"decider_benched", type text},
+				        {"decider_auto_subs", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

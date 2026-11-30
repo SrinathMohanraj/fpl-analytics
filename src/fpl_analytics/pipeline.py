@@ -155,6 +155,14 @@ def _process(entry_id: int, raw: dict, processed_dir: Path, is_demo: bool) -> Pa
     from . import captain
     dashboard_payload["captain_picker"] = captain.pipeline_step(raw, players, POWERBI_DIR)
 
+    # Starting XI decider: best legal XI + bench order for the next gameweek,
+    # backtested on bench points against the line-ups I actually picked.
+    from . import lineup
+    try:
+        dashboard_payload["lineup_decider"] = lineup.pipeline_step(raw, players, POWERBI_DIR)
+    except Exception as exc:  # noqa: BLE001 - never block the main refresh
+        print(f"Starting XI decider skipped: {exc}")
+
     out_path = processed_dir / "dashboard.json"
     payload_json = json.dumps(dashboard_payload, indent=2, default=str)
     out_path.write_text(payload_json)
