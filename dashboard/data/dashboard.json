@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T02:10:04.486010+00:00",
+  "generated_at": "2026-12-01T20:14:27.161149+00:00",
   "is_demo": false,
   "entry_id": 1702239,
-  "current_gameweek": 12,
+  "current_gameweek": 13,
   "summary": {
     "manager_name": "Srinath M",
     "team_name": "Suiiii FC 2.0",
-    "current_gameweek": 12,
+    "current_gameweek": 13,
     "total_points": 809,
-    "overall_rank": 32855,
-    "rank_climbed": 365801,
-    "team_value": 104.6,
+    "overall_rank": 33095,
+    "rank_climbed": 365561,
+    "team_value": 104.9,
     "bank": 4.1,
     "total_bench_points_wasted": 119,
     "total_transfer_cost": 0,
@@ -19,8 +19,8 @@
       "points": 106
     },
     "worst_gameweek": {
-      "gw": 11,
-      "points": 31
+      "gw": 13,
+      "points": 0
     }
   },
   "rank_trend": [
@@ -107,6 +107,13 @@
       "total_points": 809,
       "overall_rank": 32855,
       "bench_points": 12
+    },
+    {
+      "gameweek": 13,
+      "points": 0,
+      "total_points": 809,
+      "overall_rank": 33095,
+      "bench_points": 0
     }
   ],
   "bench_waste": [
@@ -169,6 +176,11 @@
       "gameweek": 12,
       "bench_points": 12,
       "cumulative_bench_points": 119
+    },
+    {
+      "gameweek": 13,
+      "bench_points": 0,
+      "cumulative_bench_points": 119
     }
   ],
   "current_squad": {
@@ -185,15 +197,6 @@
       {
         "squad_slot": 2,
         "position": "DEF",
-        "web_name": "Calafiori",
-        "team_name": "Arsenal",
-        "price_m": 5.8,
-        "multiplier": 1,
-        "role": ""
-      },
-      {
-        "squad_slot": 3,
-        "position": "DEF",
         "web_name": "Van Hecke",
         "team_name": "Spurs",
         "price_m": 5.3,
@@ -201,16 +204,7 @@
         "role": ""
       },
       {
-        "squad_slot": 4,
-        "position": "DEF",
-        "web_name": "De Cuyper",
-        "team_name": "Brighton",
-        "price_m": 5.6,
-        "multiplier": 2,
-        "role": "Captain"
-      },
-      {
-        "squad_slot": 5,
+        "squad_slot": 3,
         "position": "DEF",
         "web_name": "Konsa",
         "team_name": "Arsenal",
@@ -219,16 +213,43 @@
         "role": ""
       },
       {
+        "squad_slot": 4,
+        "position": "DEF",
+        "web_name": "Hall",
+        "team_name": "Newcastle",
+        "price_m": 5.1,
+        "multiplier": 1,
+        "role": "Vice-Captain"
+      },
+      {
+        "squad_slot": 5,
+        "position": "MID",
+        "web_name": "Gibbs-White",
+        "team_name": "Nott'm Forest",
+        "price_m": 7.8,
+        "multiplier": 1,
+        "role": ""
+      },
+      {
         "squad_slot": 6,
         "position": "MID",
-        "web_name": "Gro\u00df",
-        "team_name": "Brighton",
-        "price_m": 6.4,
+        "web_name": "Tavernier",
+        "team_name": "Bournemouth",
+        "price_m": 6.9,
         "multiplier": 1,
         "role": ""
       },
       {
         "squad_slot": 7,
+        "position": "MID",
+        "web_name": "Wirtz",
+        "team_name": "Liverpool",
+        "price_m": 7.7,
+        "multiplier": 2,
+        "role": "Captain"
+      },
+      {
+        "squad_slot": 8,
         "position": "MID",
         "web_name": "Rogers",
         "team_name": "Chelsea",
@@ -237,29 +258,20 @@
         "role": ""
       },
       {
-        "squad_slot": 8,
-        "position": "MID",
-        "web_name": "Wirtz",
-        "team_name": "Liverpool",
-        "price_m": 7.7,
-        "multiplier": 1,
-        "role": ""
-      },
-      {
         "squad_slot": 9,
-        "position": "MID",
-        "web_name": "Tavernier",
-        "team_name": "Bournemouth",
-        "price_m": 6.9,
-        "multiplier": 1,
-        "role": "Vice-Captain"
-      },
-      {
-        "squad_slot": 10,
         "position": "FWD",
         "web_name": "Evanilson",
         "team_name": "Bournemouth",
         "price_m": 6.7,
+        "multiplier": 1,
+        "role": ""
+      },
+      {
+        "squad_slot": 10,
+        "position": "FWD",
+        "web_name": "Barry",
+        "team_name": "Everton",
+        "price_m": 5.7,
         "multiplier": 1,
         "role": ""
       },
@@ -286,32 +298,32 @@
       {
         "squad_slot": 13,
         "position": "MID",
-        "web_name": "Cherki",
-        "team_name": "Man City",
-        "price_m": 7.7,
+        "web_name": "Gro\u00df",
+        "team_name": "Brighton",
+        "price_m": 6.4,
         "multiplier": 0,
         "role": ""
       },
       {
         "squad_slot": 14,
         "position": "DEF",
-        "web_name": "Hall",
-        "team_name": "Newcastle",
-        "price_m": 5.1,
+        "web_name": "De Cuyper",
+        "team_name": "Brighton",
+        "price_m": 5.6,
         "multiplier": 0,
         "role": ""
       },
       {
         "squad_slot": 15,
-        "position": "FWD",
-        "web_name": "Barry",
-        "team_name": "Everton",
-        "price_m": 5.7,
+        "position": "DEF",
+        "web_name": "Calafiori",
+        "team_name": "Arsenal",
+        "price_m": 5.8,
         "multiplier": 0,
         "role": ""
       }
     ],
-    "captain": "De Cuyper"
+    "captain": "Wirtz"
   },
   "value_picks_overall": [
     {
@@ -320,7 +332,7 @@
       "position": "DEF",
       "price_m": 4.5,
       "total_points": 62,
-      "form": 7.3,
+      "form": 5.5,
       "points_per_million": 13.78,
       "value_score": 0.999
     },
@@ -330,7 +342,7 @@
       "position": "DEF",
       "price_m": 4.6,
       "total_points": 61,
-      "form": 6.3,
+      "form": 4.8,
       "points_per_million": 13.26,
       "value_score": 0.993
     },
@@ -340,9 +352,9 @@
       "position": "DEF",
       "price_m": 5.2,
       "total_points": 66,
-      "form": 6.7,
+      "form": 5.0,
       "points_per_million": 12.69,
-      "value_score": 0.986
+      "value_score": 0.985
     },
     {
       "web_name": "McBurnie",
@@ -350,7 +362,7 @@
       "position": "FWD",
       "price_m": 5.6,
       "total_points": 63,
-      "form": 9.0,
+      "form": 6.8,
       "points_per_million": 11.25,
       "value_score": 0.985
     },
@@ -360,9 +372,9 @@
       "position": "GKP",
       "price_m": 4.7,
       "total_points": 60,
-      "form": 5.7,
+      "form": 4.2,
       "points_per_million": 12.77,
-      "value_score": 0.985
+      "value_score": 0.983
     },
     {
       "web_name": "Trafford",
@@ -370,19 +382,9 @@
       "position": "GKP",
       "price_m": 5.1,
       "total_points": 63,
-      "form": 6.3,
+      "form": 4.8,
       "points_per_million": 12.35,
-      "value_score": 0.984
-    },
-    {
-      "web_name": "Van Hecke",
-      "team_name": "Spurs",
-      "position": "DEF",
-      "price_m": 5.3,
-      "total_points": 70,
-      "form": 5.7,
-      "points_per_million": 13.21,
-      "value_score": 0.98
+      "value_score": 0.983
     },
     {
       "web_name": "Ajayi",
@@ -390,9 +392,19 @@
       "position": "DEF",
       "price_m": 4.2,
       "total_points": 51,
-      "form": 5.0,
+      "form": 3.8,
       "points_per_million": 12.14,
       "value_score": 0.98
+    },
+    {
+      "web_name": "Van Hecke",
+      "team_name": "Spurs",
+      "position": "DEF",
+      "price_m": 5.3,
+      "total_points": 70,
+      "form": 4.2,
+      "points_per_million": 13.21,
+      "value_score": 0.979
     },
     {
       "web_name": "Kinsky",
@@ -400,59 +412,9 @@
       "position": "GKP",
       "price_m": 4.5,
       "total_points": 53,
-      "form": 5.0,
+      "form": 3.8,
       "points_per_million": 11.78,
       "value_score": 0.974
-    },
-    {
-      "web_name": "Konsa",
-      "team_name": "Arsenal",
-      "position": "DEF",
-      "price_m": 4.9,
-      "total_points": 59,
-      "form": 5.0,
-      "points_per_million": 12.04,
-      "value_score": 0.973
-    },
-    {
-      "web_name": "Hill",
-      "team_name": "Bournemouth",
-      "position": "DEF",
-      "price_m": 5.7,
-      "total_points": 60,
-      "form": 7.3,
-      "points_per_million": 10.53,
-      "value_score": 0.972
-    },
-    {
-      "web_name": "Robertson",
-      "team_name": "Spurs",
-      "position": "DEF",
-      "price_m": 4.3,
-      "total_points": 50,
-      "form": 4.7,
-      "points_per_million": 11.63,
-      "value_score": 0.972
-    },
-    {
-      "web_name": "Lewis-Potter",
-      "team_name": "Brentford",
-      "position": "MID",
-      "price_m": 5.5,
-      "total_points": 58,
-      "form": 6.7,
-      "points_per_million": 10.55,
-      "value_score": 0.971
-    },
-    {
-      "web_name": "Kayode",
-      "team_name": "Brentford",
-      "position": "DEF",
-      "price_m": 4.5,
-      "total_points": 49,
-      "form": 5.3,
-      "points_per_million": 10.89,
-      "value_score": 0.969
     },
     {
       "web_name": "Barry",
@@ -460,32 +422,82 @@
       "position": "FWD",
       "price_m": 5.7,
       "total_points": 59,
-      "form": 7.2,
+      "form": 5.8,
       "points_per_million": 10.35,
+      "value_score": 0.971
+    },
+    {
+      "web_name": "Robertson",
+      "team_name": "Spurs",
+      "position": "DEF",
+      "price_m": 4.3,
+      "total_points": 50,
+      "form": 3.5,
+      "points_per_million": 11.63,
+      "value_score": 0.971
+    },
+    {
+      "web_name": "Hill",
+      "team_name": "Bournemouth",
+      "position": "DEF",
+      "price_m": 5.7,
+      "total_points": 60,
+      "form": 5.5,
+      "points_per_million": 10.53,
+      "value_score": 0.97
+    },
+    {
+      "web_name": "Lewis-Potter",
+      "team_name": "Brentford",
+      "position": "MID",
+      "price_m": 5.5,
+      "total_points": 58,
+      "form": 5.0,
+      "points_per_million": 10.55,
       "value_score": 0.969
+    },
+    {
+      "web_name": "Kayode",
+      "team_name": "Brentford",
+      "position": "DEF",
+      "price_m": 4.5,
+      "total_points": 49,
+      "form": 4.0,
+      "points_per_million": 10.89,
+      "value_score": 0.968
+    },
+    {
+      "web_name": "Evanilson",
+      "team_name": "Bournemouth",
+      "position": "FWD",
+      "price_m": 6.7,
+      "total_points": 74,
+      "form": 5.5,
+      "points_per_million": 11.04,
+      "value_score": 0.967
     }
   ],
   "value_picks_by_position": {
     "GKP": [
-      {
-        "web_name": "Tzolakis",
-        "team_name": "Hull City",
-        "position": "GKP",
-        "price_m": 4.7,
-        "total_points": 60,
-        "form": 5.7,
-        "points_per_million": 12.77,
-        "value_score": 0.985
-      },
       {
         "web_name": "Trafford",
         "team_name": "Leeds",
         "position": "GKP",
         "price_m": 5.1,
         "total_points": 63,
-        "form": 6.3,
+        "form": 4.8,
         "points_per_million": 12.35,
-        "value_score": 0.984
+        "value_score": 0.983
+      },
+      {
+        "web_name": "Tzolakis",
+        "team_name": "Hull City",
+        "position": "GKP",
+        "price_m": 4.7,
+        "total_points": 60,
+        "form": 4.2,
+        "points_per_million": 12.77,
+        "value_score": 0.983
       },
       {
         "web_name": "Kinsky",
@@ -493,7 +505,7 @@
         "position": "GKP",
         "price_m": 4.5,
         "total_points": 53,
-        "form": 5.0,
+        "form": 3.8,
         "points_per_million": 11.78,
         "value_score": 0.974
       },
@@ -503,9 +515,9 @@
         "position": "GKP",
         "price_m": 4.8,
         "total_points": 45,
-        "form": 7.0,
+        "form": 5.2,
         "points_per_million": 9.38,
-        "value_score": 0.961
+        "value_score": 0.96
       },
       {
         "web_name": "Kelleher",
@@ -513,7 +525,7 @@
         "position": "GKP",
         "price_m": 5.0,
         "total_points": 48,
-        "form": 5.0,
+        "form": 3.8,
         "points_per_million": 9.6,
         "value_score": 0.949
       },
@@ -523,9 +535,9 @@
         "position": "GKP",
         "price_m": 4.8,
         "total_points": 61,
-        "form": 3.3,
+        "form": 2.5,
         "points_per_million": 12.71,
-        "value_score": 0.94
+        "value_score": 0.938
       },
       {
         "web_name": "A.Becker",
@@ -533,9 +545,9 @@
         "position": "GKP",
         "price_m": 5.5,
         "total_points": 52,
-        "form": 4.0,
+        "form": 3.5,
         "points_per_million": 9.45,
-        "value_score": 0.916
+        "value_score": 0.926
       },
       {
         "web_name": "Horn\u00ed\u010dek",
@@ -543,9 +555,9 @@
         "position": "GKP",
         "price_m": 5.0,
         "total_points": 42,
-        "form": 4.5,
+        "form": 3.6,
         "points_per_million": 8.4,
-        "value_score": 0.915
+        "value_score": 0.917
       }
     ],
     "DEF": [
@@ -555,7 +567,7 @@
         "position": "DEF",
         "price_m": 4.5,
         "total_points": 62,
-        "form": 7.3,
+        "form": 5.5,
         "points_per_million": 13.78,
         "value_score": 0.999
       },
@@ -565,7 +577,7 @@
         "position": "DEF",
         "price_m": 4.6,
         "total_points": 61,
-        "form": 6.3,
+        "form": 4.8,
         "points_per_million": 13.26,
         "value_score": 0.993
       },
@@ -575,19 +587,9 @@
         "position": "DEF",
         "price_m": 5.2,
         "total_points": 66,
-        "form": 6.7,
+        "form": 5.0,
         "points_per_million": 12.69,
-        "value_score": 0.986
-      },
-      {
-        "web_name": "Van Hecke",
-        "team_name": "Spurs",
-        "position": "DEF",
-        "price_m": 5.3,
-        "total_points": 70,
-        "form": 5.7,
-        "points_per_million": 13.21,
-        "value_score": 0.98
+        "value_score": 0.985
       },
       {
         "web_name": "Ajayi",
@@ -595,29 +597,19 @@
         "position": "DEF",
         "price_m": 4.2,
         "total_points": 51,
-        "form": 5.0,
+        "form": 3.8,
         "points_per_million": 12.14,
         "value_score": 0.98
       },
       {
-        "web_name": "Konsa",
-        "team_name": "Arsenal",
+        "web_name": "Van Hecke",
+        "team_name": "Spurs",
         "position": "DEF",
-        "price_m": 4.9,
-        "total_points": 59,
-        "form": 5.0,
-        "points_per_million": 12.04,
-        "value_score": 0.973
-      },
-      {
-        "web_name": "Hill",
-        "team_name": "Bournemouth",
-        "position": "DEF",
-        "price_m": 5.7,
-        "total_points": 60,
-        "form": 7.3,
-        "points_per_million": 10.53,
-        "value_score": 0.972
+        "price_m": 5.3,
+        "total_points": 70,
+        "form": 4.2,
+        "points_per_million": 13.21,
+        "value_score": 0.979
       },
       {
         "web_name": "Robertson",
@@ -625,9 +617,29 @@
         "position": "DEF",
         "price_m": 4.3,
         "total_points": 50,
-        "form": 4.7,
+        "form": 3.5,
         "points_per_million": 11.63,
-        "value_score": 0.972
+        "value_score": 0.971
+      },
+      {
+        "web_name": "Hill",
+        "team_name": "Bournemouth",
+        "position": "DEF",
+        "price_m": 5.7,
+        "total_points": 60,
+        "form": 5.5,
+        "points_per_million": 10.53,
+        "value_score": 0.97
+      },
+      {
+        "web_name": "Kayode",
+        "team_name": "Brentford",
+        "position": "DEF",
+        "price_m": 4.5,
+        "total_points": 49,
+        "form": 4.0,
+        "points_per_million": 10.89,
+        "value_score": 0.968
       }
     ],
     "MID": [
@@ -637,9 +649,9 @@
         "position": "MID",
         "price_m": 5.5,
         "total_points": 58,
-        "form": 6.7,
+        "form": 5.0,
         "points_per_million": 10.55,
-        "value_score": 0.971
+        "value_score": 0.969
       },
       {
         "web_name": "Tavernier",
@@ -647,29 +659,19 @@
         "position": "MID",
         "price_m": 6.9,
         "total_points": 76,
-        "form": 7.0,
+        "form": 5.2,
         "points_per_million": 11.01,
-        "value_score": 0.964
+        "value_score": 0.961
       },
       {
-        "web_name": "Gomez",
-        "team_name": "Brighton",
+        "web_name": "Rudoni",
+        "team_name": "Coventry City",
         "position": "MID",
-        "price_m": 5.1,
-        "total_points": 56,
-        "form": 4.7,
-        "points_per_million": 10.98,
-        "value_score": 0.953
-      },
-      {
-        "web_name": "Gro\u00df",
-        "team_name": "Brighton",
-        "position": "MID",
-        "price_m": 6.4,
-        "total_points": 76,
-        "form": 5.3,
-        "points_per_million": 11.88,
-        "value_score": 0.953
+        "price_m": 5.0,
+        "total_points": 52,
+        "form": 3.8,
+        "points_per_million": 10.4,
+        "value_score": 0.959
       },
       {
         "web_name": "Janelt",
@@ -677,9 +679,19 @@
         "position": "MID",
         "price_m": 5.0,
         "total_points": 50,
-        "form": 5.0,
+        "form": 3.8,
         "points_per_million": 10.0,
-        "value_score": 0.952
+        "value_score": 0.953
+      },
+      {
+        "web_name": "Gomez",
+        "team_name": "Brighton",
+        "position": "MID",
+        "price_m": 5.1,
+        "total_points": 56,
+        "form": 3.5,
+        "points_per_million": 10.98,
+        "value_score": 0.951
       },
       {
         "web_name": "Slater",
@@ -687,19 +699,9 @@
         "position": "MID",
         "price_m": 4.5,
         "total_points": 40,
-        "form": 6.0,
+        "form": 4.5,
         "points_per_million": 8.89,
-        "value_score": 0.951
-      },
-      {
-        "web_name": "Rudoni",
-        "team_name": "Coventry City",
-        "position": "MID",
-        "price_m": 5.0,
-        "total_points": 51,
-        "form": 4.7,
-        "points_per_million": 10.2,
-        "value_score": 0.948
+        "value_score": 0.949
       },
       {
         "web_name": "Wirtz",
@@ -707,9 +709,19 @@
         "position": "MID",
         "price_m": 7.7,
         "total_points": 67,
-        "form": 9.0,
+        "form": 8.5,
         "points_per_million": 8.7,
-        "value_score": 0.939
+        "value_score": 0.947
+      },
+      {
+        "web_name": "Gro\u00df",
+        "team_name": "Brighton",
+        "position": "MID",
+        "price_m": 6.4,
+        "total_points": 76,
+        "form": 4.0,
+        "points_per_million": 11.88,
+        "value_score": 0.947
       }
     ],
     "FWD": [
@@ -719,7 +731,7 @@
         "position": "FWD",
         "price_m": 5.6,
         "total_points": 63,
-        "form": 9.0,
+        "form": 6.8,
         "points_per_million": 11.25,
         "value_score": 0.985
       },
@@ -729,9 +741,9 @@
         "position": "FWD",
         "price_m": 5.7,
         "total_points": 59,
-        "form": 7.2,
+        "form": 5.8,
         "points_per_million": 10.35,
-        "value_score": 0.969
+        "value_score": 0.971
       },
       {
         "web_name": "Evanilson",
@@ -739,9 +751,9 @@
         "position": "FWD",
         "price_m": 6.7,
         "total_points": 74,
-        "form": 7.3,
+        "form": 5.5,
         "points_per_million": 11.04,
-        "value_score": 0.968
+        "value_score": 0.967
       },
       {
         "web_name": "Calvert-Lewin",
@@ -749,9 +761,9 @@
         "position": "FWD",
         "price_m": 6.1,
         "total_points": 55,
-        "form": 6.0,
+        "form": 4.5,
         "points_per_million": 9.02,
-        "value_score": 0.937
+        "value_score": 0.936
       },
       {
         "web_name": "N.Jackson",
@@ -759,9 +771,9 @@
         "position": "FWD",
         "price_m": 7.3,
         "total_points": 58,
-        "form": 5.0,
+        "form": 3.8,
         "points_per_million": 7.95,
-        "value_score": 0.877
+        "value_score": 0.876
       },
       {
         "web_name": "Delap",
@@ -769,9 +781,9 @@
         "position": "FWD",
         "price_m": 5.3,
         "total_points": 35,
-        "form": 6.0,
+        "form": 4.5,
         "points_per_million": 6.6,
-        "value_score": 0.876
+        "value_score": 0.875
       },
       {
         "web_name": "Strand Larsen",
@@ -779,19 +791,19 @@
         "position": "FWD",
         "price_m": 5.9,
         "total_points": 39,
-        "form": 6.0,
+        "form": 4.5,
         "points_per_million": 6.61,
-        "value_score": 0.874
+        "value_score": 0.872
       },
       {
-        "web_name": "Havertz",
-        "team_name": "Arsenal",
+        "web_name": "Emersonn",
+        "team_name": "Ipswich Town",
         "position": "FWD",
-        "price_m": 7.4,
-        "total_points": 48,
-        "form": 6.0,
-        "points_per_million": 6.49,
-        "value_score": 0.846
+        "price_m": 5.4,
+        "total_points": 41,
+        "form": 2.0,
+        "points_per_million": 7.59,
+        "value_score": 0.834
       }
     ]
   },
@@ -802,8 +814,8 @@
       "position": "FWD",
       "price_m": 5.6,
       "total_points": 63,
-      "form": 9.0,
-      "selected_by_percent": 3.1
+      "form": 6.8,
+      "selected_by_percent": 3.5
     },
     {
       "web_name": "Alysson",
@@ -811,8 +823,8 @@
       "position": "MID",
       "price_m": 4.9,
       "total_points": 38,
-      "form": 8.7,
-      "selected_by_percent": 1.1
+      "form": 6.5,
+      "selected_by_percent": 1.3
     },
     {
       "web_name": "Okafor",
@@ -820,7 +832,7 @@
       "position": "MID",
       "price_m": 5.8,
       "total_points": 46,
-      "form": 7.7,
+      "form": 5.8,
       "selected_by_percent": 2.4
     },
     {
@@ -829,17 +841,8 @@
       "position": "DEF",
       "price_m": 4.5,
       "total_points": 62,
-      "form": 7.3,
-      "selected_by_percent": 4.3
-    },
-    {
-      "web_name": "Longstaff",
-      "team_name": "Leeds",
-      "position": "MID",
-      "price_m": 4.8,
-      "total_points": 27,
-      "form": 7.3,
-      "selected_by_percent": 0.1
+      "form": 5.5,
+      "selected_by_percent": 4.4
     },
     {
       "web_name": "Hill",
@@ -847,26 +850,17 @@
       "position": "DEF",
       "price_m": 5.7,
       "total_points": 60,
-      "form": 7.3,
-      "selected_by_percent": 5.8
+      "form": 5.5,
+      "selected_by_percent": 6.1
     },
     {
-      "web_name": "Roefs",
-      "team_name": "Sunderland",
-      "position": "GKP",
+      "web_name": "Longstaff",
+      "team_name": "Leeds",
+      "position": "MID",
       "price_m": 4.8,
-      "total_points": 45,
-      "form": 7.0,
-      "selected_by_percent": 2.2
-    },
-    {
-      "web_name": "Muniz",
-      "team_name": "Fulham",
-      "position": "FWD",
-      "price_m": 5.3,
       "total_points": 27,
-      "form": 7.0,
-      "selected_by_percent": 0.4
+      "form": 5.5,
+      "selected_by_percent": 0.2
     },
     {
       "web_name": "Emegha",
@@ -874,17 +868,35 @@
       "position": "FWD",
       "price_m": 4.9,
       "total_points": 21,
-      "form": 7.0,
-      "selected_by_percent": 0.7
+      "form": 5.2,
+      "selected_by_percent": 1.0
     },
     {
-      "web_name": "Muharemovi\u0107",
+      "web_name": "Muniz",
+      "team_name": "Fulham",
+      "position": "FWD",
+      "price_m": 5.3,
+      "total_points": 27,
+      "form": 5.2,
+      "selected_by_percent": 0.4
+    },
+    {
+      "web_name": "Roefs",
+      "team_name": "Sunderland",
+      "position": "GKP",
+      "price_m": 4.8,
+      "total_points": 45,
+      "form": 5.2,
+      "selected_by_percent": 2.2
+    },
+    {
+      "web_name": "Elvedi",
       "team_name": "Leeds",
       "position": "DEF",
-      "price_m": 5.2,
-      "total_points": 66,
-      "form": 6.7,
-      "selected_by_percent": 9.5
+      "price_m": 4.5,
+      "total_points": 38,
+      "form": 5.0,
+      "selected_by_percent": 0.1
     }
   ],
   "injury_watch": [
@@ -1141,8 +1153,8 @@
       "team_name": "Brentford",
       "position": "FWD",
       "price_m": 5.3,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Boscagli",
@@ -1157,8 +1169,8 @@
       "team_name": "Brighton",
       "position": "DEF",
       "price_m": 4.5,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Igor",
@@ -1181,8 +1193,8 @@
       "team_name": "Brighton",
       "position": "MID",
       "price_m": 5.4,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Buonanotte",
@@ -1357,6 +1369,14 @@
       "team_name": "Chelsea",
       "position": "DEF",
       "price_m": 5.8,
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
+    },
+    {
+      "web_name": "Anselmino",
+      "team_name": "Chelsea",
+      "position": "DEF",
+      "price_m": 4.5,
       "status": "i",
       "chance_of_playing_next_round": 0.0
     },
@@ -1549,6 +1569,14 @@
       "team_name": "Crystal Palace",
       "position": "DEF",
       "price_m": 4.3,
+      "status": "d",
+      "chance_of_playing_next_round": 25.0
+    },
+    {
+      "web_name": "N\u00f8rgaard",
+      "team_name": "Everton",
+      "position": "MID",
+      "price_m": 4.8,
       "status": "i",
       "chance_of_playing_next_round": 0.0
     },
@@ -1663,14 +1691,6 @@
       "price_m": 3.9,
       "status": "d",
       "chance_of_playing_next_round": 50.0
-    },
-    {
-      "web_name": "Coyle",
-      "team_name": "Hull City",
-      "position": "DEF",
-      "price_m": 4.0,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Drameh",
@@ -1941,8 +1961,8 @@
       "team_name": "Liverpool",
       "position": "MID",
       "price_m": 5.8,
-      "status": "d",
-      "chance_of_playing_next_round": 25.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "C.Jones",
@@ -2181,8 +2201,8 @@
       "team_name": "Newcastle",
       "position": "FWD",
       "price_m": 5.8,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Morato",
@@ -2596,11 +2616,11 @@
     },
     {
       "snapshot_date": "2026-12-01",
-      "gameweek": 12,
-      "squad_value": 100.7,
+      "gameweek": 13,
+      "squad_value": 100.8,
       "bank": 4.1,
-      "team_value": 104.8,
-      "value_change": 0.0,
+      "team_value": 104.9,
+      "value_change": 0.1,
       "players_rising": 2,
       "players_falling": 2
     }
@@ -2628,262 +2648,262 @@
     }
   ],
   "captain_picker": {
-    "next_gameweek": 13,
+    "next_gameweek": 14,
     "ranking": [
       {
-        "gameweek": 13,
+        "gameweek": 14,
         "rank": 1,
-        "player_id": 366,
-        "web_name": "Wirtz",
-        "position": "MID",
-        "on_bench": false,
-        "fixtures": "SUN (H) FDR 2",
-        "expected_points": 6.27,
-        "form": 9.0,
-        "season_ppg": 5.58,
-        "threat": 2.72,
-        "minutes_security": 0.97,
-        "fixture_factor": 1.2,
-        "availability": 1.0,
-        "reason": "5.6 pts/game this season, 9.0 in last 4; easy fixture; xGI 0.70/GW"
-      },
-      {
-        "gameweek": 13,
-        "rank": 2,
-        "player_id": 112,
-        "web_name": "Van Hecke",
-        "position": "DEF",
-        "on_bench": false,
-        "fixtures": "FUL (H) FDR 2",
-        "expected_points": 6.11,
-        "form": 8.0,
-        "season_ppg": 5.83,
-        "threat": 1.93,
-        "minutes_security": 1.0,
-        "fixture_factor": 1.2,
-        "availability": 1.0,
-        "reason": "5.8 pts/game this season, 8.0 in last 4; easy fixture"
-      },
-      {
-        "gameweek": 13,
-        "rank": 3,
-        "player_id": 411,
-        "web_name": "Haaland",
-        "position": "FWD",
-        "on_bench": false,
-        "fixtures": "LEE (H) FDR 3",
-        "expected_points": 5.12,
-        "form": 3.75,
-        "season_ppg": 6.75,
-        "threat": 2.5,
-        "minutes_security": 1.0,
-        "fixture_factor": 1.05,
-        "availability": 1.0,
-        "reason": "6.8 pts/game this season, 3.8 in last 4; average fixture; xGI 0.64/GW"
-      },
-      {
-        "gameweek": 13,
-        "rank": 4,
-        "player_id": 40,
-        "web_name": "Rogers",
-        "position": "MID",
-        "on_bench": false,
-        "fixtures": "CRY (H) FDR 2",
-        "expected_points": 4.67,
-        "form": 4.5,
-        "season_ppg": 4.92,
-        "threat": 1.77,
-        "minutes_security": 1.0,
-        "fixture_factor": 1.2,
-        "availability": 1.0,
-        "reason": "4.9 pts/game this season, 4.5 in last 4; easy fixture"
-      },
-      {
-        "gameweek": 13,
-        "rank": 5,
         "player_id": 68,
         "web_name": "Tavernier",
         "position": "MID",
         "on_bench": false,
-        "fixtures": "BHA (H) FDR 4",
-        "expected_points": 4.53,
-        "form": 6.0,
+        "fixtures": "HUL (H) FDR 2",
+        "expected_points": 4.35,
+        "form": 5.25,
         "season_ppg": 6.33,
-        "threat": 2.21,
-        "minutes_security": 1.0,
-        "fixture_factor": 0.9,
+        "threat": 2.06,
+        "minutes_security": 0.75,
+        "fixture_factor": 1.2,
         "availability": 1.0,
-        "reason": "6.3 pts/game this season, 6.0 in last 4; tough fixture; xGI 0.56/GW"
+        "reason": "6.3 pts/game this season, 5.2 in last 4; easy fixture; xGI 0.53/GW"
       },
       {
-        "gameweek": 13,
-        "rank": 6,
+        "gameweek": 14,
+        "rank": 2,
         "player_id": 79,
         "web_name": "Evanilson",
         "position": "FWD",
         "on_bench": false,
-        "fixtures": "BHA (H) FDR 4",
-        "expected_points": 4.53,
-        "form": 7.75,
+        "fixtures": "HUL (H) FDR 2",
+        "expected_points": 4.16,
+        "form": 5.5,
         "season_ppg": 6.17,
-        "threat": 2.69,
-        "minutes_security": 0.92,
-        "fixture_factor": 0.9,
+        "threat": 2.18,
+        "minutes_security": 0.72,
+        "fixture_factor": 1.2,
         "availability": 1.0,
-        "reason": "6.2 pts/game this season, 7.8 in last 4; tough fixture; xGI 0.69/GW"
+        "reason": "6.2 pts/game this season, 5.5 in last 4; easy fixture; xGI 0.56/GW"
       },
       {
-        "gameweek": 13,
-        "rank": 7,
-        "player_id": 249,
-        "web_name": "Barry",
-        "position": "FWD",
-        "on_bench": true,
-        "fixtures": "AVL (A) FDR 3",
-        "expected_points": 4.3,
-        "form": 7.25,
-        "season_ppg": 4.92,
-        "threat": 2.74,
-        "minutes_security": 0.91,
-        "fixture_factor": 1.0,
-        "availability": 1.0,
-        "reason": "4.9 pts/game this season, 7.2 in last 4; average fixture; xGI 0.71/GW"
-      },
-      {
-        "gameweek": 13,
-        "rank": 8,
+        "gameweek": 14,
+        "rank": 3,
         "player_id": 124,
         "web_name": "Gro\u00df",
         "position": "MID",
-        "on_bench": false,
-        "fixtures": "BOU (A) FDR 4",
-        "expected_points": 4.14,
-        "form": 4.5,
+        "on_bench": true,
+        "fixtures": "NFO (A) FDR 2",
+        "expected_points": 4.1,
+        "form": 4.0,
         "season_ppg": 6.33,
-        "threat": 2.69,
-        "minutes_security": 1.0,
-        "fixture_factor": 0.85,
+        "threat": 2.64,
+        "minutes_security": 0.75,
+        "fixture_factor": 1.15,
         "availability": 1.0,
-        "reason": "6.3 pts/game this season, 4.5 in last 4; tough fixture; xGI 0.67/GW"
+        "reason": "6.3 pts/game this season, 4.0 in last 4; easy fixture; xGI 0.65/GW"
       },
       {
-        "gameweek": 13,
-        "rank": 9,
+        "gameweek": 14,
+        "rank": 4,
         "player_id": 115,
         "web_name": "De Cuyper",
         "position": "DEF",
-        "on_bench": false,
-        "fixtures": "BOU (A) FDR 4",
-        "expected_points": 3.7,
-        "form": 4.5,
-        "season_ppg": 6.5,
-        "threat": 1.91,
-        "minutes_security": 0.92,
-        "fixture_factor": 0.85,
-        "availability": 1.0,
-        "reason": "6.5 pts/game this season, 4.5 in last 4; tough fixture; xGI 0.45/GW"
-      },
-      {
-        "gameweek": 13,
-        "rank": 10,
-        "player_id": 449,
-        "web_name": "Hall",
-        "position": "DEF",
         "on_bench": true,
-        "fixtures": "MUN (H) FDR 3",
-        "expected_points": 3.54,
-        "form": 4.25,
-        "season_ppg": 4.75,
-        "threat": 0.49,
-        "minutes_security": 1.0,
-        "fixture_factor": 1.05,
+        "fixtures": "NFO (A) FDR 2",
+        "expected_points": 3.47,
+        "form": 2.25,
+        "season_ppg": 6.5,
+        "threat": 1.55,
+        "minutes_security": 0.72,
+        "fixture_factor": 1.15,
         "availability": 1.0,
-        "reason": "4.8 pts/game this season, 4.2 in last 4; average fixture"
+        "reason": "6.5 pts/game this season, 2.2 in last 4; easy fixture"
       },
       {
-        "gameweek": 13,
-        "rank": 11,
-        "player_id": 31,
-        "web_name": "Konsa",
-        "position": "DEF",
+        "gameweek": 14,
+        "rank": 5,
+        "player_id": 366,
+        "web_name": "Wirtz",
+        "position": "MID",
         "on_bench": false,
-        "fixtures": "BRE (A) FDR 4",
-        "expected_points": 3.15,
-        "form": 5.0,
-        "season_ppg": 5.36,
-        "threat": 0.07,
-        "minutes_security": 1.0,
+        "fixtures": "CHE (A) FDR 4",
+        "expected_points": 3.28,
+        "form": 8.5,
+        "season_ppg": 5.58,
+        "threat": 2.33,
+        "minutes_security": 0.74,
         "fixture_factor": 0.85,
         "availability": 1.0,
-        "reason": "5.4 pts/game this season, 5.0 in last 4; tough fixture"
+        "reason": "5.6 pts/game this season, 8.5 in last 4; tough fixture; xGI 0.61/GW"
       },
       {
-        "gameweek": 13,
-        "rank": 12,
+        "gameweek": 14,
+        "rank": 6,
         "player_id": 385,
         "web_name": "Trafford",
         "position": "GKP",
         "on_bench": false,
-        "fixtures": "MCI (A) FDR 5",
-        "expected_points": 2.57,
-        "form": 5.25,
+        "fixtures": "IPS (H) FDR 2",
+        "expected_points": 3.22,
+        "form": 4.75,
         "season_ppg": 5.25,
         "threat": 0.0,
-        "minutes_security": 1.0,
-        "fixture_factor": 0.7,
+        "minutes_security": 0.75,
+        "fixture_factor": 1.2,
         "availability": 1.0,
-        "reason": "5.2 pts/game this season, 5.2 in last 4; tough fixture"
+        "reason": "5.2 pts/game this season, 4.8 in last 4; easy fixture"
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
+        "rank": 7,
+        "player_id": 249,
+        "web_name": "Barry",
+        "position": "FWD",
+        "on_bench": false,
+        "fixtures": "FUL (H) FDR 2",
+        "expected_points": 3.18,
+        "form": 5.0,
+        "season_ppg": 4.92,
+        "threat": 1.29,
+        "minutes_security": 0.69,
+        "fixture_factor": 1.2,
+        "availability": 1.0,
+        "reason": "4.9 pts/game this season, 5.0 in last 4; easy fixture; minutes at risk"
+      },
+      {
+        "gameweek": 14,
+        "rank": 8,
+        "player_id": 411,
+        "web_name": "Haaland",
+        "position": "FWD",
+        "on_bench": false,
+        "fixtures": "BRE (A) FDR 4",
+        "expected_points": 2.94,
+        "form": 3.25,
+        "season_ppg": 6.75,
+        "threat": 1.98,
+        "minutes_security": 0.75,
+        "fixture_factor": 0.85,
+        "availability": 1.0,
+        "reason": "6.8 pts/game this season, 3.2 in last 4; tough fixture; xGI 0.50/GW"
+      },
+      {
+        "gameweek": 14,
+        "rank": 9,
+        "player_id": 449,
+        "web_name": "Hall",
+        "position": "DEF",
+        "on_bench": false,
+        "fixtures": "SUN (H) FDR 2",
+        "expected_points": 2.94,
+        "form": 3.75,
+        "season_ppg": 4.75,
+        "threat": 0.46,
+        "minutes_security": 0.75,
+        "fixture_factor": 1.2,
+        "availability": 1.0,
+        "reason": "4.8 pts/game this season, 3.8 in last 4; easy fixture"
+      },
+      {
+        "gameweek": 14,
+        "rank": 10,
+        "player_id": 480,
+        "web_name": "Gibbs-White",
+        "position": "MID",
+        "on_bench": false,
+        "fixtures": "BHA (H) FDR 4",
+        "expected_points": 2.7,
+        "form": 5.0,
+        "season_ppg": 4.91,
+        "threat": 1.84,
+        "minutes_security": 0.75,
+        "fixture_factor": 0.9,
+        "availability": 1.0,
+        "reason": "4.9 pts/game this season, 5.0 in last 4; tough fixture; xGI 0.41/GW"
+      },
+      {
+        "gameweek": 14,
+        "rank": 11,
+        "player_id": 112,
+        "web_name": "Van Hecke",
+        "position": "DEF",
+        "on_bench": false,
+        "fixtures": "ARS (H) FDR 4",
+        "expected_points": 2.62,
+        "form": 4.25,
+        "season_ppg": 5.83,
+        "threat": 0.38,
+        "minutes_security": 0.75,
+        "fixture_factor": 0.9,
+        "availability": 1.0,
+        "reason": "5.8 pts/game this season, 4.2 in last 4; tough fixture"
+      },
+      {
+        "gameweek": 14,
+        "rank": 12,
+        "player_id": 31,
+        "web_name": "Konsa",
+        "position": "DEF",
+        "on_bench": false,
+        "fixtures": "TOT (A) FDR 3",
+        "expected_points": 2.4,
+        "form": 2.5,
+        "season_ppg": 5.36,
+        "threat": 0.07,
+        "minutes_security": 0.75,
+        "fixture_factor": 1.0,
+        "availability": 1.0,
+        "reason": "5.4 pts/game this season, 2.5 in last 4; average fixture"
+      },
+      {
+        "gameweek": 14,
         "rank": 13,
+        "player_id": 40,
+        "web_name": "Rogers",
+        "position": "MID",
+        "on_bench": false,
+        "fixtures": "LIV (H) FDR 4",
+        "expected_points": 2.15,
+        "form": 2.25,
+        "season_ppg": 4.92,
+        "threat": 0.92,
+        "minutes_security": 0.75,
+        "fixture_factor": 0.9,
+        "availability": 1.0,
+        "reason": "4.9 pts/game this season, 2.2 in last 4; tough fixture"
+      },
+      {
+        "gameweek": 14,
+        "rank": 14,
         "player_id": 8,
         "web_name": "Calafiori",
         "position": "DEF",
-        "on_bench": false,
-        "fixtures": "BRE (A) FDR 4",
-        "expected_points": 2.14,
-        "form": 3.25,
-        "season_ppg": 4.83,
-        "threat": 0.11,
-        "minutes_security": 0.81,
-        "fixture_factor": 0.85,
-        "availability": 1.0,
-        "reason": "4.8 pts/game this season, 3.2 in last 4; tough fixture"
-      },
-      {
-        "gameweek": 13,
-        "rank": 14,
-        "player_id": 399,
-        "web_name": "Cherki",
-        "position": "MID",
         "on_bench": true,
-        "fixtures": "LEE (H) FDR 3",
-        "expected_points": 1.45,
-        "form": 2.75,
-        "season_ppg": 5.5,
-        "threat": 0.45,
-        "minutes_security": 0.4,
-        "fixture_factor": 1.05,
+        "fixtures": "TOT (A) FDR 3",
+        "expected_points": 1.58,
+        "form": 1.75,
+        "season_ppg": 4.83,
+        "threat": 0.1,
+        "minutes_security": 0.56,
+        "fixture_factor": 1.0,
         "availability": 1.0,
-        "reason": "5.5 pts/game this season, 2.8 in last 4; average fixture; minutes at risk"
+        "reason": "4.8 pts/game this season, 1.8 in last 4; average fixture; minutes at risk"
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
         "rank": 15,
         "player_id": 497,
         "web_name": "Dubravka",
         "position": "GKP",
         "on_bench": true,
-        "fixtures": "FUL (H) FDR 2",
+        "fixtures": "ARS (H) FDR 4",
         "expected_points": 0.0,
         "form": 0.0,
         "season_ppg": 0.0,
         "threat": 0.0,
         "minutes_security": 0.0,
-        "fixture_factor": 1.2,
+        "fixture_factor": 0.9,
         "availability": 1.0,
-        "reason": "0.0 pts/game this season, 0.0 in last 4; easy fixture; minutes at risk"
+        "reason": "0.0 pts/game this season, 0.0 in last 4; tough fixture; minutes at risk"
       }
     ],
     "backtest": [
@@ -3016,34 +3036,47 @@
         "picker_vs_me": 0.0,
         "my_regret": 8.0,
         "picker_regret": 8.0
+      },
+      {
+        "gameweek": 13,
+        "picker_captain": "Wirtz",
+        "picker_expected": 6.27,
+        "picker_points": 0.0,
+        "my_captain": "Wirtz",
+        "my_points": 0.0,
+        "best_captain": "Trafford",
+        "best_points": 0.0,
+        "picker_vs_me": 0.0,
+        "my_regret": 0.0,
+        "picker_regret": 0.0
       }
     ],
     "summary": {
-      "gameweeks": 10,
+      "gameweeks": 11,
       "from_gw": 3,
-      "to_gw": 12,
+      "to_gw": 13,
       "picker_points": 54.0,
       "my_points": 42.0,
       "best_points": 128.0,
       "picker_gain": 12.0,
       "picker_better_weeks": 4,
       "picker_worse_weeks": 1,
-      "picker_hits": 0,
-      "my_hits": 1
+      "picker_hits": 1,
+      "my_hits": 2
     }
   },
   "lineup_decider": {
-    "next_gameweek": 13,
+    "next_gameweek": 14,
     "lineup": [
       {
-        "gameweek": 13,
+        "gameweek": 14,
         "slot": 1,
         "role": "Start",
         "player_id": 385,
         "web_name": "Trafford",
         "position": "GKP",
-        "fixtures": "MCI (A) FDR 5",
-        "expected_points": 2.57,
+        "fixtures": "IPS (H) FDR 2",
+        "expected_points": 3.22,
         "starts": true,
         "is_captain": false,
         "is_vice_captain": false,
@@ -3051,83 +3084,83 @@
         "change": "",
         "borderline": false,
         "rival": "Dubravka",
-        "margin": 2.57,
-        "minutes_security": 1.0,
+        "margin": 3.22,
+        "minutes_security": 0.75,
         "availability": 1.0,
-        "reason": "5.2 pts/game this season, 5.2 in last 4; tough fixture"
+        "reason": "5.2 pts/game this season, 4.8 in last 4; easy fixture"
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
         "slot": 2,
-        "role": "Start",
-        "player_id": 112,
-        "web_name": "Van Hecke",
-        "position": "DEF",
-        "fixtures": "FUL (H) FDR 2",
-        "expected_points": 6.11,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": true,
-        "currently_starting": true,
-        "change": "",
-        "borderline": false,
-        "rival": "Konsa",
-        "margin": 2.96,
-        "minutes_security": 1.0,
-        "availability": 1.0,
-        "reason": "5.8 pts/game this season, 8.0 in last 4; easy fixture"
-      },
-      {
-        "gameweek": 13,
-        "slot": 3,
         "role": "Start",
         "player_id": 115,
         "web_name": "De Cuyper",
         "position": "DEF",
-        "fixtures": "BOU (A) FDR 4",
-        "expected_points": 3.7,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "",
-        "borderline": true,
-        "rival": "Konsa",
-        "margin": 0.55,
-        "minutes_security": 0.92,
-        "availability": 1.0,
-        "reason": "Close call: starts over Konsa by 0.6 xP. More xG/xA, better season (6.5 pts/game)."
-      },
-      {
-        "gameweek": 13,
-        "slot": 4,
-        "role": "Start",
-        "player_id": 449,
-        "web_name": "Hall",
-        "position": "DEF",
-        "fixtures": "MUN (H) FDR 3",
-        "expected_points": 3.54,
+        "fixtures": "NFO (A) FDR 2",
+        "expected_points": 3.47,
         "starts": true,
         "is_captain": false,
         "is_vice_captain": false,
         "currently_starting": false,
         "change": "Start him",
-        "borderline": true,
+        "borderline": false,
         "rival": "Konsa",
-        "margin": 0.39,
-        "minutes_security": 1.0,
+        "margin": 1.07,
+        "minutes_security": 0.72,
         "availability": 1.0,
-        "reason": "Close call: starts over Konsa by 0.4 xP. Easier fixture (MUN (H) FDR 3); Konsa has better season (5.4 pts/game)."
+        "reason": "6.5 pts/game this season, 2.2 in last 4; easy fixture"
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
+        "slot": 3,
+        "role": "Start",
+        "player_id": 449,
+        "web_name": "Hall",
+        "position": "DEF",
+        "fixtures": "SUN (H) FDR 2",
+        "expected_points": 2.94,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "",
+        "borderline": true,
+        "rival": "Konsa",
+        "margin": 0.54,
+        "minutes_security": 0.75,
+        "availability": 1.0,
+        "reason": "Close call: starts over Konsa by 0.5 xP. Easier fixture (SUN (H) FDR 2), better form (3.8 pts in last 4); Konsa has better season (5.4 pts/game)."
+      },
+      {
+        "gameweek": 14,
+        "slot": 4,
+        "role": "Start",
+        "player_id": 112,
+        "web_name": "Van Hecke",
+        "position": "DEF",
+        "fixtures": "ARS (H) FDR 4",
+        "expected_points": 2.62,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "",
+        "borderline": true,
+        "rival": "Konsa",
+        "margin": 0.22,
+        "minutes_security": 0.75,
+        "availability": 1.0,
+        "reason": "Close call: starts over Konsa by 0.2 xP. Better form (4.2 pts in last 4)."
+      },
+      {
+        "gameweek": 14,
         "slot": 5,
         "role": "Start",
-        "player_id": 366,
-        "web_name": "Wirtz",
+        "player_id": 68,
+        "web_name": "Tavernier",
         "position": "MID",
-        "fixtures": "SUN (H) FDR 2",
-        "expected_points": 6.27,
+        "fixtures": "HUL (H) FDR 2",
+        "expected_points": 4.35,
         "starts": true,
         "is_captain": true,
         "is_vice_captain": false,
@@ -3135,125 +3168,20 @@
         "change": "",
         "borderline": false,
         "rival": "Konsa",
-        "margin": 3.12,
-        "minutes_security": 0.97,
+        "margin": 1.95,
+        "minutes_security": 0.75,
         "availability": 1.0,
-        "reason": "5.6 pts/game this season, 9.0 in last 4; easy fixture; xGI 0.70/GW"
+        "reason": "6.3 pts/game this season, 5.2 in last 4; easy fixture; xGI 0.53/GW"
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
         "slot": 6,
-        "role": "Start",
-        "player_id": 40,
-        "web_name": "Rogers",
-        "position": "MID",
-        "fixtures": "CRY (H) FDR 2",
-        "expected_points": 4.67,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "",
-        "borderline": false,
-        "rival": "Konsa",
-        "margin": 1.52,
-        "minutes_security": 1.0,
-        "availability": 1.0,
-        "reason": "4.9 pts/game this season, 4.5 in last 4; easy fixture"
-      },
-      {
-        "gameweek": 13,
-        "slot": 7,
-        "role": "Start",
-        "player_id": 68,
-        "web_name": "Tavernier",
-        "position": "MID",
-        "fixtures": "BHA (H) FDR 4",
-        "expected_points": 4.53,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "",
-        "borderline": false,
-        "rival": "Konsa",
-        "margin": 1.38,
-        "minutes_security": 1.0,
-        "availability": 1.0,
-        "reason": "6.3 pts/game this season, 6.0 in last 4; tough fixture; xGI 0.56/GW"
-      },
-      {
-        "gameweek": 13,
-        "slot": 8,
         "role": "Start",
         "player_id": 124,
         "web_name": "Gro\u00df",
         "position": "MID",
-        "fixtures": "BOU (A) FDR 4",
-        "expected_points": 4.14,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "",
-        "borderline": true,
-        "rival": "Konsa",
-        "margin": 0.99,
-        "minutes_security": 1.0,
-        "availability": 1.0,
-        "reason": "Close call: starts over Konsa by 1.0 xP. More xG/xA, better season (6.3 pts/game)."
-      },
-      {
-        "gameweek": 13,
-        "slot": 9,
-        "role": "Start",
-        "player_id": 411,
-        "web_name": "Haaland",
-        "position": "FWD",
-        "fixtures": "LEE (H) FDR 3",
-        "expected_points": 5.12,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "",
-        "borderline": false,
-        "rival": "Konsa",
-        "margin": 1.97,
-        "minutes_security": 1.0,
-        "availability": 1.0,
-        "reason": "6.8 pts/game this season, 3.8 in last 4; average fixture; xGI 0.64/GW"
-      },
-      {
-        "gameweek": 13,
-        "slot": 10,
-        "role": "Start",
-        "player_id": 79,
-        "web_name": "Evanilson",
-        "position": "FWD",
-        "fixtures": "BHA (H) FDR 4",
-        "expected_points": 4.53,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "",
-        "borderline": false,
-        "rival": "Konsa",
-        "margin": 1.38,
-        "minutes_security": 0.92,
-        "availability": 1.0,
-        "reason": "6.2 pts/game this season, 7.8 in last 4; tough fixture; xGI 0.69/GW"
-      },
-      {
-        "gameweek": 13,
-        "slot": 11,
-        "role": "Start",
-        "player_id": 249,
-        "web_name": "Barry",
-        "position": "FWD",
-        "fixtures": "AVL (A) FDR 3",
-        "expected_points": 4.3,
+        "fixtures": "NFO (A) FDR 2",
+        "expected_points": 4.1,
         "starts": true,
         "is_captain": false,
         "is_vice_captain": false,
@@ -3261,19 +3189,124 @@
         "change": "Start him",
         "borderline": false,
         "rival": "Konsa",
-        "margin": 1.15,
-        "minutes_security": 0.91,
+        "margin": 1.7,
+        "minutes_security": 0.75,
         "availability": 1.0,
-        "reason": "4.9 pts/game this season, 7.2 in last 4; average fixture; xGI 0.71/GW"
+        "reason": "6.3 pts/game this season, 4.0 in last 4; easy fixture; xGI 0.65/GW"
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
+        "slot": 7,
+        "role": "Start",
+        "player_id": 366,
+        "web_name": "Wirtz",
+        "position": "MID",
+        "fixtures": "CHE (A) FDR 4",
+        "expected_points": 3.28,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "",
+        "borderline": true,
+        "rival": "Konsa",
+        "margin": 0.88,
+        "minutes_security": 0.74,
+        "availability": 1.0,
+        "reason": "Close call: starts over Konsa by 0.9 xP. Better form (8.5 pts in last 4), more xG/xA; Konsa has easier fixture (TOT (A) FDR 3)."
+      },
+      {
+        "gameweek": 14,
+        "slot": 8,
+        "role": "Start",
+        "player_id": 480,
+        "web_name": "Gibbs-White",
+        "position": "MID",
+        "fixtures": "BHA (H) FDR 4",
+        "expected_points": 2.7,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "",
+        "borderline": true,
+        "rival": "Konsa",
+        "margin": 0.3,
+        "minutes_security": 0.75,
+        "availability": 1.0,
+        "reason": "Close call: starts over Konsa by 0.3 xP. More xG/xA, better form (5.0 pts in last 4)."
+      },
+      {
+        "gameweek": 14,
+        "slot": 9,
+        "role": "Start",
+        "player_id": 79,
+        "web_name": "Evanilson",
+        "position": "FWD",
+        "fixtures": "HUL (H) FDR 2",
+        "expected_points": 4.16,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": true,
+        "currently_starting": true,
+        "change": "",
+        "borderline": false,
+        "rival": "Konsa",
+        "margin": 1.76,
+        "minutes_security": 0.72,
+        "availability": 1.0,
+        "reason": "6.2 pts/game this season, 5.5 in last 4; easy fixture; xGI 0.56/GW"
+      },
+      {
+        "gameweek": 14,
+        "slot": 10,
+        "role": "Start",
+        "player_id": 249,
+        "web_name": "Barry",
+        "position": "FWD",
+        "fixtures": "FUL (H) FDR 2",
+        "expected_points": 3.18,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "",
+        "borderline": true,
+        "rival": "Konsa",
+        "margin": 0.78,
+        "minutes_security": 0.69,
+        "availability": 1.0,
+        "reason": "Close call: starts over Konsa by 0.8 xP. Better form (5.0 pts in last 4), more xG/xA."
+      },
+      {
+        "gameweek": 14,
+        "slot": 11,
+        "role": "Start",
+        "player_id": 411,
+        "web_name": "Haaland",
+        "position": "FWD",
+        "fixtures": "BRE (A) FDR 4",
+        "expected_points": 2.94,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "",
+        "borderline": true,
+        "rival": "Konsa",
+        "margin": 0.54,
+        "minutes_security": 0.75,
+        "availability": 1.0,
+        "reason": "Close call: starts over Konsa by 0.5 xP. More xG/xA, better season (6.8 pts/game); Konsa has easier fixture (TOT (A) FDR 3)."
+      },
+      {
+        "gameweek": 14,
         "slot": 12,
         "role": "Bench GK",
         "player_id": 497,
         "web_name": "Dubravka",
         "position": "GKP",
-        "fixtures": "FUL (H) FDR 2",
+        "fixtures": "ARS (H) FDR 4",
         "expected_points": 0.0,
         "starts": false,
         "is_captain": false,
@@ -3282,73 +3315,73 @@
         "change": "",
         "borderline": false,
         "rival": "Trafford",
-        "margin": 2.57,
+        "margin": 3.22,
         "minutes_security": 0.0,
         "availability": 1.0,
         "reason": "Backup keeper (only comes on if the starter doesn't play)"
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
         "slot": 13,
         "role": "Bench 1",
         "player_id": 31,
         "web_name": "Konsa",
         "position": "DEF",
-        "fixtures": "BRE (A) FDR 4",
-        "expected_points": 3.15,
+        "fixtures": "TOT (A) FDR 3",
+        "expected_points": 2.4,
         "starts": false,
         "is_captain": false,
         "is_vice_captain": false,
         "currently_starting": true,
         "change": "Bench him",
         "borderline": true,
-        "rival": "Hall",
-        "margin": 0.39,
-        "minutes_security": 1.0,
+        "rival": "Van Hecke",
+        "margin": 0.22,
+        "minutes_security": 0.75,
         "availability": 1.0,
-        "reason": "Close call: 0.4 xP behind Hall. Easier fixture (MUN (H) FDR 3); Konsa has better season (5.4 pts/game)."
+        "reason": "Close call: 0.2 xP behind Van Hecke. Better form (4.2 pts in last 4)."
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
         "slot": 14,
         "role": "Bench 2",
-        "player_id": 8,
-        "web_name": "Calafiori",
-        "position": "DEF",
-        "fixtures": "BRE (A) FDR 4",
-        "expected_points": 2.14,
+        "player_id": 40,
+        "web_name": "Rogers",
+        "position": "MID",
+        "fixtures": "LIV (H) FDR 4",
+        "expected_points": 2.15,
         "starts": false,
         "is_captain": false,
         "is_vice_captain": false,
         "currently_starting": true,
         "change": "Bench him",
-        "borderline": false,
-        "rival": "Hall",
-        "margin": 1.4,
-        "minutes_security": 0.81,
+        "borderline": true,
+        "rival": "Gibbs-White",
+        "margin": 0.55,
+        "minutes_security": 0.75,
         "availability": 1.0,
-        "reason": "4.8 pts/game this season, 3.2 in last 4; tough fixture"
+        "reason": "Close call: 0.6 xP behind Gibbs-White. Better form (5.0 pts in last 4), more xG/xA."
       },
       {
-        "gameweek": 13,
+        "gameweek": 14,
         "slot": 15,
         "role": "Bench 3",
-        "player_id": 399,
-        "web_name": "Cherki",
-        "position": "MID",
-        "fixtures": "LEE (H) FDR 3",
-        "expected_points": 1.45,
+        "player_id": 8,
+        "web_name": "Calafiori",
+        "position": "DEF",
+        "fixtures": "TOT (A) FDR 3",
+        "expected_points": 1.58,
         "starts": false,
         "is_captain": false,
         "is_vice_captain": false,
         "currently_starting": false,
         "change": "",
         "borderline": false,
-        "rival": "Gro\u00df",
-        "margin": 2.69,
-        "minutes_security": 0.4,
+        "rival": "Van Hecke",
+        "margin": 1.04,
+        "minutes_security": 0.56,
         "availability": 1.0,
-        "reason": "5.5 pts/game this season, 2.8 in last 4; average fixture; minutes at risk"
+        "reason": "4.8 pts/game this season, 1.8 in last 4; average fixture; minutes at risk"
       }
     ],
     "backtest": [
@@ -3515,8 +3548,8 @@
       "decider_better_weeks": 5,
       "decider_worse_weeks": 4,
       "same_weeks": 1,
-      "next_gw_xp_decider": 49.48,
-      "next_gw_xp_current": 46.93,
+      "next_gw_xp_decider": 36.96,
+      "next_gw_xp_current": 33.94,
       "next_gw_changes": 2
     }
   }
