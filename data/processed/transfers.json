@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:45:45.289696+00:00",
+  "generated_at": "2026-12-01T02:10:48.365630+00:00",
   "sample_gameweek": 12,
   "next_gameweek": 13,
   "horizon": [
@@ -30,8 +30,8 @@
       "position": "MID",
       "in_team": "NEW",
       "sell_price_m": 7.7,
-      "buy_price_m": 6.0,
-      "bank_after_m": 5.8,
+      "buy_price_m": 6.1,
+      "bank_after_m": 5.7,
       "xp_out": 2.97,
       "xp_in": 15.7,
       "xp_gain": 6.44,
@@ -42,7 +42,7 @@
       "eo_out": 0.0,
       "eo_in": 0.005,
       "own_in_top10k": 0.052,
-      "own_in_overall": 0.065,
+      "own_in_overall": 0.075,
       "top10k_net_transfers_share": -0.007,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 112,
@@ -73,7 +73,7 @@
       "eo_out": 0.0,
       "eo_in": 0.19,
       "own_in_top10k": 0.225,
-      "own_in_overall": 0.1,
+      "own_in_overall": 0.106,
       "top10k_net_transfers_share": -0.003,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 4243,
@@ -104,7 +104,7 @@
       "eo_out": 0.0,
       "eo_in": 0.06,
       "own_in_top10k": 0.058,
-      "own_in_overall": 0.196,
+      "own_in_overall": 0.194,
       "top10k_net_transfers_share": 0.02,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 1340,
@@ -122,9 +122,9 @@
       "in_name": "Ajer",
       "position": "DEF",
       "in_team": "BRE",
-      "sell_price_m": 5.7,
+      "sell_price_m": 5.6,
       "buy_price_m": 4.5,
-      "bank_after_m": 5.3,
+      "bank_after_m": 5.2,
       "xp_out": 6.36,
       "xp_in": 13.27,
       "xp_gain": 4.21,
@@ -135,7 +135,7 @@
       "eo_out": 0.177,
       "eo_in": 0.01,
       "own_in_top10k": 0.043,
-      "own_in_overall": 0.042,
+      "own_in_overall": 0.043,
       "top10k_net_transfers_share": -0.007,
       "risk_added_ranks": 3964,
       "risk_removed_ranks": 223,
@@ -154,8 +154,8 @@
       "position": "FWD",
       "in_team": "HUL",
       "sell_price_m": 5.6,
-      "buy_price_m": 5.5,
-      "bank_after_m": 4.2,
+      "buy_price_m": 5.6,
+      "bank_after_m": 4.1,
       "xp_out": 11.31,
       "xp_in": 15.24,
       "xp_gain": 3.77,
@@ -166,7 +166,7 @@
       "eo_out": 0.033,
       "eo_in": 0.003,
       "own_in_top10k": 0.003,
-      "own_in_overall": 0.028,
+      "own_in_overall": 0.031,
       "top10k_net_transfers_share": 0.0,
       "risk_added_ranks": 726,
       "risk_removed_ranks": 56,
@@ -185,8 +185,8 @@
       "position": "FWD",
       "in_team": "LIV",
       "sell_price_m": 5.6,
-      "buy_price_m": 9.4,
-      "bank_after_m": 0.3,
+      "buy_price_m": 9.5,
+      "bank_after_m": 0.2,
       "xp_out": 11.31,
       "xp_in": 15.17,
       "xp_gain": 3.7,
@@ -197,7 +197,7 @@
       "eo_out": 0.033,
       "eo_in": 0.367,
       "own_in_top10k": 0.282,
-      "own_in_overall": 0.298,
+      "own_in_overall": 0.302,
       "top10k_net_transfers_share": 0.033,
       "risk_added_ranks": 726,
       "risk_removed_ranks": 8207,
@@ -228,7 +228,7 @@
       "eo_out": 0.0,
       "eo_in": 0.355,
       "own_in_top10k": 0.502,
-      "own_in_overall": 0.174,
+      "own_in_overall": 0.176,
       "top10k_net_transfers_share": 0.138,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 7928,
@@ -246,9 +246,9 @@
       "in_name": "Hill",
       "position": "DEF",
       "in_team": "BOU",
-      "sell_price_m": 5.7,
+      "sell_price_m": 5.6,
       "buy_price_m": 5.7,
-      "bank_after_m": 4.1,
+      "bank_after_m": 4.0,
       "xp_out": 6.36,
       "xp_in": 11.74,
       "xp_gain": 2.68,
@@ -259,7 +259,7 @@
       "eo_out": 0.177,
       "eo_in": 0.068,
       "own_in_top10k": 0.09,
-      "own_in_overall": 0.057,
+      "own_in_overall": 0.058,
       "top10k_net_transfers_share": 0.018,
       "risk_added_ranks": 3964,
       "risk_removed_ranks": 1507,
@@ -290,7 +290,7 @@
       "eo_out": 0.0,
       "eo_in": 0.005,
       "own_in_top10k": 0.01,
-      "own_in_overall": 0.142,
+      "own_in_overall": 0.143,
       "top10k_net_transfers_share": 0.003,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 112,
@@ -308,9 +308,9 @@
       "in_name": "Muharemovi\u0107",
       "position": "DEF",
       "in_team": "LEE",
-      "sell_price_m": 5.7,
+      "sell_price_m": 5.6,
       "buy_price_m": 5.2,
-      "bank_after_m": 4.6,
+      "bank_after_m": 4.5,
       "xp_out": 6.36,
       "xp_in": 10.97,
       "xp_gain": 2.61,
@@ -352,7 +352,7 @@
       "eo_out": 0.0,
       "eo_in": 0.005,
       "own_in_top10k": 0.005,
-      "own_in_overall": 0.05,
+      "own_in_overall": 0.051,
       "top10k_net_transfers_share": 0.005,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 112,
@@ -383,7 +383,7 @@
       "eo_out": 0.033,
       "eo_in": 0.835,
       "own_in_top10k": 0.453,
-      "own_in_overall": 0.198,
+      "own_in_overall": 0.197,
       "top10k_net_transfers_share": 0.19,
       "risk_added_ranks": 726,
       "risk_removed_ranks": 18647,
@@ -404,8 +404,8 @@
       "position": "FWD",
       "in_team": "LIV",
       "sell_price_m": 5.6,
-      "buy_price_m": 9.4,
-      "bank_after_m": 0.3,
+      "buy_price_m": 9.5,
+      "bank_after_m": 0.2,
       "xp_out": 11.31,
       "xp_in": 15.17,
       "xp_gain": 3.7,
@@ -416,7 +416,7 @@
       "eo_out": 0.033,
       "eo_in": 0.367,
       "own_in_top10k": 0.282,
-      "own_in_overall": 0.298,
+      "own_in_overall": 0.302,
       "top10k_net_transfers_share": 0.033,
       "risk_added_ranks": 726,
       "risk_removed_ranks": 8207,
@@ -447,7 +447,7 @@
       "eo_out": 0.0,
       "eo_in": 0.07,
       "own_in_top10k": 0.072,
-      "own_in_overall": 0.156,
+      "own_in_overall": 0.161,
       "top10k_net_transfers_share": 0.037,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 1563,
@@ -478,7 +478,7 @@
       "eo_out": 0.0,
       "eo_in": 0.355,
       "own_in_top10k": 0.502,
-      "own_in_overall": 0.174,
+      "own_in_overall": 0.176,
       "top10k_net_transfers_share": 0.138,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 7928,
@@ -496,9 +496,9 @@
       "in_name": "Muharemovi\u0107",
       "position": "DEF",
       "in_team": "LEE",
-      "sell_price_m": 5.7,
+      "sell_price_m": 5.6,
       "buy_price_m": 5.2,
-      "bank_after_m": 4.6,
+      "bank_after_m": 4.5,
       "xp_out": 6.36,
       "xp_in": 10.97,
       "xp_gain": 2.61,
@@ -527,9 +527,9 @@
       "in_name": "Jacquet",
       "position": "DEF",
       "in_team": "LIV",
-      "sell_price_m": 5.7,
-      "buy_price_m": 5.1,
-      "bank_after_m": 4.7,
+      "sell_price_m": 5.6,
+      "buy_price_m": 5.2,
+      "bank_after_m": 4.5,
       "xp_out": 6.36,
       "xp_in": 10.22,
       "xp_gain": 1.62,
@@ -540,7 +540,7 @@
       "eo_out": 0.177,
       "eo_in": 0.03,
       "own_in_top10k": 0.04,
-      "own_in_overall": 0.056,
+      "own_in_overall": 0.062,
       "top10k_net_transfers_share": 0.03,
       "risk_added_ranks": 3964,
       "risk_removed_ranks": 670,
@@ -571,7 +571,7 @@
       "eo_out": 0.0,
       "eo_in": 0.285,
       "own_in_top10k": 0.367,
-      "own_in_overall": 0.257,
+      "own_in_overall": 0.256,
       "top10k_net_transfers_share": 0.033,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 6365,
@@ -602,7 +602,7 @@
       "eo_out": 0.033,
       "eo_in": 0.835,
       "own_in_top10k": 0.453,
-      "own_in_overall": 0.198,
+      "own_in_overall": 0.197,
       "top10k_net_transfers_share": 0.19,
       "risk_added_ranks": 726,
       "risk_removed_ranks": 18647,
@@ -633,7 +633,7 @@
       "eo_out": 0.0,
       "eo_in": 0.045,
       "own_in_top10k": 0.035,
-      "own_in_overall": 0.025,
+      "own_in_overall": 0.024,
       "top10k_net_transfers_share": 0.03,
       "risk_added_ranks": 0,
       "risk_removed_ranks": 1005,
@@ -648,11 +648,11 @@
       "web_name": "Wirtz",
       "team": "LIV",
       "position": "MID",
-      "price_m": 7.6,
+      "price_m": 7.7,
       "ownership": 0.445,
       "effective_ownership": 0.48,
       "captain_share": 0.04,
-      "overall_ownership": 0.206,
+      "overall_ownership": 0.224,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.2875,
@@ -668,7 +668,7 @@
       "ownership": 0.4525,
       "effective_ownership": 0.835,
       "captain_share": 0.3825,
-      "overall_ownership": 0.198,
+      "overall_ownership": 0.197,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.19,
@@ -700,7 +700,7 @@
       "ownership": 0.5025,
       "effective_ownership": 0.355,
       "captain_share": 0.0,
-      "overall_ownership": 0.174,
+      "overall_ownership": 0.176,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.1375,
@@ -732,7 +732,7 @@
       "ownership": 0.745,
       "effective_ownership": 0.705,
       "captain_share": 0.0,
-      "overall_ownership": 0.229,
+      "overall_ownership": 0.237,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.04,
@@ -748,7 +748,7 @@
       "ownership": 0.0725,
       "effective_ownership": 0.07,
       "captain_share": 0.0,
-      "overall_ownership": 0.156,
+      "overall_ownership": 0.161,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0375,
@@ -764,7 +764,7 @@
       "ownership": 0.3675,
       "effective_ownership": 0.285,
       "captain_share": 0.0,
-      "overall_ownership": 0.257,
+      "overall_ownership": 0.256,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0325,
@@ -776,11 +776,11 @@
       "web_name": "Isak",
       "team": "LIV",
       "position": "FWD",
-      "price_m": 9.4,
+      "price_m": 9.5,
       "ownership": 0.2825,
       "effective_ownership": 0.3675,
       "captain_share": 0.085,
-      "overall_ownership": 0.298,
+      "overall_ownership": 0.302,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0325,
@@ -792,11 +792,11 @@
       "web_name": "Jacquet",
       "team": "LIV",
       "position": "DEF",
-      "price_m": 5.1,
+      "price_m": 5.2,
       "ownership": 0.04,
       "effective_ownership": 0.03,
       "captain_share": 0.0,
-      "overall_ownership": 0.056,
+      "overall_ownership": 0.062,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.03,
@@ -814,7 +814,7 @@
       "ownership": 0.39,
       "effective_ownership": 0.295,
       "captain_share": 0.0075,
-      "overall_ownership": 0.245,
+      "overall_ownership": 0.241,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": -0.16,
@@ -846,7 +846,7 @@
       "ownership": 0.1575,
       "effective_ownership": 0.0325,
       "captain_share": 0.0,
-      "overall_ownership": 0.107,
+      "overall_ownership": 0.106,
       "i_own": true,
       "my_multiplier": 0,
       "net_transfers_share": -0.11,
@@ -862,7 +862,7 @@
       "ownership": 0.5675,
       "effective_ownership": 0.0875,
       "captain_share": 0.0,
-      "overall_ownership": 0.251,
+      "overall_ownership": 0.25,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.1,
@@ -874,11 +874,11 @@
       "web_name": "Calafiori",
       "team": "ARS",
       "position": "DEF",
-      "price_m": 5.9,
+      "price_m": 5.8,
       "ownership": 0.5875,
       "effective_ownership": 0.1775,
       "captain_share": 0.0,
-      "overall_ownership": 0.474,
+      "overall_ownership": 0.466,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.065,
@@ -894,7 +894,7 @@
       "ownership": 0.88,
       "effective_ownership": 0.85,
       "captain_share": 0.0675,
-      "overall_ownership": 0.756,
+      "overall_ownership": 0.757,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.0575,
@@ -910,7 +910,7 @@
       "ownership": 0.045,
       "effective_ownership": 0.0,
       "captain_share": 0.0,
-      "overall_ownership": 0.008,
+      "overall_ownership": 0.009,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": -0.055,
@@ -926,7 +926,7 @@
       "ownership": 0.035,
       "effective_ownership": 0.005,
       "captain_share": 0.0,
-      "overall_ownership": 0.151,
+      "overall_ownership": 0.154,
       "i_own": true,
       "my_multiplier": 0,
       "net_transfers_share": -0.0475,
@@ -942,7 +942,7 @@
       "ownership": 0.1075,
       "effective_ownership": 0.0,
       "captain_share": 0.0,
-      "overall_ownership": 0.137,
+      "overall_ownership": 0.136,
       "i_own": true,
       "my_multiplier": 0,
       "net_transfers_share": -0.04,
@@ -958,7 +958,7 @@
       "ownership": 0.045,
       "effective_ownership": 0.0,
       "captain_share": 0.0,
-      "overall_ownership": 0.279,
+      "overall_ownership": 0.272,
       "i_own": true,
       "my_multiplier": 0,
       "net_transfers_share": -0.04,
@@ -971,49 +971,49 @@
       "player_id": 366,
       "web_name": "Wirtz",
       "team": "LIV",
-      "net": 417031
+      "net": 608926
     },
     {
       "player_id": 112,
       "web_name": "Van Hecke",
       "team": "TOT",
-      "net": 146099
-    },
-    {
-      "player_id": 480,
-      "web_name": "Gibbs-White",
-      "team": "NFO",
-      "net": 139031
-    },
-    {
-      "player_id": 368,
-      "web_name": "Szoboszlai",
-      "team": "LIV",
-      "net": 117630
+      "net": 221970
     },
     {
       "player_id": 453,
       "web_name": "Barnes",
       "team": "NEW",
-      "net": 110895
+      "net": 208822
+    },
+    {
+      "player_id": 480,
+      "web_name": "Gibbs-White",
+      "team": "NFO",
+      "net": 200039
+    },
+    {
+      "player_id": 368,
+      "web_name": "Szoboszlai",
+      "team": "LIV",
+      "net": 173157
     },
     {
       "player_id": 68,
       "web_name": "Tavernier",
       "team": "BOU",
-      "net": 93994
+      "net": 137456
     },
     {
       "player_id": 79,
       "web_name": "Evanilson",
       "team": "BOU",
-      "net": 90832
+      "net": 124467
     },
     {
-      "player_id": 379,
-      "web_name": "Isak",
+      "player_id": 362,
+      "web_name": "Jacquet",
       "team": "LIV",
-      "net": 63545
+      "net": 107755
     }
   ],
   "everyone_sold": [
@@ -1021,49 +1021,49 @@
       "player_id": 399,
       "web_name": "Cherki",
       "team": "MCI",
-      "net": -148676
+      "net": -224089
     },
     {
       "player_id": 427,
       "web_name": "Mbeumo",
       "team": "MUN",
-      "net": -132337
+      "net": -189003
     },
     {
       "player_id": 229,
       "web_name": "Tarkowski",
       "team": "EVE",
-      "net": -129503
+      "net": -174263
     },
     {
       "player_id": 154,
       "web_name": "Palmer",
       "team": "CHE",
-      "net": -124428
+      "net": -169343
     },
     {
       "player_id": 40,
       "web_name": "Rogers",
       "team": "CHE",
-      "net": -105585
+      "net": -152546
+    },
+    {
+      "player_id": 8,
+      "web_name": "Calafiori",
+      "team": "ARS",
+      "net": -116254
     },
     {
       "player_id": 165,
       "web_name": "Jo\u00e3o Pedro",
       "team": "CHE",
-      "net": -76938
+      "net": -101133
     },
     {
       "player_id": 330,
       "web_name": "Bogle",
       "team": "LEE",
-      "net": -63121
-    },
-    {
-      "player_id": 138,
-      "web_name": "Kostoulas",
-      "team": "BHA",
-      "net": -61081
+      "net": -93914
     }
   ],
   "top10k_ownership": [
@@ -1076,7 +1076,7 @@
       "ownership": 0.9075,
       "effective_ownership": 0.91,
       "captain_share": 0.035,
-      "overall_ownership": 0.496,
+      "overall_ownership": 0.493,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.0025,
@@ -1092,7 +1092,7 @@
       "ownership": 0.78,
       "effective_ownership": 0.9075,
       "captain_share": 0.1325,
-      "overall_ownership": 0.368,
+      "overall_ownership": 0.365,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0075,
@@ -1108,7 +1108,7 @@
       "ownership": 0.88,
       "effective_ownership": 0.85,
       "captain_share": 0.0675,
-      "overall_ownership": 0.756,
+      "overall_ownership": 0.757,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.0575,
@@ -1124,7 +1124,7 @@
       "ownership": 0.755,
       "effective_ownership": 0.835,
       "captain_share": 0.095,
-      "overall_ownership": 0.512,
+      "overall_ownership": 0.511,
       "i_own": true,
       "my_multiplier": 2,
       "net_transfers_share": 0.0175,
@@ -1140,7 +1140,7 @@
       "ownership": 0.4525,
       "effective_ownership": 0.835,
       "captain_share": 0.3825,
-      "overall_ownership": 0.198,
+      "overall_ownership": 0.197,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.19,
@@ -1152,11 +1152,11 @@
       "web_name": "Tavernier",
       "team": "BOU",
       "position": "MID",
-      "price_m": 6.8,
+      "price_m": 6.9,
       "ownership": 0.8325,
       "effective_ownership": 0.8,
       "captain_share": 0.005,
-      "overall_ownership": 0.354,
+      "overall_ownership": 0.358,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.005,
@@ -1168,11 +1168,11 @@
       "web_name": "Rogers",
       "team": "CHE",
       "position": "MID",
-      "price_m": 8.3,
+      "price_m": 8.2,
       "ownership": 0.8375,
       "effective_ownership": 0.7325,
       "captain_share": 0.005,
-      "overall_ownership": 0.537,
+      "overall_ownership": 0.533,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.0025,
@@ -1204,7 +1204,7 @@
       "ownership": 0.745,
       "effective_ownership": 0.705,
       "captain_share": 0.0,
-      "overall_ownership": 0.229,
+      "overall_ownership": 0.237,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.04,
@@ -1216,11 +1216,11 @@
       "web_name": "Wirtz",
       "team": "LIV",
       "position": "MID",
-      "price_m": 7.6,
+      "price_m": 7.7,
       "ownership": 0.445,
       "effective_ownership": 0.48,
       "captain_share": 0.04,
-      "overall_ownership": 0.206,
+      "overall_ownership": 0.224,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.2875,
@@ -1236,7 +1236,7 @@
       "ownership": 0.4025,
       "effective_ownership": 0.4575,
       "captain_share": 0.06,
-      "overall_ownership": 0.295,
+      "overall_ownership": 0.298,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.0,
@@ -1248,11 +1248,11 @@
       "web_name": "Isak",
       "team": "LIV",
       "position": "FWD",
-      "price_m": 9.4,
+      "price_m": 9.5,
       "ownership": 0.2825,
       "effective_ownership": 0.3675,
       "captain_share": 0.085,
-      "overall_ownership": 0.298,
+      "overall_ownership": 0.302,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0325,
@@ -1268,7 +1268,7 @@
       "ownership": 0.5025,
       "effective_ownership": 0.355,
       "captain_share": 0.0,
-      "overall_ownership": 0.174,
+      "overall_ownership": 0.176,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.1375,
@@ -1284,7 +1284,7 @@
       "ownership": 0.3425,
       "effective_ownership": 0.3225,
       "captain_share": 0.0025,
-      "overall_ownership": 0.118,
+      "overall_ownership": 0.114,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0175,
@@ -1300,7 +1300,7 @@
       "ownership": 0.39,
       "effective_ownership": 0.295,
       "captain_share": 0.0075,
-      "overall_ownership": 0.245,
+      "overall_ownership": 0.241,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": -0.16,
@@ -1316,7 +1316,7 @@
       "ownership": 0.3675,
       "effective_ownership": 0.285,
       "captain_share": 0.0,
-      "overall_ownership": 0.257,
+      "overall_ownership": 0.256,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0325,
@@ -1380,7 +1380,7 @@
       "ownership": 0.225,
       "effective_ownership": 0.19,
       "captain_share": 0.0025,
-      "overall_ownership": 0.1,
+      "overall_ownership": 0.106,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": -0.0025,
@@ -1392,11 +1392,11 @@
       "web_name": "Calafiori",
       "team": "ARS",
       "position": "DEF",
-      "price_m": 5.9,
+      "price_m": 5.8,
       "ownership": 0.5875,
       "effective_ownership": 0.1775,
       "captain_share": 0.0,
-      "overall_ownership": 0.474,
+      "overall_ownership": 0.466,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.065,
@@ -1444,7 +1444,7 @@
       "ownership": 0.5675,
       "effective_ownership": 0.0875,
       "captain_share": 0.0,
-      "overall_ownership": 0.251,
+      "overall_ownership": 0.25,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.1,
@@ -1460,7 +1460,7 @@
       "ownership": 0.0975,
       "effective_ownership": 0.075,
       "captain_share": 0.0025,
-      "overall_ownership": 0.155,
+      "overall_ownership": 0.15,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": -0.0175,
@@ -1478,7 +1478,7 @@
       "ownership": 0.78,
       "effective_ownership": 0.9075,
       "captain_share": 0.1325,
-      "overall_ownership": 0.368,
+      "overall_ownership": 0.365,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0075,
@@ -1495,7 +1495,7 @@
       "ownership": 0.4525,
       "effective_ownership": 0.835,
       "captain_share": 0.3825,
-      "overall_ownership": 0.198,
+      "overall_ownership": 0.197,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.19,
@@ -1525,11 +1525,11 @@
       "web_name": "Isak",
       "team": "LIV",
       "position": "FWD",
-      "price_m": 9.4,
+      "price_m": 9.5,
       "ownership": 0.2825,
       "effective_ownership": 0.3675,
       "captain_share": 0.085,
-      "overall_ownership": 0.298,
+      "overall_ownership": 0.302,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0325,
@@ -1546,7 +1546,7 @@
       "ownership": 0.5025,
       "effective_ownership": 0.355,
       "captain_share": 0.0,
-      "overall_ownership": 0.174,
+      "overall_ownership": 0.176,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.1375,
@@ -1563,7 +1563,7 @@
       "ownership": 0.3425,
       "effective_ownership": 0.3225,
       "captain_share": 0.0025,
-      "overall_ownership": 0.118,
+      "overall_ownership": 0.114,
       "i_own": false,
       "my_multiplier": 0,
       "net_transfers_share": 0.0175,
@@ -1582,7 +1582,7 @@
       "ownership": 0.755,
       "effective_ownership": 0.835,
       "captain_share": 0.095,
-      "overall_ownership": 0.512,
+      "overall_ownership": 0.511,
       "i_own": true,
       "my_multiplier": 2,
       "net_transfers_share": 0.0175,
@@ -1599,7 +1599,7 @@
       "ownership": 0.5675,
       "effective_ownership": 0.0875,
       "captain_share": 0.0,
-      "overall_ownership": 0.251,
+      "overall_ownership": 0.25,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.1,
@@ -1612,11 +1612,11 @@
       "web_name": "Calafiori",
       "team": "ARS",
       "position": "DEF",
-      "price_m": 5.9,
+      "price_m": 5.8,
       "ownership": 0.5875,
       "effective_ownership": 0.1775,
       "captain_share": 0.0,
-      "overall_ownership": 0.474,
+      "overall_ownership": 0.466,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.065,
@@ -1650,7 +1650,7 @@
       "ownership": 0.4025,
       "effective_ownership": 0.4575,
       "captain_share": 0.06,
-      "overall_ownership": 0.295,
+      "overall_ownership": 0.298,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.0,
@@ -1663,11 +1663,11 @@
       "web_name": "Wirtz",
       "team": "LIV",
       "position": "MID",
-      "price_m": 7.6,
+      "price_m": 7.7,
       "ownership": 0.445,
       "effective_ownership": 0.48,
       "captain_share": 0.04,
-      "overall_ownership": 0.206,
+      "overall_ownership": 0.224,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.2875,
@@ -1684,7 +1684,7 @@
       "ownership": 0.745,
       "effective_ownership": 0.705,
       "captain_share": 0.0,
-      "overall_ownership": 0.229,
+      "overall_ownership": 0.237,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.04,
@@ -1697,11 +1697,11 @@
       "web_name": "Rogers",
       "team": "CHE",
       "position": "MID",
-      "price_m": 8.3,
+      "price_m": 8.2,
       "ownership": 0.8375,
       "effective_ownership": 0.7325,
       "captain_share": 0.005,
-      "overall_ownership": 0.537,
+      "overall_ownership": 0.533,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.0025,
@@ -1714,11 +1714,11 @@
       "web_name": "Tavernier",
       "team": "BOU",
       "position": "MID",
-      "price_m": 6.8,
+      "price_m": 6.9,
       "ownership": 0.8325,
       "effective_ownership": 0.8,
       "captain_share": 0.005,
-      "overall_ownership": 0.354,
+      "overall_ownership": 0.358,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.005,
@@ -1735,7 +1735,7 @@
       "ownership": 0.88,
       "effective_ownership": 0.85,
       "captain_share": 0.0675,
-      "overall_ownership": 0.756,
+      "overall_ownership": 0.757,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": -0.0575,
@@ -1752,7 +1752,7 @@
       "ownership": 0.9075,
       "effective_ownership": 0.91,
       "captain_share": 0.035,
-      "overall_ownership": 0.496,
+      "overall_ownership": 0.493,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.0025,
@@ -1769,7 +1769,7 @@
       "ownership": 0.045,
       "effective_ownership": 0.0,
       "captain_share": 0.0,
-      "overall_ownership": 0.279,
+      "overall_ownership": 0.272,
       "i_own": true,
       "my_multiplier": 0,
       "net_transfers_share": -0.04,
@@ -1786,7 +1786,7 @@
       "ownership": 0.1075,
       "effective_ownership": 0.0,
       "captain_share": 0.0,
-      "overall_ownership": 0.137,
+      "overall_ownership": 0.136,
       "i_own": true,
       "my_multiplier": 0,
       "net_transfers_share": -0.04,
@@ -1803,7 +1803,7 @@
       "ownership": 0.035,
       "effective_ownership": 0.005,
       "captain_share": 0.0,
-      "overall_ownership": 0.151,
+      "overall_ownership": 0.154,
       "i_own": true,
       "my_multiplier": 0,
       "net_transfers_share": -0.0475,
@@ -1820,7 +1820,7 @@
       "ownership": 0.1575,
       "effective_ownership": 0.0325,
       "captain_share": 0.0,
-      "overall_ownership": 0.107,
+      "overall_ownership": 0.106,
       "i_own": true,
       "my_multiplier": 0,
       "net_transfers_share": -0.11,
@@ -1846,87 +1846,96 @@
     "daily_trend": {
       "dates": [
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
       "risers": [
         {
           "player_id": 366,
           "web_name": "Wirtz",
           "team": "LIV",
-          "net": 417031,
+          "net": 608926,
           "by_day": [
             177200,
-            417031
+            417031,
+            608926
           ]
         },
         {
           "player_id": 112,
           "web_name": "Van Hecke",
           "team": "TOT",
-          "net": 146099,
+          "net": 221970,
           "by_day": [
             41209,
-            146099
-          ]
-        },
-        {
-          "player_id": 480,
-          "web_name": "Gibbs-White",
-          "team": "NFO",
-          "net": 139031,
-          "by_day": [
-            71592,
-            139031
-          ]
-        },
-        {
-          "player_id": 368,
-          "web_name": "Szoboszlai",
-          "team": "LIV",
-          "net": 117630,
-          "by_day": [
-            41112,
-            117630
+            146099,
+            221970
           ]
         },
         {
           "player_id": 453,
           "web_name": "Barnes",
           "team": "NEW",
-          "net": 110895,
+          "net": 208822,
           "by_day": [
             20263,
-            110895
+            110895,
+            208822
+          ]
+        },
+        {
+          "player_id": 480,
+          "web_name": "Gibbs-White",
+          "team": "NFO",
+          "net": 200039,
+          "by_day": [
+            71592,
+            139031,
+            200039
+          ]
+        },
+        {
+          "player_id": 368,
+          "web_name": "Szoboszlai",
+          "team": "LIV",
+          "net": 173157,
+          "by_day": [
+            41112,
+            117630,
+            173157
           ]
         },
         {
           "player_id": 68,
           "web_name": "Tavernier",
           "team": "BOU",
-          "net": 93994,
+          "net": 137456,
           "by_day": [
             30006,
-            93994
+            93994,
+            137456
           ]
         },
         {
           "player_id": 79,
           "web_name": "Evanilson",
           "team": "BOU",
-          "net": 90832,
+          "net": 124467,
           "by_day": [
             38562,
-            90832
+            90832,
+            124467
           ]
         },
         {
-          "player_id": 379,
-          "web_name": "Isak",
+          "player_id": 362,
+          "web_name": "Jacquet",
           "team": "LIV",
-          "net": 63545,
+          "net": 107755,
           "by_day": [
-            37390,
-            63545
+            8814,
+            37715,
+            107755
           ]
         }
       ],
@@ -1935,80 +1944,88 @@
           "player_id": 399,
           "web_name": "Cherki",
           "team": "MCI",
-          "net": -148676,
+          "net": -224089,
           "by_day": [
             -30775,
-            -148676
+            -148676,
+            -224089
           ]
         },
         {
           "player_id": 427,
           "web_name": "Mbeumo",
           "team": "MUN",
-          "net": -132337,
+          "net": -189003,
           "by_day": [
             -54449,
-            -132337
+            -132337,
+            -189003
           ]
         },
         {
           "player_id": 229,
           "web_name": "Tarkowski",
           "team": "EVE",
-          "net": -129503,
+          "net": -174263,
           "by_day": [
             -66000,
-            -129503
+            -129503,
+            -174263
           ]
         },
         {
           "player_id": 154,
           "web_name": "Palmer",
           "team": "CHE",
-          "net": -124428,
+          "net": -169343,
           "by_day": [
             -71082,
-            -124428
+            -124428,
+            -169343
           ]
         },
         {
           "player_id": 40,
           "web_name": "Rogers",
           "team": "CHE",
-          "net": -105585,
+          "net": -152546,
           "by_day": [
             -56700,
-            -105585
+            -105585,
+            -152546
+          ]
+        },
+        {
+          "player_id": 8,
+          "web_name": "Calafiori",
+          "team": "ARS",
+          "net": -116254,
+          "by_day": [
+            1528,
+            -40549,
+            -116254
           ]
         },
         {
           "player_id": 165,
           "web_name": "Jo\u00e3o Pedro",
           "team": "CHE",
-          "net": -76938,
+          "net": -101133,
           "by_day": [
             -40955,
-            -76938
+            -76938,
+            -101133
           ]
         },
         {
           "player_id": 330,
           "web_name": "Bogle",
           "team": "LEE",
-          "net": -63121,
+          "net": -93914,
           "by_day": [
             -22536,
-            -63121
-          ]
-        },
-        {
-          "player_id": 138,
-          "web_name": "Kostoulas",
-          "team": "BHA",
-          "net": -61081,
-          "by_day": [
-            -21433,
-            -61081
+            -63121,
+            -93914
           ]
         }
       ]
@@ -2021,16 +2038,16 @@
         "position": "MID",
         "xp_next": 6.27,
         "own_now": 0.445,
-        "xown": 0.9227,
-        "xcaptain": 0.2143,
-        "xeo": 1.1369,
+        "xown": 0.9173,
+        "xcaptain": 0.2131,
+        "xeo": 1.1304,
         "eo_now": 0.48,
-        "predicted_in": 0.5013,
+        "predicted_in": 0.496,
         "predicted_out": 0.0,
         "my_multiplier": 2,
-        "exposure_pts": 5.41,
+        "exposure_pts": 5.45,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 417031
+        "fpl_net_this_week": 608926
       },
       {
         "player_id": 112,
@@ -2039,16 +2056,16 @@
         "position": "DEF",
         "xp_next": 6.11,
         "own_now": 0.745,
-        "xown": 0.8987,
-        "xcaptain": 0.1863,
-        "xeo": 1.0849,
+        "xown": 0.896,
+        "xcaptain": 0.1859,
+        "xeo": 1.0819,
         "eo_now": 0.705,
-        "predicted_in": 0.1627,
+        "predicted_in": 0.16,
         "predicted_out": 0.0,
         "my_multiplier": 1,
-        "exposure_pts": -0.52,
-        "haul_risk_ranks": 1897,
-        "fpl_net_this_week": 146099
+        "exposure_pts": -0.5,
+        "haul_risk_ranks": 1829,
+        "fpl_net_this_week": 221970
       },
       {
         "player_id": 411,
@@ -2058,15 +2075,15 @@
         "xp_next": 5.12,
         "own_now": 0.88,
         "xown": 0.9333,
-        "xcaptain": 0.1021,
-        "xeo": 1.0354,
+        "xcaptain": 0.1024,
+        "xeo": 1.0357,
         "eo_now": 0.85,
         "predicted_in": 0.0,
         "predicted_out": 0.0,
         "my_multiplier": 1,
         "exposure_pts": -0.18,
-        "haul_risk_ranks": 792,
-        "fpl_net_this_week": 14598
+        "haul_risk_ranks": 798,
+        "fpl_net_this_week": 29672
       },
       {
         "player_id": 68,
@@ -2076,15 +2093,15 @@
         "xp_next": 4.53,
         "own_now": 0.8325,
         "xown": 0.8507,
-        "xcaptain": 0.0625,
-        "xeo": 0.9132,
+        "xcaptain": 0.0627,
+        "xeo": 0.9134,
         "eo_now": 0.8,
         "predicted_in": 0.0187,
         "predicted_out": 0.0,
         "my_multiplier": 1,
         "exposure_pts": 0.39,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 93994
+        "fpl_net_this_week": 137456
       },
       {
         "player_id": 166,
@@ -2094,15 +2111,15 @@
         "xp_next": 4.33,
         "own_now": 0.78,
         "xown": 0.7813,
-        "xcaptain": 0.0507,
-        "xeo": 0.832,
+        "xcaptain": 0.0508,
+        "xeo": 0.8321,
         "eo_now": 0.9075,
         "predicted_in": 0.0,
         "predicted_out": 0.0027,
         "my_multiplier": 0,
         "exposure_pts": -3.6,
-        "haul_risk_ranks": 18580,
-        "fpl_net_this_week": -46525
+        "haul_risk_ranks": 18583,
+        "fpl_net_this_week": -77401
       },
       {
         "player_id": 40,
@@ -2111,16 +2128,16 @@
         "position": "MID",
         "xp_next": 4.67,
         "own_now": 0.8375,
-        "xown": 0.7387,
-        "xcaptain": 0.06,
-        "xeo": 0.7987,
+        "xown": 0.736,
+        "xcaptain": 0.0599,
+        "xeo": 0.7959,
         "eo_now": 0.7325,
         "predicted_in": 0.0,
-        "predicted_out": 0.128,
+        "predicted_out": 0.1307,
         "my_multiplier": 1,
-        "exposure_pts": 0.94,
+        "exposure_pts": 0.95,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -105585
+        "fpl_net_this_week": -152546
       },
       {
         "player_id": 124,
@@ -2130,15 +2147,15 @@
         "xp_next": 4.14,
         "own_now": 0.9075,
         "xown": 0.9147,
-        "xcaptain": 0.0421,
-        "xeo": 0.7754,
+        "xcaptain": 0.0422,
+        "xeo": 0.7755,
         "eo_now": 0.91,
         "predicted_in": 0.0053,
         "predicted_out": 0.0,
         "my_multiplier": 1,
         "exposure_pts": 0.93,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -25200
+        "fpl_net_this_week": -52158
       },
       {
         "player_id": 115,
@@ -2149,14 +2166,14 @@
         "own_now": 0.755,
         "xown": 0.744,
         "xcaptain": 0.0311,
-        "xeo": 0.7644,
+        "xeo": 0.7645,
         "eo_now": 0.835,
         "predicted_in": 0.0027,
         "predicted_out": 0.0,
         "my_multiplier": 1,
         "exposure_pts": 0.87,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 23954
+        "fpl_net_this_week": 27411
       },
       {
         "player_id": 496,
@@ -2165,16 +2182,16 @@
         "position": "GKP",
         "xp_next": 3.91,
         "own_now": 0.5025,
-        "xown": 0.7227,
-        "xcaptain": 0.0352,
-        "xeo": 0.7579,
+        "xown": 0.7173,
+        "xcaptain": 0.035,
+        "xeo": 0.7523,
         "eo_now": 0.355,
-        "predicted_in": 0.2,
+        "predicted_in": 0.1947,
         "predicted_out": 0.0,
         "my_multiplier": 0,
-        "exposure_pts": -2.96,
-        "haul_risk_ranks": 16925,
-        "fpl_net_this_week": 21992
+        "exposure_pts": -2.94,
+        "haul_risk_ranks": 16800,
+        "fpl_net_this_week": 36004
       },
       {
         "player_id": 453,
@@ -2184,15 +2201,15 @@
         "xp_next": 4.43,
         "own_now": 0.0525,
         "xown": 0.5067,
-        "xcaptain": 0.0348,
-        "xeo": 0.5414,
+        "xcaptain": 0.0349,
+        "xeo": 0.5415,
         "eo_now": 0.005,
         "predicted_in": 0.4507,
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -2.4,
-        "haul_risk_ranks": 12091,
-        "fpl_net_this_week": 110895
+        "haul_risk_ranks": 12093,
+        "fpl_net_this_week": 208822
       },
       {
         "player_id": 87,
@@ -2201,16 +2218,16 @@
         "position": "DEF",
         "xp_next": 4.0,
         "own_now": 0.0425,
-        "xown": 0.4853,
-        "xcaptain": 0.0245,
-        "xeo": 0.5099,
+        "xown": 0.488,
+        "xcaptain": 0.0247,
+        "xeo": 0.5127,
         "eo_now": 0.01,
-        "predicted_in": 0.4427,
+        "predicted_in": 0.4453,
         "predicted_out": 0.0,
         "my_multiplier": 0,
-        "exposure_pts": -2.04,
-        "haul_risk_ranks": 11386,
-        "fpl_net_this_week": 29499
+        "exposure_pts": -2.05,
+        "haul_risk_ranks": 11450,
+        "fpl_net_this_week": 40547
       },
       {
         "player_id": 79,
@@ -2220,15 +2237,15 @@
         "xp_next": 4.53,
         "own_now": 0.4025,
         "xown": 0.4053,
-        "xcaptain": 0.0297,
-        "xeo": 0.435,
+        "xcaptain": 0.0298,
+        "xeo": 0.4352,
         "eo_now": 0.4575,
         "predicted_in": 0.0,
         "predicted_out": 0.0,
         "my_multiplier": 1,
         "exposure_pts": 2.56,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 90832
+        "fpl_net_this_week": 124467
       },
       {
         "player_id": 31,
@@ -2238,15 +2255,15 @@
         "xp_next": 3.15,
         "own_now": 0.5675,
         "xown": 0.5893,
-        "xcaptain": 0.0112,
-        "xeo": 0.3819,
+        "xcaptain": 0.0114,
+        "xeo": 0.3847,
         "eo_now": 0.0875,
         "predicted_in": 0.0,
         "predicted_out": 0.0133,
         "my_multiplier": 0,
-        "exposure_pts": -1.2,
-        "haul_risk_ranks": 8528,
-        "fpl_net_this_week": -1628
+        "exposure_pts": -1.21,
+        "haul_risk_ranks": 8591,
+        "fpl_net_this_week": -8643
       },
       {
         "player_id": 379,
@@ -2256,15 +2273,15 @@
         "xp_next": 5.68,
         "own_now": 0.2825,
         "xown": 0.256,
-        "xcaptain": 0.0382,
-        "xeo": 0.2942,
+        "xcaptain": 0.0383,
+        "xeo": 0.2943,
         "eo_now": 0.3675,
         "predicted_in": 0.0,
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -1.67,
-        "haul_risk_ranks": 6569,
-        "fpl_net_this_week": 63545
+        "haul_risk_ranks": 6572,
+        "fpl_net_this_week": 96127
       },
       {
         "player_id": 480,
@@ -2281,8 +2298,8 @@
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -1.18,
-        "haul_risk_ranks": 5453,
-        "fpl_net_this_week": 139031
+        "haul_risk_ranks": 5454,
+        "fpl_net_this_week": 200039
       },
       {
         "player_id": 566,
@@ -2293,14 +2310,14 @@
         "own_now": 0.3475,
         "xown": 0.3413,
         "xcaptain": 0.0051,
-        "xeo": 0.1784,
+        "xeo": 0.1785,
         "eo_now": 0.235,
         "predicted_in": 0.0,
         "predicted_out": 0.0027,
         "my_multiplier": 0,
-        "exposure_pts": -0.55,
-        "haul_risk_ranks": 3984,
-        "fpl_net_this_week": 4944
+        "exposure_pts": -0.56,
+        "haul_risk_ranks": 3985,
+        "fpl_net_this_week": 8014
       },
       {
         "player_id": 249,
@@ -2311,14 +2328,14 @@
         "own_now": 0.1575,
         "xown": 0.168,
         "xcaptain": 0.0107,
-        "xeo": 0.1761,
+        "xeo": 0.176,
         "eo_now": 0.0325,
         "predicted_in": 0.0,
         "predicted_out": 0.0,
         "my_multiplier": 1,
         "exposure_pts": 3.54,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -14080
+        "fpl_net_this_week": -23488
       },
       {
         "player_id": 109,
@@ -2335,8 +2352,8 @@
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -0.48,
-        "haul_risk_ranks": 3487,
-        "fpl_net_this_week": 1638
+        "haul_risk_ranks": 3488,
+        "fpl_net_this_week": -2667
       },
       {
         "player_id": 53,
@@ -2354,7 +2371,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.41,
         "haul_risk_ranks": 2658,
-        "fpl_net_this_week": 22249
+        "fpl_net_this_week": 30360
       },
       {
         "player_id": 334,
@@ -2364,33 +2381,15 @@
         "xp_next": 2.76,
         "own_now": 0.6675,
         "xown": 0.6507,
-        "xcaptain": 0.0021,
-        "xeo": 0.0928,
+        "xcaptain": 0.0022,
+        "xeo": 0.0956,
         "eo_now": 0.715,
         "predicted_in": 0.0,
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -0.26,
-        "haul_risk_ranks": 2073,
-        "fpl_net_this_week": 34099
-      },
-      {
-        "player_id": 4,
-        "web_name": "Gabriel",
-        "team": "ARS",
-        "position": "DEF",
-        "xp_next": 3.1,
-        "own_now": 0.24,
-        "xown": 0.2427,
-        "xcaptain": 0.0026,
-        "xeo": 0.0853,
-        "eo_now": 0.17,
-        "predicted_in": 0.0,
-        "predicted_out": 0.0,
-        "my_multiplier": 0,
-        "exposure_pts": -0.26,
-        "haul_risk_ranks": 1904,
-        "fpl_net_this_week": 21575
+        "haul_risk_ranks": 2134,
+        "fpl_net_this_week": 43652
       },
       {
         "player_id": 1,
@@ -2400,15 +2399,33 @@
         "xp_next": 2.66,
         "own_now": 0.48,
         "xown": 0.5093,
-        "xcaptain": 0.0017,
-        "xeo": 0.0817,
+        "xcaptain": 0.0019,
+        "xeo": 0.0872,
         "eo_now": 0.12,
         "predicted_in": 0.0,
         "predicted_out": 0.0,
         "my_multiplier": 0,
-        "exposure_pts": -0.22,
-        "haul_risk_ranks": 1826,
-        "fpl_net_this_week": -13970
+        "exposure_pts": -0.23,
+        "haul_risk_ranks": 1947,
+        "fpl_net_this_week": -7980
+      },
+      {
+        "player_id": 4,
+        "web_name": "Gabriel",
+        "team": "ARS",
+        "position": "DEF",
+        "xp_next": 3.1,
+        "own_now": 0.24,
+        "xown": 0.2427,
+        "xcaptain": 0.0025,
+        "xeo": 0.0825,
+        "eo_now": 0.17,
+        "predicted_in": 0.0,
+        "predicted_out": 0.0,
+        "my_multiplier": 0,
+        "exposure_pts": -0.26,
+        "haul_risk_ranks": 1843,
+        "fpl_net_this_week": 26587
       },
       {
         "player_id": 60,
@@ -2426,25 +2443,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.25,
         "haul_risk_ranks": 1550,
-        "fpl_net_this_week": 31849
-      },
-      {
-        "player_id": 154,
-        "web_name": "Palmer",
-        "team": "CHE",
-        "position": "MID",
-        "xp_next": 3.93,
-        "own_now": 0.39,
-        "xown": 0.0827,
-        "xcaptain": 0.0031,
-        "xeo": 0.0591,
-        "eo_now": 0.295,
-        "predicted_in": 0.0,
-        "predicted_out": 0.328,
-        "my_multiplier": 0,
-        "exposure_pts": -0.23,
-        "haul_risk_ranks": 1319,
-        "fpl_net_this_week": -124428
+        "fpl_net_this_week": 47170
       },
       {
         "player_id": 368,
@@ -2453,16 +2452,34 @@
         "position": "MID",
         "xp_next": 3.84,
         "own_now": 0.0725,
-        "xown": 0.0747,
-        "xcaptain": 0.0026,
-        "xeo": 0.0559,
+        "xown": 0.0773,
+        "xcaptain": 0.0027,
+        "xeo": 0.0587,
         "eo_now": 0.07,
-        "predicted_in": 0.0,
+        "predicted_in": 0.0027,
         "predicted_out": 0.0,
         "my_multiplier": 0,
+        "exposure_pts": -0.23,
+        "haul_risk_ranks": 1311,
+        "fpl_net_this_week": 173157
+      },
+      {
+        "player_id": 154,
+        "web_name": "Palmer",
+        "team": "CHE",
+        "position": "MID",
+        "xp_next": 3.93,
+        "own_now": 0.39,
+        "xown": 0.0773,
+        "xcaptain": 0.0028,
+        "xeo": 0.0534,
+        "eo_now": 0.295,
+        "predicted_in": 0.0,
+        "predicted_out": 0.3333,
+        "my_multiplier": 0,
         "exposure_pts": -0.21,
-        "haul_risk_ranks": 1249,
-        "fpl_net_this_week": 117630
+        "haul_risk_ranks": 1194,
+        "fpl_net_this_week": -169343
       }
     ],
     "threats": [
@@ -2474,15 +2491,15 @@
         "xp_next": 4.33,
         "own_now": 0.78,
         "xown": 0.7813,
-        "xcaptain": 0.0507,
-        "xeo": 0.832,
+        "xcaptain": 0.0508,
+        "xeo": 0.8321,
         "eo_now": 0.9075,
         "predicted_in": 0.0,
         "predicted_out": 0.0027,
         "my_multiplier": 0,
         "exposure_pts": -3.6,
-        "haul_risk_ranks": 18580,
-        "fpl_net_this_week": -46525
+        "haul_risk_ranks": 18583,
+        "fpl_net_this_week": -77401
       },
       {
         "player_id": 496,
@@ -2491,16 +2508,16 @@
         "position": "GKP",
         "xp_next": 3.91,
         "own_now": 0.5025,
-        "xown": 0.7227,
-        "xcaptain": 0.0352,
-        "xeo": 0.7579,
+        "xown": 0.7173,
+        "xcaptain": 0.035,
+        "xeo": 0.7523,
         "eo_now": 0.355,
-        "predicted_in": 0.2,
+        "predicted_in": 0.1947,
         "predicted_out": 0.0,
         "my_multiplier": 0,
-        "exposure_pts": -2.96,
-        "haul_risk_ranks": 16925,
-        "fpl_net_this_week": 21992
+        "exposure_pts": -2.94,
+        "haul_risk_ranks": 16800,
+        "fpl_net_this_week": 36004
       },
       {
         "player_id": 453,
@@ -2510,15 +2527,15 @@
         "xp_next": 4.43,
         "own_now": 0.0525,
         "xown": 0.5067,
-        "xcaptain": 0.0348,
-        "xeo": 0.5414,
+        "xcaptain": 0.0349,
+        "xeo": 0.5415,
         "eo_now": 0.005,
         "predicted_in": 0.4507,
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -2.4,
-        "haul_risk_ranks": 12091,
-        "fpl_net_this_week": 110895
+        "haul_risk_ranks": 12093,
+        "fpl_net_this_week": 208822
       },
       {
         "player_id": 87,
@@ -2527,16 +2544,16 @@
         "position": "DEF",
         "xp_next": 4.0,
         "own_now": 0.0425,
-        "xown": 0.4853,
-        "xcaptain": 0.0245,
-        "xeo": 0.5099,
+        "xown": 0.488,
+        "xcaptain": 0.0247,
+        "xeo": 0.5127,
         "eo_now": 0.01,
-        "predicted_in": 0.4427,
+        "predicted_in": 0.4453,
         "predicted_out": 0.0,
         "my_multiplier": 0,
-        "exposure_pts": -2.04,
-        "haul_risk_ranks": 11386,
-        "fpl_net_this_week": 29499
+        "exposure_pts": -2.05,
+        "haul_risk_ranks": 11450,
+        "fpl_net_this_week": 40547
       },
       {
         "player_id": 379,
@@ -2546,15 +2563,15 @@
         "xp_next": 5.68,
         "own_now": 0.2825,
         "xown": 0.256,
-        "xcaptain": 0.0382,
-        "xeo": 0.2942,
+        "xcaptain": 0.0383,
+        "xeo": 0.2943,
         "eo_now": 0.3675,
         "predicted_in": 0.0,
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -1.67,
-        "haul_risk_ranks": 6569,
-        "fpl_net_this_week": 63545
+        "haul_risk_ranks": 6572,
+        "fpl_net_this_week": 96127
       },
       {
         "player_id": 31,
@@ -2564,15 +2581,15 @@
         "xp_next": 3.15,
         "own_now": 0.5675,
         "xown": 0.5893,
-        "xcaptain": 0.0112,
-        "xeo": 0.3819,
+        "xcaptain": 0.0114,
+        "xeo": 0.3847,
         "eo_now": 0.0875,
         "predicted_in": 0.0,
         "predicted_out": 0.0133,
         "my_multiplier": 0,
-        "exposure_pts": -1.2,
-        "haul_risk_ranks": 8528,
-        "fpl_net_this_week": -1628
+        "exposure_pts": -1.21,
+        "haul_risk_ranks": 8591,
+        "fpl_net_this_week": -8643
       },
       {
         "player_id": 480,
@@ -2589,8 +2606,8 @@
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -1.18,
-        "haul_risk_ranks": 5453,
-        "fpl_net_this_week": 139031
+        "haul_risk_ranks": 5454,
+        "fpl_net_this_week": 200039
       },
       {
         "player_id": 566,
@@ -2601,14 +2618,14 @@
         "own_now": 0.3475,
         "xown": 0.3413,
         "xcaptain": 0.0051,
-        "xeo": 0.1784,
+        "xeo": 0.1785,
         "eo_now": 0.235,
         "predicted_in": 0.0,
         "predicted_out": 0.0027,
         "my_multiplier": 0,
-        "exposure_pts": -0.55,
-        "haul_risk_ranks": 3984,
-        "fpl_net_this_week": 4944
+        "exposure_pts": -0.56,
+        "haul_risk_ranks": 3985,
+        "fpl_net_this_week": 8014
       },
       {
         "player_id": 112,
@@ -2617,16 +2634,16 @@
         "position": "DEF",
         "xp_next": 6.11,
         "own_now": 0.745,
-        "xown": 0.8987,
-        "xcaptain": 0.1863,
-        "xeo": 1.0849,
+        "xown": 0.896,
+        "xcaptain": 0.1859,
+        "xeo": 1.0819,
         "eo_now": 0.705,
-        "predicted_in": 0.1627,
+        "predicted_in": 0.16,
         "predicted_out": 0.0,
         "my_multiplier": 1,
-        "exposure_pts": -0.52,
-        "haul_risk_ranks": 1897,
-        "fpl_net_this_week": 146099
+        "exposure_pts": -0.5,
+        "haul_risk_ranks": 1829,
+        "fpl_net_this_week": 221970
       },
       {
         "player_id": 109,
@@ -2643,12 +2660,12 @@
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -0.48,
-        "haul_risk_ranks": 3487,
-        "fpl_net_this_week": 1638
+        "haul_risk_ranks": 3488,
+        "fpl_net_this_week": -2667
       }
     ],
-    "expected_edge_pts": 0.59,
-    "expected_edge_ranks": 1098,
+    "expected_edge_pts": 0.61,
+    "expected_edge_ranks": 1135,
     "predicted_buys": [
       {
         "player_id": 366,
@@ -2657,16 +2674,16 @@
         "position": "MID",
         "xp_next": 6.27,
         "own_now": 0.445,
-        "xown": 0.9227,
-        "xcaptain": 0.2143,
-        "xeo": 1.1369,
+        "xown": 0.9173,
+        "xcaptain": 0.2131,
+        "xeo": 1.1304,
         "eo_now": 0.48,
-        "predicted_in": 0.5013,
+        "predicted_in": 0.496,
         "predicted_out": 0.0,
         "my_multiplier": 2,
-        "exposure_pts": 5.41,
+        "exposure_pts": 5.45,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 417031
+        "fpl_net_this_week": 608926
       },
       {
         "player_id": 453,
@@ -2676,15 +2693,15 @@
         "xp_next": 4.43,
         "own_now": 0.0525,
         "xown": 0.5067,
-        "xcaptain": 0.0348,
-        "xeo": 0.5414,
+        "xcaptain": 0.0349,
+        "xeo": 0.5415,
         "eo_now": 0.005,
         "predicted_in": 0.4507,
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -2.4,
-        "haul_risk_ranks": 12091,
-        "fpl_net_this_week": 110895
+        "haul_risk_ranks": 12093,
+        "fpl_net_this_week": 208822
       },
       {
         "player_id": 87,
@@ -2693,16 +2710,16 @@
         "position": "DEF",
         "xp_next": 4.0,
         "own_now": 0.0425,
-        "xown": 0.4853,
-        "xcaptain": 0.0245,
-        "xeo": 0.5099,
+        "xown": 0.488,
+        "xcaptain": 0.0247,
+        "xeo": 0.5127,
         "eo_now": 0.01,
-        "predicted_in": 0.4427,
+        "predicted_in": 0.4453,
         "predicted_out": 0.0,
         "my_multiplier": 0,
-        "exposure_pts": -2.04,
-        "haul_risk_ranks": 11386,
-        "fpl_net_this_week": 29499
+        "exposure_pts": -2.05,
+        "haul_risk_ranks": 11450,
+        "fpl_net_this_week": 40547
       },
       {
         "player_id": 496,
@@ -2711,16 +2728,16 @@
         "position": "GKP",
         "xp_next": 3.91,
         "own_now": 0.5025,
-        "xown": 0.7227,
-        "xcaptain": 0.0352,
-        "xeo": 0.7579,
+        "xown": 0.7173,
+        "xcaptain": 0.035,
+        "xeo": 0.7523,
         "eo_now": 0.355,
-        "predicted_in": 0.2,
+        "predicted_in": 0.1947,
         "predicted_out": 0.0,
         "my_multiplier": 0,
-        "exposure_pts": -2.96,
-        "haul_risk_ranks": 16925,
-        "fpl_net_this_week": 21992
+        "exposure_pts": -2.94,
+        "haul_risk_ranks": 16800,
+        "fpl_net_this_week": 36004
       },
       {
         "player_id": 112,
@@ -2729,16 +2746,16 @@
         "position": "DEF",
         "xp_next": 6.11,
         "own_now": 0.745,
-        "xown": 0.8987,
-        "xcaptain": 0.1863,
-        "xeo": 1.0849,
+        "xown": 0.896,
+        "xcaptain": 0.1859,
+        "xeo": 1.0819,
         "eo_now": 0.705,
-        "predicted_in": 0.1627,
+        "predicted_in": 0.16,
         "predicted_out": 0.0,
         "my_multiplier": 1,
-        "exposure_pts": -0.52,
-        "haul_risk_ranks": 1897,
-        "fpl_net_this_week": 146099
+        "exposure_pts": -0.5,
+        "haul_risk_ranks": 1829,
+        "fpl_net_this_week": 221970
       },
       {
         "player_id": 572,
@@ -2747,16 +2764,16 @@
         "position": "GKP",
         "xp_next": 3.57,
         "own_now": 0.01,
-        "xown": 0.048,
+        "xown": 0.0507,
         "xcaptain": 0.0002,
         "xeo": 0.0055,
         "eo_now": 0.005,
-        "predicted_in": 0.04,
+        "predicted_in": 0.0427,
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -0.02,
         "haul_risk_ranks": 124,
-        "fpl_net_this_week": 5583
+        "fpl_net_this_week": 6222
       },
       {
         "player_id": 295,
@@ -2774,7 +2791,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.19,
         "haul_risk_ranks": 800,
-        "fpl_net_this_week": 49280
+        "fpl_net_this_week": 75928
       },
       {
         "player_id": 449,
@@ -2792,7 +2809,7 @@
         "my_multiplier": 1,
         "exposure_pts": 3.44,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 21950
+        "fpl_net_this_week": 50155
       },
       {
         "player_id": 68,
@@ -2802,15 +2819,15 @@
         "xp_next": 4.53,
         "own_now": 0.8325,
         "xown": 0.8507,
-        "xcaptain": 0.0625,
-        "xeo": 0.9132,
+        "xcaptain": 0.0627,
+        "xeo": 0.9134,
         "eo_now": 0.8,
         "predicted_in": 0.0187,
         "predicted_out": 0.0,
         "my_multiplier": 1,
         "exposure_pts": 0.39,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 93994
+        "fpl_net_this_week": 137456
       },
       {
         "player_id": 480,
@@ -2827,8 +2844,8 @@
         "predicted_out": 0.0,
         "my_multiplier": 0,
         "exposure_pts": -1.18,
-        "haul_risk_ranks": 5453,
-        "fpl_net_this_week": 139031
+        "haul_risk_ranks": 5454,
+        "fpl_net_this_week": 200039
       }
     ],
     "predicted_sells": [
@@ -2839,16 +2856,16 @@
         "position": "MID",
         "xp_next": 3.93,
         "own_now": 0.39,
-        "xown": 0.0827,
-        "xcaptain": 0.0031,
-        "xeo": 0.0591,
+        "xown": 0.0773,
+        "xcaptain": 0.0028,
+        "xeo": 0.0534,
         "eo_now": 0.295,
         "predicted_in": 0.0,
-        "predicted_out": 0.328,
+        "predicted_out": 0.3333,
         "my_multiplier": 0,
-        "exposure_pts": -0.23,
-        "haul_risk_ranks": 1319,
-        "fpl_net_this_week": -124428
+        "exposure_pts": -0.21,
+        "haul_risk_ranks": 1194,
+        "fpl_net_this_week": -169343
       },
       {
         "player_id": 8,
@@ -2857,16 +2874,16 @@
         "position": "DEF",
         "xp_next": 2.14,
         "own_now": 0.5875,
-        "xown": 0.3147,
+        "xown": 0.3173,
         "xcaptain": 0.0,
         "xeo": 0.0027,
         "eo_now": 0.1775,
         "predicted_in": 0.0,
-        "predicted_out": 0.3013,
+        "predicted_out": 0.2987,
         "my_multiplier": 0,
         "exposure_pts": -0.01,
         "haul_risk_ranks": 61,
-        "fpl_net_this_week": -40549
+        "fpl_net_this_week": -116254
       },
       {
         "player_id": 40,
@@ -2875,16 +2892,16 @@
         "position": "MID",
         "xp_next": 4.67,
         "own_now": 0.8375,
-        "xown": 0.7387,
-        "xcaptain": 0.06,
-        "xeo": 0.7987,
+        "xown": 0.736,
+        "xcaptain": 0.0599,
+        "xeo": 0.7959,
         "eo_now": 0.7325,
         "predicted_in": 0.0,
-        "predicted_out": 0.128,
+        "predicted_out": 0.1307,
         "my_multiplier": 1,
-        "exposure_pts": 0.94,
+        "exposure_pts": 0.95,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -105585
+        "fpl_net_this_week": -152546
       },
       {
         "player_id": 427,
@@ -2902,7 +2919,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -132337
+        "fpl_net_this_week": -189003
       },
       {
         "player_id": 497,
@@ -2911,16 +2928,16 @@
         "position": "GKP",
         "xp_next": 0.0,
         "own_now": 0.1075,
-        "xown": 0.024,
+        "xown": 0.0267,
         "xcaptain": 0.0,
         "xeo": 0.0,
         "eo_now": 0.0,
         "predicted_in": 0.0,
-        "predicted_out": 0.08,
+        "predicted_out": 0.0773,
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -13729
+        "fpl_net_this_week": -20562
       },
       {
         "player_id": 504,
@@ -2929,16 +2946,16 @@
         "position": "DEF",
         "xp_next": 2.19,
         "own_now": 0.3425,
-        "xown": 0.2587,
+        "xown": 0.256,
         "xcaptain": 0.0,
         "xeo": 0.0027,
         "eo_now": 0.3225,
         "predicted_in": 0.0,
-        "predicted_out": 0.0693,
+        "predicted_out": 0.072,
         "my_multiplier": 0,
         "exposure_pts": -0.01,
         "haul_risk_ranks": 60,
-        "fpl_net_this_week": -34499
+        "fpl_net_this_week": -68842
       },
       {
         "player_id": 94,
@@ -2956,7 +2973,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -48489
+        "fpl_net_this_week": -75937
       },
       {
         "player_id": 330,
@@ -2974,7 +2991,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -63121
+        "fpl_net_this_week": -93914
       },
       {
         "player_id": 399,
@@ -2992,7 +3009,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -148676
+        "fpl_net_this_week": -224089
       },
       {
         "player_id": 512,
@@ -3010,14 +3027,14 @@
         "my_multiplier": 0,
         "exposure_pts": -0.01,
         "haul_risk_ranks": 61,
-        "fpl_net_this_week": -11039
+        "fpl_net_this_week": -19314
       }
     ],
     "predicted_pairs": [
       {
         "out": "Palmer",
         "in": "Wirtz",
-        "share": 0.235
+        "share": 0.237
       },
       {
         "out": "Calafiori",
@@ -3027,12 +3044,17 @@
       {
         "out": "Palmer",
         "in": "Barnes",
-        "share": 0.091
+        "share": 0.093
       },
       {
         "out": "Calafiori",
         "in": "Van Hecke",
-        "share": 0.088
+        "share": 0.085
+      },
+      {
+        "out": "Mbeumo",
+        "in": "Wirtz",
+        "share": 0.067
       },
       {
         "out": "Rogers",
@@ -3040,24 +3062,19 @@
         "share": 0.064
       },
       {
-        "out": "Mbeumo",
-        "in": "Wirtz",
-        "share": 0.064
-      },
-      {
         "out": "Dubravka",
         "in": "Kinsky",
-        "share": 0.061
+        "share": 0.059
       },
       {
         "out": "Vuskovic",
         "in": "Ajer",
-        "share": 0.053
+        "share": 0.056
       },
       {
         "out": "Rogers",
         "in": "Wirtz",
-        "share": 0.051
+        "share": 0.053
       },
       {
         "out": "Schade",
