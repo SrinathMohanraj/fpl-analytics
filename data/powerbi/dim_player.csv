@@ -6,7 +6,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 5,J.Timber,Jurriën Timber,1,DEF,6.5,1.4,3.5,22,a
 6,Saliba,William Saliba,1,DEF,5.9,0.6,0.8,3,a
 7,Lewis-Skelly,Myles Lewis-Skelly,1,MID,5.3,0.4,0.8,16,a
-8,Calafiori,Riccardo Calafiori,1,DEF,5.8,45.1,1.8,58,a
+8,Calafiori,Riccardo Calafiori,1,DEF,5.8,45.0,1.8,58,a
 9,Hincapie,Piero Hincapié,1,DEF,5.2,0.7,1.0,8,a
 10,White,Benjamin White,1,DEF,5.3,3.4,2.0,50,a
 11,Mosquera,Cristhian Mosquera,1,DEF,5.1,1.0,0.0,12,a
@@ -90,7 +90,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 79,Evanilson,Francisco Evanilson de Lima Barbosa,3,FWD,6.7,30.8,6.0,76,a
 80,Enes Ünal,Enes Ünal,3,FWD,5.5,0.0,0.0,0,u
 81,Rodríguez,Álvaro Rodríguez,3,FWD,6.0,0.2,0.8,8,a
-566,Silva,António João Pereira de Albuquerque Tavares da Silva,3,DEF,5.1,4.7,6.0,61,a
+566,Silva,António João Pereira de Albuquerque Tavares da Silva,3,DEF,5.1,4.8,6.0,61,a
 573,Sanchez,Juanlu Sánchez,3,DEF,4.4,0.1,0.0,1,i
 608,Jebbison,Daniel Jebbison,3,FWD,5.0,0.1,0.0,3,a
 615,Di Gregorio,Michele Di Gregorio,3,GKP,4.5,0.0,0.0,0,a
@@ -161,7 +161,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 652,Azeez,Femi Azeez,5,MID,5.5,0.0,0.2,1,a
 658,Ibrahim,Younes Ibrahim,5,MID,4.5,0.0,0.0,0,a
 28,Martinez,Emiliano Martínez Romero,6,GKP,4.9,3.1,1.2,25,a
-40,Rogers,Morgan Rogers,6,MID,8.1,51.2,2.8,61,a
+40,Rogers,Morgan Rogers,6,MID,8.1,51.1,2.8,61,a
 101,Henderson,Jordan Henderson,6,MID,4.9,1.1,1.8,32,a
 136,Welbeck,Danny Welbeck,6,FWD,5.7,0.7,1.0,12,a
 140,Sánchez,Robert Lynch Sánchez,6,GKP,4.9,0.5,0.0,2,u
@@ -176,8 +176,8 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 150,M.Sarr,Mamadou Sarr,6,DEF,4.5,0.0,0.0,0,u
 151,Acheampong,Josh Acheampong,6,DEF,4.5,0.5,1.5,30,a
 152,Palestra,Marco Palestra,6,DEF,5.2,0.5,0.8,11,a
-154,Palmer,Cole Palmer,6,MID,9.6,22.1,2.2,54,a
-156,Neto,Pedro Lomba Neto,6,MID,6.5,4.1,3.5,54,a
+154,Palmer,Cole Palmer,6,MID,9.6,22.1,2.0,53,a
+156,Neto,Pedro Lomba Neto,6,MID,6.5,4.1,3.8,55,a
 157,Estêvão,Estêvão Almeida de Oliveira Gonçalves,6,MID,6.3,0.7,3.0,21,a
 158,Gittens,Jamie Bynoe-Gittens,6,MID,5.8,0.0,0.0,0,i
 159,Caicedo,Moisés Caicedo Corozo,6,MID,5.3,1.0,2.8,22,a
@@ -257,7 +257,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 220,Cardines,Rio Cardines,8,DEF,4.5,0.0,0.0,0,u
 221,Drakes-Thomas,Joél Drakes-Thomas,8,MID,4.3,0.1,0.0,0,a
 222,Strand Larsen,Jørgen Strand Larsen,8,FWD,5.9,0.5,4.5,39,a
-223,Mateta,Jean-Philippe Mateta,8,FWD,6.3,1.1,2.0,11,a
+223,Mateta,Jean-Philippe Mateta,8,FWD,6.3,1.1,1.8,10,a
 224,Nketiah,Eddie Nketiah,8,FWD,5.3,0.4,1.8,19,a
 225,Uche,Christantus Uche,8,FWD,5.0,0.0,0.0,0,u
 241,McNeil,Dwight McNeil,8,MID,5.2,0.1,1.5,15,a
@@ -548,7 +548,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 449,Hall,Lewis Hall,17,DEF,5.1,16.0,4.5,60,a
 450,Livramento,Tino Livramento,17,DEF,4.8,0.1,2.2,13,a
 451,A.Murphy,Alex Murphy,17,DEF,4.0,0.0,0.0,0,u
-453,Barnes,Harvey Barnes,17,MID,6.2,10.8,8.2,75,a
+453,Barnes,Harvey Barnes,17,MID,6.2,10.9,8.2,75,a
 454,Elanga,Anthony Elanga,17,MID,6.0,2.2,2.8,32,a
 456,J.Ramsey,Jacob Ramsey,17,MID,4.8,0.1,1.8,13,a
 457,J.Murphy,Jacob Murphy,17,MID,5.9,0.1,3.2,24,a
