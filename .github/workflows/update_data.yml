@@ -6,6 +6,11 @@ on:
     # time), so each run saves that day's team value and player prices to the
     # daily history tables. GitHub often starts scheduled runs a few hours late.
     - cron: "0 3 * * *"
+  # Saving planned transfers from the dashboard's squad picker adds a file
+  # under data/manual/ - refresh straight away so they show up in minutes.
+  push:
+    branches: [master]
+    paths: ["data/manual/**"]
   workflow_dispatch:
     inputs:
       entry_id:

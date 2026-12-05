@@ -228,8 +228,8 @@ def pipeline_step(raw: dict, players: pd.DataFrame, out_dir: Path) -> dict:
     """Run the picker inside pipeline.py: write two Power BI CSVs, return the
     dashboard.json section. Needs the per-gameweek data (event_live, picks_by_gw).
 
-    The squad is the latest one FPL shows (my picks for the current gameweek),
-    so transfers made before the next deadline only show up after it.
+    The squad is my next-gameweek squad: the current picks plus transfers I've
+    already made (raw["next_picks"], see planned.py), else the current picks.
     """
     if "event_live" not in raw or "picks_by_gw" not in raw:
         return {}
@@ -241,7 +241,7 @@ def pipeline_step(raw: dict, players: pd.DataFrame, out_dir: Path) -> dict:
         "dim_team": powerbi.build_dim_team(raw["bootstrap"]),
         "fact_my_squad": powerbi.build_fact_my_squad(raw["picks_by_gw"], fact_player_gw),
     }
-    picks = raw["entry_picks"]["picks"]
+    picks = (raw.get("next_picks") or raw["entry_picks"])["picks"]
     bench = {p["element"] for p in picks if p["position"] > 11}
     result = build(tables, next_gameweek(raw["bootstrap"]),
                    [p["element"] for p in picks], availability_from_players(players))

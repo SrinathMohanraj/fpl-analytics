@@ -396,7 +396,7 @@ def pipeline_step(raw: dict, players: pd.DataFrame, out_dir: Path) -> dict:
     if hist:
         tables["fact_my_gw"] = pd.DataFrame(
             [{"gameweek": h["event"], "bench_points": h.get("points_on_bench")} for h in hist])
-    picks = raw["entry_picks"]["picks"]
+    picks = (raw.get("next_picks") or raw["entry_picks"])["picks"]  # incl. planned transfers
     result = build(tables, captain.next_gameweek(raw["bootstrap"]),
                    [p["element"] for p in picks], captain.availability_from_players(players),
                    current_xi=[p["element"] for p in picks if p["position"] <= 11])

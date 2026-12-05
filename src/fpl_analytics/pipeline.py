@@ -148,11 +148,24 @@ def _process(entry_id: int, raw: dict, processed_dir: Path, is_demo: bool) -> Pa
         "squad_price_moves": price_moves,
     }
 
+    # Next-gameweek squad: current picks + transfers I've already made for the
+    # next deadline (FPL hides those until the deadline; see planned.py). The
+    # captain picker, Starting XI decider and transfer suggester all use it.
+    from . import captain, planned, transfers as transfers_mod
+    next_gw = captain.next_gameweek(raw["bootstrap"])
+    try:
+        nxt = planned.next_squad(raw, next_gw)
+        raw["next_picks"], raw["next_applied"] = nxt["picks"], nxt["applied"]
+        ft = (transfers_mod.free_transfers_estimate(raw["entry_history"], next_gw)
+              if raw.get("entry_history") else None)
+        dashboard_payload["next_squad"] = planned.dashboard_section(raw, nxt, players, ft)
+    except Exception as exc:  # noqa: BLE001 - fall back to the current picks
+        print(f"Planned transfers skipped: {exc}")
+
     # Captain picker: ranks my squad for the next gameweek and backtests the
     # idea against the captains I actually picked. Also writes 2 Power BI CSVs.
     # (Imported here rather than at the top, so this change does not collide
     # with other branches that edit the import lines.)
-    from . import captain
     dashboard_payload["captain_picker"] = captain.pipeline_step(raw, players, POWERBI_DIR)
 
     # Starting XI decider: best legal XI + bench order for the next gameweek,

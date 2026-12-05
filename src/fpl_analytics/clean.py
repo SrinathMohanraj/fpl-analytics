@@ -102,7 +102,7 @@ def entry_picks_df(entry_picks: dict, players: pd.DataFrame) -> pd.DataFrame:
         axis=1,
     )
     df["starting"] = df["multiplier"] > 0
-    keep = ["squad_slot", "position", "web_name", "team_name", "price_m",
+    keep = ["squad_slot", "element", "position", "web_name", "team_name", "price_m",
             "multiplier", "role", "starting"]
     keep = [c for c in keep if c in df.columns]
     return df[keep].sort_values("squad_slot").reset_index(drop=True)
