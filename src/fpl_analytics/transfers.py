@@ -565,8 +565,10 @@ def run(raw: dict, my_entry_id: int, powerbi_dir: Path, out_paths: list[Path],
     entry = raw["entry"]
     my_rank = entry.get("summary_overall_rank")
 
+    # my next-gameweek squad: current picks + transfers already made (planned.py)
+    my_picks = raw.get("next_picks") or raw["entry_picks"]
     sample = fetcher(gameweek, my_rank)
-    own = build_ownership(sample, bootstrap, raw["entry_picks"])
+    own = build_ownership(sample, bootstrap, my_picks)
     sample_size = int(own["sample_size"].max()) if not own.empty else 0
     rpp = ranks_per_point([r for page in sample.get("around_me", []) for r in page], my_rank)
 
@@ -586,14 +588,18 @@ def run(raw: dict, my_entry_id: int, powerbi_dir: Path, out_paths: list[Path],
     suggestions = pd.DataFrame(columns=SUGGESTION_COLUMNS)
     follow = pd.DataFrame(columns=SUGGESTION_COLUMNS)
     proj = None
-    bank = raw["entry_picks"].get("entry_history", {}).get("bank", 0) / 10
-    ft = free_transfers_estimate(raw["entry_history"], next_gw)
+    bank = my_picks.get("entry_history", {}).get("bank", 0) / 10
+    # free transfers left after the ones I've already made for next_gw
+    ft = max(0, free_transfers_estimate(raw["entry_history"], next_gw)
+             - len(raw.get("next_applied") or []))
     if horizon:
         proj = project_points(tables, horizon, availability_from_bootstrap(bootstrap))
         sell = selling_prices(raw["entry_picks"], raw.get("entry_transfers") or [], bootstrap)
-        suggestions = suggest(proj, own, players, raw["entry_picks"], sell, bank, ft,
+        for a in raw.get("next_applied") or []:
+            sell[a["in_id"]] = a["buy_m"]  # just bought: sells for what I paid
+        suggestions = suggest(proj, own, players, my_picks, sell, bank, ft,
                               rpp, next_gw, horizon)
-        follow = suggest(proj, own, players, raw["entry_picks"], sell, bank, ft, rpp,
+        follow = suggest(proj, own, players, my_picks, sell, bank, ft, rpp,
                          next_gw, horizon, only_in=follow_top10k(own),
                          min_gain=-math.inf, per_out=99)
         if not follow.empty:
@@ -613,7 +619,7 @@ def run(raw: dict, my_entry_id: int, powerbi_dir: Path, out_paths: list[Path],
     try:
         planner = plans.run(
             sample, own, proj, players, tables["fact_team_fixture"], tables["dim_team"],
-            bootstrap, raw["entry_picks"], next_gw, rpp, HAUL_POINTS, powerbi_dir,
+            bootstrap, my_picks, next_gw, rpp, HAUL_POINTS, powerbi_dir,
             sell_fn=lambda picks, tr: selling_prices(picks, tr, bootstrap),
             ft_estimate=free_transfers_estimate)
     except Exception as exc:  # noqa: BLE001 - the suggester still works without it

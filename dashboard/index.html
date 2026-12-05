@@ -216,6 +216,60 @@
   .xfer-move { white-space: nowrap; font-weight: 600; }
   .xfer-move .arrow { color: var(--text-muted); margin: 0 4px; }
 
+
+  /* ---- pitch (FPL-style formation view) ---- */
+  .pitch {
+    position: relative; border-radius: 10px; padding: 18px 8px 10px; overflow: hidden;
+    background: repeating-linear-gradient(180deg, #2f8f3a 0 44px, #2a8435 44px 88px);
+    box-shadow: inset 0 0 0 2px rgba(255,255,255,0.55);
+  }
+  .pitch .box { position: absolute; left: 50%; top: 0; transform: translateX(-50%);
+    width: 44%; height: 78px; border: 2px solid rgba(255,255,255,0.55); border-top: 0; pointer-events: none; }
+  .pitch .box.small { width: 20%; height: 30px; }
+  .pitch .half { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(255,255,255,0.55); }
+  .pitch .circle { position: absolute; left: 50%; bottom: -60px; width: 120px; height: 120px; transform: translateX(-50%);
+    border: 2px solid rgba(255,255,255,0.55); border-radius: 50%; pointer-events: none; }
+  .pitch-row { position: relative; display: flex; justify-content: space-evenly; align-items: flex-start;
+    gap: 4px; margin: 6px 0 14px; }
+  .pitch-bench { margin-top: 10px; border-radius: 10px; padding: 10px 8px 6px;
+    background: color-mix(in srgb, #2f8f3a 18%, var(--page-plane)); border: 1px solid var(--border); }
+  .pitch-bench .pitch-row { margin: 4px 0; }
+  .pitch-bench-label { font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase;
+    letter-spacing: 0.5px; text-align: center; }
+  .pl { position: relative; width: 92px; display: flex; flex-direction: column; align-items: center;
+    background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: default; }
+  .pl svg { width: 46px; height: 44px; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.35)); }
+  .pl .plate { width: 100%; margin-top: 2px; border-radius: 4px; overflow: hidden; font-size: 11.5px;
+    line-height: 1.25; text-align: center; box-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+  .pl .plate .nm { background: #fff; color: #111; font-weight: 700; padding: 2px 3px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pl .plate .fx { background: #37003c; color: #fff; padding: 1px 3px; font-size: 10.5px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pl .cap { position: absolute; top: -2px; left: 14px; width: 18px; height: 18px; border-radius: 50%;
+    background: #111; color: #fff; font-size: 10.5px; font-weight: 800; line-height: 18px; text-align: center;
+    border: 1px solid #fff; }
+  .pl .flag { position: absolute; top: -2px; right: 14px; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--warning); color: #111; font-size: 11px; font-weight: 800; line-height: 18px; text-align: center; }
+  .pl.new .plate .nm { background: #dcffe9; }
+  .pl.new::after { content: "NEW"; position: absolute; top: 26px; right: 12px; font-size: 9px; font-weight: 800;
+    background: #00ff87; color: #111; border-radius: 3px; padding: 0 3px; }
+  .editing .pl { cursor: pointer; }
+  .editing .pl:hover .plate, .pl.selected .plate { outline: 3px solid #00ff87; }
+  .pitch-bench .pl .plate .nm { background: #f1f1ef; }
+  .pick-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 12px; }
+  .pick-tools .filter-btn.primary { background: var(--series-1); border-color: var(--series-1); color: #fff; }
+  .pick-status { font-size: 13px; color: var(--text-secondary); margin: 0 0 12px; line-height: 1.6; }
+  .pick-status strong { color: var(--text-primary); }
+  .pick-status .warn { color: var(--critical); font-weight: 700; }
+  .pick-search { border: 1px solid var(--border); background: var(--page-plane); color: var(--text-primary);
+    border-radius: 8px; padding: 6px 10px; font-size: 13px; min-width: 220px; }
+  .repl { margin-top: 12px; border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: var(--page-plane); }
+  .repl h3 { font-size: 14px; margin: 0 0 8px; }
+  .repl table.data-table tr.ok { cursor: pointer; }
+  .repl table.data-table tr.ok:hover td { background: color-mix(in srgb, var(--series-1) 10%, transparent); }
+  .repl table.data-table tr.no td { color: var(--text-muted); }
+  @media (max-width: 560px) { .pl { width: 64px; } .pl svg { width: 36px; height: 34px; } .pl .plate { font-size: 10px; } .pl .plate .fx { font-size: 9px; } }
+
   footer.page-foot { text-align: center; color: var(--text-muted); font-size: 12.5px; margin-top: 32px; }
   footer.page-foot a { color: var(--text-muted); text-decoration: underline; }
 </style>
@@ -326,16 +380,28 @@
   </section>
 
   <section class="panel">
-    <h2>Current squad</h2>
+    <h2 id="squad-title">Current squad</h2>
     <p class="panel-sub" id="squad-sub"></p>
-    <div class="squad-grid" id="starting-xi"></div>
-    <div class="bench-label">Bench</div>
-    <div class="squad-grid" id="bench-squad"></div>
+    <div id="current-pitch"></div>
+  </section>
+
+  <section class="panel" id="picker-panel" style="display:none">
+    <h2 id="picker-title">Squad picker</h2>
+    <p class="panel-sub" id="picker-sub">My squad for the next deadline, laid out like the FPL site: the best XI by expected points (same model as the Starting XI decider), the bench in order, and the armband on the top two. Under each name: fixture and expected points. It includes transfers I've saved here, even before FPL shows them. Press <strong>Make transfers</strong>, tap a player, then pick his replacement.</p>
+    <div class="pick-tools">
+      <button class="filter-btn" id="pick-edit">Make transfers</button>
+      <button class="filter-btn" id="pick-reset" style="display:none">Undo my changes</button>
+      <button class="filter-btn primary" id="pick-save" style="display:none">Save for the next refresh</button>
+      <button class="filter-btn" id="pick-copy" style="display:none">Copy as text</button>
+    </div>
+    <p class="pick-status" id="pick-status"></p>
+    <div id="pick-pitch"></div>
+    <div class="repl" id="pick-repl" style="display:none"></div>
   </section>
 
   <section class="panel" id="captain-panel" style="display:none">
     <h2 id="captain-title">Captain picker</h2>
-    <p class="panel-sub">Expected points for each player in my squad, from season points per game (50%), xG and xA (30%), last-4-week form (20%), minutes played, fixture difficulty and injury flags. Based on my latest squad, so transfers show up after the deadline.</p>
+    <p class="panel-sub">Expected points for each player in my squad, from season points per game (50%), xG and xA (30%), last-4-week form (20%), minutes played, fixture difficulty and injury flags. Based on my squad for the next deadline, including transfers saved in the squad picker.</p>
     <div class="captain-callout" id="captain-callout"></div>
     <div class="table-scroll">
       <table class="data-table" id="captain-table">
@@ -359,7 +425,7 @@
 
   <section class="panel" id="lineup-panel" style="display:none">
     <h2 id="lineup-title">Starting XI decider</h2>
-    <p class="panel-sub">The legal XI (1 GK, 3-5 DEF, 2-5 MID, 1-3 FWD) with the most expected points from my 15, using the captain picker's model, then the bench in order so the most useful sub comes on first. Close calls (under 1 expected point apart) say what tipped them. Based on my latest squad, so transfers show up after the deadline.</p>
+    <p class="panel-sub">The legal XI (1 GK, 3-5 DEF, 2-5 MID, 1-3 FWD) with the most expected points from my 15, using the captain picker's model, then the bench in order so the most useful sub comes on first. Close calls (under 1 expected point apart) say what tipped them. Based on my squad for the next deadline, including transfers saved in the squad picker.</p>
     <div class="captain-callout" id="lineup-callout"></div>
     <div class="table-scroll">
       <table class="data-table" id="lineup-table">
@@ -591,7 +657,8 @@
     renderRankChart(d.rank_trend);
     renderBenchChart(d.bench_waste);
     renderValueChart(d.value_history || [], d.squad_price_moves || []);
-    renderSquad(d.current_squad);
+    renderSquad(d.current_squad, d);
+    renderPicker(d.next_squad, d);
     renderValueTable(d.value_picks_overall, d.value_picks_by_position);
     renderDiffTable(d.differentials);
     renderInjuryTable(d.injury_watch);
@@ -792,23 +859,288 @@
     });
   }
 
-  // ---- squad cards ------------------------------------------------------
-  function renderSquad(squad) {
-    document.getElementById("squad-sub").textContent =
-      "Captain: " + (squad.captain || "—") + " (points doubled)";
+  // ---- pitch view (shared by the current squad and the squad picker) --------
+  // Shirt colours are plain club colours (no badges or kits), keyed by FPL's
+  // short team name. Unknown teams get grey.
+  var KIT = {
+    ARS: ["#ef0107", "#ffffff"], AVL: ["#670e36", "#95bfe5"], BOU: ["#da291c", "#111111"],
+    BRE: ["#e30613", "#ffffff"], BHA: ["#0057b8", "#ffffff"], BUR: ["#6c1d45", "#99d6ea"],
+    CHE: ["#034694", "#ffffff"], COV: ["#59b2e3", "#ffffff"], CRY: ["#1b458f", "#c4122e"],
+    EVE: ["#003399", "#ffffff"], FUL: ["#ffffff", "#111111"], HUL: ["#f5a12d", "#111111"],
+    IPS: ["#0044a9", "#ffffff"], LEE: ["#ffffff", "#1d428a"], LEI: ["#003090", "#fdbe11"],
+    LIV: ["#c8102e", "#ffffff"], MCI: ["#6cabdd", "#ffffff"], MUN: ["#da291c", "#ffffff"],
+    NEW: ["#241f20", "#ffffff"], NFO: ["#dd0000", "#ffffff"], SOU: ["#d71920", "#ffffff"],
+    SUN: ["#eb172b", "#ffffff"], TOT: ["#ffffff", "#132257"], WHU: ["#7a263a", "#1bb1e7"],
+    WOL: ["#fdb913", "#231f20"]
+  };
+  var GK_KIT = ["#f6d21a", "#111111"];
 
-    function card(p) {
-      var isCap = p.role === "Captain";
-      var isVice = p.role === "Vice-Captain";
-      var badge = isCap ? '<span class="badge">C</span>' : (isVice ? '<span class="badge">V</span>' : "");
-      return '<div class="player-card' + (isCap ? " captain" : "") + '">' + badge +
-        '<div class="name">' + p.web_name + "</div>" +
-        '<div class="meta"><span class="pos-pill">' + p.position + "</span> " + p.team_name + "</div>" +
-        '<div class="meta">£' + p.price_m.toFixed(1) + "m</div></div>";
+  function esc(t) {
+    return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  function shirt(team, pos) {
+    var k = pos === "GKP" ? GK_KIT : (KIT[team] || ["#9a9a9a", "#ffffff"]);
+    return '<svg viewBox="0 0 48 46" aria-hidden="true">' +
+      '<path d="M16 2 L8 5 L1 13 L7 20 L11 17 L11 44 L37 44 L37 17 L41 20 L47 13 L40 5 L32 2 Q24 9 16 2 Z" fill="' + k[0] +
+      '" stroke="rgba(0,0,0,0.35)" stroke-width="1"/>' +
+      '<path d="M16 2 Q24 9 32 2" fill="none" stroke="' + k[1] + '" stroke-width="2.5"/>' +
+      '<path d="M11 17 L11 44 M37 17 L37 44" stroke="' + k[1] + '" stroke-width="2" opacity="0.6"/></svg>';
+  }
+
+  // players: [{id, name, team, pos, line2, cap: "C"|"V"|"", flag, isNew}]
+  function pitchHTML(xi, bench, opts) {
+    opts = opts || {};
+    function pl(p) {
+      return '<button type="button" class="pl' + (p.isNew ? " new" : "") + (opts.selected === p.id ? " selected" : "") +
+        '" data-id="' + p.id + '" title="' + esc(p.title || p.name) + '">' + shirt(p.team, p.pos) +
+        (p.cap ? '<span class="cap">' + p.cap + "</span>" : "") +
+        (p.flag ? '<span class="flag" title="Injury doubt">!</span>' : "") +
+        '<div class="plate"><div class="nm">' + esc(p.name) + '</div><div class="fx">' + esc(p.line2 || "") + "</div></div></button>";
+    }
+    var rows = ["GKP", "DEF", "MID", "FWD"].map(function (pos) {
+      return '<div class="pitch-row">' + xi.filter(function (p) { return p.pos === pos; }).map(pl).join("") + "</div>";
+    }).join("");
+    return '<div class="pitch' + (opts.editing ? " editing" : "") + '"><div class="box"></div><div class="box small"></div><div class="half"></div><div class="circle"></div>' + rows + "</div>" +
+      '<div class="pitch-bench' + (opts.editing ? " editing" : "") + '"><div class="pitch-bench-label">Substitutes</div>' +
+      '<div class="pitch-row">' + bench.map(pl).join("") + "</div></div>";
+  }
+
+  // ---- current squad (this gameweek, as picked) ---------------------------
+  function renderSquad(squad, d) {
+    var pool = {};
+    ((d.next_squad || {}).pool || []).forEach(function (p) { pool[p.id] = p; });
+    document.getElementById("squad-title").textContent = "Current squad · GW" + d.current_gameweek;
+    document.getElementById("squad-sub").textContent =
+      "The team I picked for this gameweek. Captain: " + (squad.captain || "—") + " (points doubled)";
+    function conv(p) {
+      var info = pool[p.element] || {};
+      return {
+        id: p.element || p.squad_slot, name: p.web_name, pos: p.position, team: info.team || "",
+        line2: (info.team || p.team_name) + " · £" + Number(p.price_m).toFixed(1) + "m",
+        cap: p.role === "Captain" ? "C" : (p.role === "Vice-Captain" ? "V" : "")
+      };
+    }
+    document.getElementById("current-pitch").innerHTML =
+      pitchHTML(squad.starting_xi.map(conv), squad.bench.map(conv));
+  }
+
+  // ---- squad picker (next deadline, editable) -----------------------------
+  // Port of lineup.pick_lineup: try every legal formation, keep the XI with
+  // the most expected points; bench = backup keeper, then by expected points.
+  var FORMATION = { GKP: [1, 1], DEF: [3, 5], MID: [2, 5], FWD: [1, 3] };
+  function bestLineup(players) {
+    var by = {};
+    ["GKP", "DEF", "MID", "FWD"].forEach(function (pos) {
+      by[pos] = players.filter(function (p) { return p.pos === pos; })
+        .sort(function (a, b) { return (b.xp - a.xp) || (a.id - b.id); });
+    });
+    var best = null, bestTotal = -1;
+    for (var dd = 3; dd <= 5; dd++) for (var m = 2; m <= 5; m++) for (var f = 1; f <= 3; f++) {
+      if (dd + m + f !== 10 || dd > by.DEF.length || m > by.MID.length || f > by.FWD.length) continue;
+      var n = { GKP: 1, DEF: dd, MID: m, FWD: f };
+      var total = 0;
+      Object.keys(n).forEach(function (pos) { by[pos].slice(0, n[pos]).forEach(function (p) { total += p.xp; }); });
+      if (total > bestTotal + 1e-9) { best = n; bestTotal = total; }
+    }
+    if (!best) return { xi: players.slice(0, 11), bench: players.slice(11), total: 0 };
+    var xi = [];
+    Object.keys(best).forEach(function (pos) { xi = xi.concat(by[pos].slice(0, best[pos])); });
+    var inXi = {}; xi.forEach(function (p) { inXi[p.id] = true; });
+    var rest = players.filter(function (p) { return !inXi[p.id]; });
+    var bench = rest.filter(function (p) { return p.pos === "GKP"; })
+      .concat(rest.filter(function (p) { return p.pos !== "GKP"; }).sort(function (a, b) { return (b.xp - a.xp) || (a.id - b.id); }));
+    return { xi: xi, bench: bench, total: bestTotal, shape: [best.DEF, best.MID, best.FWD].join("-") };
+  }
+
+  function renderPicker(ns, d) {
+    if (!ns || !ns.pool || !ns.squad_ids) return;  // needs the per-gameweek data
+    document.getElementById("picker-panel").style.display = "";
+    var gw = ns.gameweek;
+    document.getElementById("picker-title").textContent = "Squad picker · GW" + gw;
+    var pool = {};
+    ns.pool.forEach(function (p) { pool[p.id] = p; });
+    var base = ns.base_ids.slice();
+    var saved = ns.squad_ids.slice();
+    var key = "fpl-picker-gw" + gw + "-" + base.join(".");
+    var squad = saved.slice();
+    try {
+      var stored = JSON.parse(localStorage.getItem(key) || "null");
+      if (stored && stored.length === 15 && stored.every(function (id) { return pool[id]; })) {
+        if (stored.join(".") === saved.join(".")) localStorage.removeItem(key);  // saved file caught up
+        else squad = stored;
+      }
+    } catch (e) { /* private mode: no local edits */ }
+    var editing = false, selected = null, query = "";
+
+    function inSet(arr) { var o = {}; arr.forEach(function (id) { o[id] = true; }); return o; }
+    function diff(from, to) {  // transfers from one squad to another, paired by position
+      var a = inSet(from), b = inSet(to);
+      var outs = from.filter(function (id) { return !b[id]; });
+      var ins = to.filter(function (id) { return !a[id]; });
+      var res = [];
+      outs.forEach(function (o) {
+        var i = ins.findIndex(function (id) { return pool[id].pos === pool[o].pos; });
+        if (i >= 0) { res.push([o, ins[i]]); ins.splice(i, 1); }
+      });
+      return res;
+    }
+    function sellPrice(id) { return ns.sell_m[String(id)] != null ? ns.sell_m[String(id)] : pool[id].price; }
+    function bankFor(sq) {
+      var bank = ns.base_bank_m;
+      diff(base, sq).forEach(function (t) { bank += sellPrice(t[0]) - pool[t[1]].price; });
+      return Math.round(bank * 10) / 10;
+    }
+    function clubCount(sq, team, except) {
+      return sq.filter(function (id) { return id !== except && pool[id].team === team; }).length;
+    }
+    function store() {
+      try {
+        if (squad.join(".") === saved.join(".")) localStorage.removeItem(key);
+        else localStorage.setItem(key, JSON.stringify(squad));
+      } catch (e) { /* ignore */ }
+    }
+    function planJSON() {
+      var now = new Date().toISOString().replace(/\.\d+Z$/, "Z");
+      return JSON.stringify({
+        gameweek: gw, saved_at: now,
+        note: "Made in the dashboard's squad picker. Transfers are counted from my GW" + ns.current_gameweek + " squad.",
+        transfers: diff(base, squad).map(function (t) {
+          return { out: t[0], "in": t[1],
+                   out_name: pool[t[0]].name + " (" + pool[t[0]].team + ")",
+                   in_name: pool[t[1]].name + " (" + pool[t[1]].team + ")" };
+        })
+      }, null, 2);
     }
 
-    document.getElementById("starting-xi").innerHTML = squad.starting_xi.map(card).join("");
-    document.getElementById("bench-squad").innerHTML = squad.bench.map(card).join("");
+    function draw() {
+      var players = squad.map(function (id) { return pool[id]; });
+      var lu = bestLineup(players);
+      var ranked = lu.xi.slice().sort(function (a, b) { return b.xp - a.xp; });
+      var capId = ranked[0] && ranked[0].id, viceId = ranked[1] && ranked[1].id;
+      var baseSet = inSet(base);
+      function conv(p) {
+        return {
+          id: p.id, name: p.name, team: p.team, pos: p.pos, isNew: !baseSet[p.id],
+          line2: (p.fix ? p.fix.replace(/ FDR \d/g, "") : "No match") + " · " + p.xp.toFixed(1),
+          title: p.name + " (" + p.team + ", £" + p.price.toFixed(1) + "m): " + p.xp.toFixed(1) + " expected pts, " + (p.fix || "no fixture"),
+          cap: p.id === capId ? "C" : (p.id === viceId ? "V" : ""),
+          flag: p.status && p.status !== "a"
+        };
+      }
+      document.getElementById("pick-pitch").innerHTML =
+        pitchHTML(lu.xi.map(conv), lu.bench.map(conv), { editing: editing, selected: selected });
+
+      var moves = diff(base, squad);
+      var unsaved = squad.join(".") !== saved.join(".");
+      var bank = bankFor(squad);
+      var ft = ns.free_transfers;
+      var hit = ft == null ? 0 : 4 * Math.max(0, moves.length - ft);
+      var parts = [];
+      parts.push("<strong>" + lu.shape + "</strong>, " + lu.total.toFixed(1) + " expected pts from the XI (captain " +
+        (ranked[0] ? esc(ranked[0].name) : "—") + " doubles to " + (lu.total + (ranked[0] ? ranked[0].xp : 0)).toFixed(1) + ")");
+      parts.push(moves.length
+        ? "Transfers since my GW" + ns.current_gameweek + " team: " + moves.map(function (t) {
+            return esc(pool[t[0]].name) + " → <strong>" + esc(pool[t[1]].name) + "</strong>";
+          }).join(", ")
+        : "No transfers yet");
+      parts.push("Bank <strong>£" + bank.toFixed(1) + "m</strong>" + (bank < 0 ? ' <span class="warn">(over budget)</span>' : ""));
+      if (ft != null) parts.push("Free transfers: " + ft + (hit ? ' · <span class="warn">hit −' + hit + "</span>" : ""));
+      if (unsaved) parts.push('<span class="warn">Unsaved changes: only in this browser until you press “Save for the next refresh”.</span>');
+      else if (ns.applied && ns.applied.length) parts.push("Saved transfers are already in the numbers above and in the captain picker, Starting XI decider and transfer suggester.");
+      (ns.notes || []).forEach(function (n) { parts.push('<span class="warn">' + esc(n) + "</span>"); });
+      document.getElementById("pick-status").innerHTML = parts.join(" · ");
+
+      document.getElementById("pick-edit").textContent = editing ? "Done" : "Make transfers";
+      document.getElementById("pick-reset").style.display = (unsaved || (editing && moves.length)) ? "" : "none";
+      document.getElementById("pick-reset").textContent = unsaved ? "Undo my changes" : "Undo all transfers";
+      document.getElementById("pick-save").style.display = unsaved ? "" : "none";
+      document.getElementById("pick-copy").style.display = moves.length ? "" : "none";
+      drawReplacements(bank);
+    }
+
+    function drawReplacements(bank) {
+      var box = document.getElementById("pick-repl");
+      if (!editing || selected == null) { box.style.display = "none"; return; }
+      var out = pool[selected];
+      var budget = bank + (base.indexOf(out.id) >= 0 ? sellPrice(out.id) : out.price);
+      var own = inSet(squad);
+      var q = query.trim().toLowerCase();
+      var list = ns.pool.filter(function (p) {
+        return p.pos === out.pos && !own[p.id] && (!q || p.name.toLowerCase().indexOf(q) >= 0 || p.team.toLowerCase() === q);
+      }).sort(function (a, b) { return b.xp - a.xp; }).slice(0, 25);
+      box.style.display = "";
+      box.innerHTML = "<h3>Replace " + esc(out.name) + " (" + out.team + ", " + out.pos + ") · up to £" + budget.toFixed(1) + "m</h3>" +
+        '<input class="pick-search" id="pick-search" placeholder="Search a name or team (e.g. NEW)" value="' + esc(query) + '"> ' +
+        '<button class="filter-btn" id="pick-cancel">Cancel</button>' +
+        '<div class="table-scroll" style="margin-top:8px"><table class="data-table"><thead><tr><th>Player</th><th>Team</th><th class="num">Price</th><th>Fixture</th><th class="num">Exp. pts</th><th></th></tr></thead><tbody>' +
+        list.map(function (p) {
+          var why = p.price > budget + 1e-9 ? "Too expensive" : (clubCount(squad, p.team, out.id) >= 3 ? "Already 3 from " + p.team : "");
+          return '<tr class="' + (why ? "no" : "ok") + '" data-id="' + p.id + '"><td>' + esc(p.name) + (p.status !== "a" ? ' <span class="pos-pill">doubt</span>' : "") +
+            "</td><td>" + p.team + '</td><td class="num">£' + p.price.toFixed(1) + "m</td><td>" + esc(p.fix || "—") + '</td><td class="num">' + p.xp.toFixed(1) +
+            '</td><td class="why">' + why + "</td></tr>";
+        }).join("") + "</tbody></table></div>";
+      var input = document.getElementById("pick-search");
+      input.addEventListener("input", function () {
+        query = input.value; drawReplacements(bank);
+        var again = document.getElementById("pick-search"); again.focus(); again.setSelectionRange(query.length, query.length);
+      });
+      document.getElementById("pick-cancel").addEventListener("click", function () { selected = null; query = ""; draw(); });
+      box.querySelectorAll("tr.ok").forEach(function (tr) {
+        tr.addEventListener("click", function () {
+          var inId = Number(tr.getAttribute("data-id"));
+          squad = squad.map(function (id) { return id === selected ? inId : id; });
+          selected = null; query = "";
+          store(); draw();
+          document.getElementById("pick-pitch").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+      });
+    }
+
+    document.getElementById("pick-pitch").addEventListener("click", function (ev) {
+      var btn = ev.target.closest(".pl");
+      if (!btn || !editing) return;
+      var id = Number(btn.getAttribute("data-id"));
+      selected = selected === id ? null : id; query = "";
+      draw();
+      if (selected != null) document.getElementById("pick-repl").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+    document.getElementById("pick-edit").addEventListener("click", function () {
+      editing = !editing; selected = null; draw();
+    });
+    document.getElementById("pick-reset").addEventListener("click", function () {
+      squad = (squad.join(".") !== saved.join(".") ? saved : base).slice();
+      selected = null; store(); draw();
+    });
+    document.getElementById("pick-save").addEventListener("click", function () {
+      // Opens GitHub's "new file" page with the file filled in; one click on
+      // "Commit changes" saves it, and that starts a data refresh.
+      var repo = REPO_SLUG();
+      var stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 13);
+      var url = "https://github.com/" + repo + "/new/master?filename=" +
+        encodeURIComponent("data/manual/planned/gw" + gw + "-" + stamp + ".json") +
+        "&value=" + encodeURIComponent(planJSON());
+      window.open(url, "_blank", "noopener");
+    });
+    document.getElementById("pick-copy").addEventListener("click", function () {
+      var text = "GW" + gw + " transfers: " + diff(base, squad).map(function (t) {
+        return pool[t[0]].name + " (" + pool[t[0]].team + ") out, " + pool[t[1]].name + " (" + pool[t[1]].team + ") in";
+      }).join("; ");
+      var btn = document.getElementById("pick-copy");
+      (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject())
+        .then(function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = "Copy as text"; }, 1500); })
+        .catch(function () { window.prompt("Copy this:", text); });
+    });
+    draw();
+  }
+
+  // owner/repo of this dashboard on GitHub Pages (owner.github.io/repo/)
+  function REPO_SLUG() {
+    var host = location.hostname, path = location.pathname.split("/").filter(Boolean);
+    if (/\.github\.io$/.test(host) && path.length) return host.split(".")[0] + "/" + path[0];
+    return "srinathmohanraj/fpl-analytics";
   }
 
   // ---- value picks table (filterable) ------------------------------------
