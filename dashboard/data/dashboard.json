@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:09:33.625329+00:00",
+  "generated_at": "2026-12-06T11:15:13.143889+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 14,
@@ -836,15 +836,6 @@
   },
   "differentials": [
     {
-      "web_name": "McBurnie",
-      "team_name": "Hull City",
-      "position": "FWD",
-      "price_m": 5.6,
-      "total_points": 69,
-      "form": 6.6,
-      "selected_by_percent": 3.0
-    },
-    {
       "web_name": "Alysson",
       "team_name": "Aston Villa",
       "position": "MID",
@@ -852,6 +843,15 @@
       "total_points": 45,
       "form": 6.6,
       "selected_by_percent": 1.6
+    },
+    {
+      "web_name": "McBurnie",
+      "team_name": "Hull City",
+      "position": "FWD",
+      "price_m": 5.6,
+      "total_points": 69,
+      "form": 6.6,
+      "selected_by_percent": 3.0
     },
     {
       "web_name": "Rudoni",
@@ -896,7 +896,7 @@
       "price_m": 4.5,
       "total_points": 47,
       "form": 5.8,
-      "selected_by_percent": 0.2
+      "selected_by_percent": 0.3
     },
     {
       "web_name": "Yeremy",
@@ -908,20 +908,20 @@
       "selected_by_percent": 0.3
     },
     {
-      "web_name": "Emegha",
-      "team_name": "Chelsea",
-      "position": "FWD",
-      "price_m": 4.9,
-      "total_points": 27,
-      "form": 5.4,
-      "selected_by_percent": 1.0
-    },
-    {
       "web_name": "Caicedo",
       "team_name": "Chelsea",
       "position": "MID",
       "price_m": 5.3,
       "total_points": 38,
+      "form": 5.4,
+      "selected_by_percent": 1.1
+    },
+    {
+      "web_name": "Emegha",
+      "team_name": "Chelsea",
+      "position": "FWD",
+      "price_m": 4.9,
+      "total_points": 27,
       "form": 5.4,
       "selected_by_percent": 1.0
     }
@@ -990,6 +990,14 @@
       "price_m": 4.5,
       "status": "u",
       "chance_of_playing_next_round": 0.0
+    },
+    {
+      "web_name": "Mings",
+      "team_name": "Aston Villa",
+      "position": "DEF",
+      "price_m": 4.5,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "A.Garc\u00eda",
@@ -3100,7 +3108,7 @@
         "price": 4.5,
         "xp": 0.0,
         "fix": "COV (A) FDR 2",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 34,
@@ -3768,7 +3776,7 @@
         "team": "BRE",
         "pos": "MID",
         "price": 5.5,
-        "xp": 3.38,
+        "xp": 3.39,
         "fix": "FUL (A) FDR 3",
         "status": "a"
       },
@@ -3778,7 +3786,7 @@
         "team": "BRE",
         "pos": "DEF",
         "price": 4.6,
-        "xp": 3.93,
+        "xp": 3.94,
         "fix": "FUL (A) FDR 3",
         "status": "a"
       },
@@ -3928,7 +3936,7 @@
         "team": "BRE",
         "pos": "MID",
         "price": 5.9,
-        "xp": 2.42,
+        "xp": 2.47,
         "fix": "FUL (A) FDR 3",
         "status": "a"
       },
@@ -7498,7 +7506,7 @@
         "team": "MCI",
         "pos": "MID",
         "price": 6.8,
-        "xp": 1.69,
+        "xp": 1.7,
         "fix": "CHE (H) FDR 4",
         "status": "a"
       },
@@ -7508,7 +7516,7 @@
         "team": "MCI",
         "pos": "MID",
         "price": 5.7,
-        "xp": 1.66,
+        "xp": 1.67,
         "fix": "CHE (H) FDR 4",
         "status": "a"
       },
@@ -7638,7 +7646,7 @@
         "team": "MCI",
         "pos": "MID",
         "price": 8.1,
-        "xp": 0.61,
+        "xp": 0.62,
         "fix": "CHE (H) FDR 4",
         "status": "a"
       },
@@ -7648,7 +7656,7 @@
         "team": "MCI",
         "pos": "MID",
         "price": 6.8,
-        "xp": 0.47,
+        "xp": 0.46,
         "fix": "CHE (H) FDR 4",
         "status": "a"
       },
