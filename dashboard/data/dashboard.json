@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:09:34.517595+00:00",
+  "generated_at": "2026-12-08T11:53:57.046059+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 14,
@@ -914,7 +914,7 @@
       "price_m": 5.3,
       "total_points": 50,
       "form": 6.0,
-      "selected_by_percent": 1.4
+      "selected_by_percent": 1.5
     },
     {
       "web_name": "O.Dango",
@@ -2795,11 +2795,11 @@
       411,
       497,
       124,
-      40,
+      426,
       112
     ],
     "base_bank_m": 4.6,
-    "bank_m": 4.6,
+    "bank_m": 1.0,
     "sell_m": {
       "385": 5.1,
       "566": 5.1,
@@ -2818,9 +2818,19 @@
       "112": 5.1
     },
     "free_transfers": 3,
-    "applied": [],
+    "applied": [
+      {
+        "out_id": 40,
+        "out_name": "Rogers (CHE)",
+        "in_id": 426,
+        "in_name": "B.Fernandes (MUN)",
+        "sell_m": 8.0,
+        "buy_m": 11.6,
+        "source": "saved"
+      }
+    ],
     "notes": [],
-    "plan_file": null,
+    "plan_file": "gw15-20261208T1152.json",
     "pool": [
       {
         "id": 1,
@@ -9637,6 +9647,23 @@
       {
         "gameweek": 15,
         "rank": 2,
+        "player_id": 426,
+        "web_name": "B.Fernandes",
+        "position": "MID",
+        "on_bench": true,
+        "fixtures": "CRY (A) FDR 2",
+        "expected_points": 5.07,
+        "form": 5.75,
+        "season_ppg": 5.23,
+        "threat": 2.14,
+        "minutes_security": 1.0,
+        "fixture_factor": 1.15,
+        "availability": 1.0,
+        "reason": "5.2 pts/game this season, 5.8 in last 4; easy fixture; xGI 0.55/GW"
+      },
+      {
+        "gameweek": 15,
+        "rank": 3,
         "player_id": 411,
         "web_name": "Haaland",
         "position": "FWD",
@@ -9653,7 +9680,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 3,
+        "rank": 4,
         "player_id": 480,
         "web_name": "Gibbs-White",
         "position": "MID",
@@ -9670,7 +9697,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 4,
+        "rank": 5,
         "player_id": 124,
         "web_name": "Gro\u00df",
         "position": "MID",
@@ -9687,7 +9714,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 5,
+        "rank": 6,
         "player_id": 115,
         "web_name": "De Cuyper",
         "position": "DEF",
@@ -9704,7 +9731,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 6,
+        "rank": 7,
         "player_id": 449,
         "web_name": "Hall",
         "position": "DEF",
@@ -9721,7 +9748,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 7,
+        "rank": 8,
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF",
@@ -9738,7 +9765,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 8,
+        "rank": 9,
         "player_id": 249,
         "web_name": "Barry",
         "position": "FWD",
@@ -9755,7 +9782,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 9,
+        "rank": 10,
         "player_id": 79,
         "web_name": "Evanilson",
         "position": "FWD",
@@ -9772,7 +9799,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 10,
+        "rank": 11,
         "player_id": 566,
         "web_name": "Silva",
         "position": "DEF",
@@ -9789,7 +9816,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 11,
+        "rank": 12,
         "player_id": 385,
         "web_name": "Trafford",
         "position": "GKP",
@@ -9806,7 +9833,7 @@
       },
       {
         "gameweek": 15,
-        "rank": 12,
+        "rank": 13,
         "player_id": 68,
         "web_name": "Tavernier",
         "position": "MID",
@@ -9820,23 +9847,6 @@
         "fixture_factor": 0.7,
         "availability": 1.0,
         "reason": "5.6 pts/game this season, 5.2 in last 4; tough fixture; xGI 0.49/GW"
-      },
-      {
-        "gameweek": 15,
-        "rank": 13,
-        "player_id": 40,
-        "web_name": "Rogers",
-        "position": "MID",
-        "on_bench": true,
-        "fixtures": "MCI (A) FDR 5",
-        "expected_points": 2.32,
-        "form": 3.0,
-        "season_ppg": 4.57,
-        "threat": 1.42,
-        "minutes_security": 1.0,
-        "fixture_factor": 0.7,
-        "availability": 1.0,
-        "reason": "4.6 pts/game this season, 3.0 in last 4; tough fixture"
       },
       {
         "gameweek": 15,
@@ -10084,8 +10094,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 1.76,
+        "rival": "Silva",
+        "margin": 1.63,
         "minutes_security": 0.88,
         "availability": 1.0,
         "reason": "6.4 pts/game this season, 3.5 in last 4; average fixture; xGI 0.53/GW"
@@ -10105,8 +10115,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 1.23,
+        "rival": "Silva",
+        "margin": 1.1,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "4.4 pts/game this season, 4.0 in last 4; easy fixture"
@@ -10125,37 +10135,16 @@
         "is_vice_captain": false,
         "currently_starting": false,
         "change": "Start him",
-        "borderline": false,
-        "rival": "Tavernier",
-        "margin": 1.01,
+        "borderline": true,
+        "rival": "Silva",
+        "margin": 0.88,
         "minutes_security": 0.88,
         "availability": 1.0,
-        "reason": "5.1 pts/game this season, 3.8 in last 4; easy fixture"
+        "reason": "Close call: starts over Silva by 0.9 xP. Easier fixture (HUL (A) FDR 2), better season (5.1 pts/game); Silva has better form (5.5 pts in last 4)."
       },
       {
         "gameweek": 15,
         "slot": 5,
-        "role": "Start",
-        "player_id": 566,
-        "web_name": "Silva",
-        "position": "DEF",
-        "fixtures": "ARS (A) FDR 5",
-        "expected_points": 2.55,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "",
-        "borderline": true,
-        "rival": "Tavernier",
-        "margin": 0.13,
-        "minutes_security": 1.0,
-        "availability": 1.0,
-        "reason": "Close call: starts over Tavernier by 0.1 xP. Surer of minutes (90 min avg); Tavernier has better season (5.6 pts/game)."
-      },
-      {
-        "gameweek": 15,
-        "slot": 6,
         "role": "Start",
         "player_id": 366,
         "web_name": "Wirtz",
@@ -10168,11 +10157,32 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 2.88,
+        "rival": "Silva",
+        "margin": 2.75,
         "minutes_security": 0.97,
         "availability": 1.0,
         "reason": "5.6 pts/game this season, 8.2 in last 4; average fixture; xGI 0.64/GW"
+      },
+      {
+        "gameweek": 15,
+        "slot": 6,
+        "role": "Start",
+        "player_id": 426,
+        "web_name": "B.Fernandes",
+        "position": "MID",
+        "fixtures": "CRY (A) FDR 2",
+        "expected_points": 5.07,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": true,
+        "currently_starting": false,
+        "change": "Start him",
+        "borderline": false,
+        "rival": "Silva",
+        "margin": 2.52,
+        "minutes_security": 1.0,
+        "availability": 1.0,
+        "reason": "5.2 pts/game this season, 5.8 in last 4; easy fixture; xGI 0.55/GW"
       },
       {
         "gameweek": 15,
@@ -10189,8 +10199,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 2.42,
+        "rival": "Silva",
+        "margin": 2.29,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "5.0 pts/game this season, 6.5 in last 4; average fixture; xGI 0.77/GW"
@@ -10210,8 +10220,8 @@
         "currently_starting": false,
         "change": "Start him",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 1.87,
+        "rival": "Silva",
+        "margin": 1.74,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "5.9 pts/game this season, 3.0 in last 4; average fixture; xGI 0.51/GW"
@@ -10227,12 +10237,12 @@
         "expected_points": 4.95,
         "starts": true,
         "is_captain": false,
-        "is_vice_captain": true,
+        "is_vice_captain": false,
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 2.53,
+        "rival": "Silva",
+        "margin": 2.4,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "6.8 pts/game this season, 6.2 in last 4; tough fixture; xGI 0.72/GW"
@@ -10252,11 +10262,11 @@
         "currently_starting": true,
         "change": "",
         "borderline": true,
-        "rival": "Tavernier",
-        "margin": 0.7,
+        "rival": "Silva",
+        "margin": 0.57,
         "minutes_security": 0.91,
         "availability": 1.0,
-        "reason": "Close call: starts over Tavernier by 0.7 xP. Easier fixture (BHA (A) FDR 4); Tavernier has better season (5.6 pts/game)."
+        "reason": "Close call: starts over Silva by 0.6 xP. More xG/xA, better season (5.1 pts/game); Silva has better form (5.5 pts in last 4)."
       },
       {
         "gameweek": 15,
@@ -10273,11 +10283,11 @@
         "currently_starting": true,
         "change": "",
         "borderline": true,
-        "rival": "Tavernier",
-        "margin": 0.34,
+        "rival": "Silva",
+        "margin": 0.21,
         "minutes_security": 0.95,
         "availability": 1.0,
-        "reason": "Close call: starts over Tavernier by 0.3 xP. Surer of minutes (86 min avg); Tavernier has better form (5.2 pts in last 4)."
+        "reason": "Close call: starts over Silva by 0.2 xP. Better season (5.6 pts/game), more xG/xA; Silva has better form (5.5 pts in last 4)."
       },
       {
         "gameweek": 15,
@@ -10304,6 +10314,27 @@
         "gameweek": 15,
         "slot": 13,
         "role": "Bench 1",
+        "player_id": 566,
+        "web_name": "Silva",
+        "position": "DEF",
+        "fixtures": "ARS (A) FDR 5",
+        "expected_points": 2.55,
+        "starts": false,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "Bench him",
+        "borderline": true,
+        "rival": "Evanilson",
+        "margin": 0.21,
+        "minutes_security": 1.0,
+        "availability": 1.0,
+        "reason": "Close call: 0.2 xP behind Evanilson. Better season (5.6 pts/game), more xG/xA; Silva has better form (5.5 pts in last 4)."
+      },
+      {
+        "gameweek": 15,
+        "slot": 14,
+        "role": "Bench 2",
         "player_id": 68,
         "web_name": "Tavernier",
         "position": "MID",
@@ -10315,32 +10346,11 @@
         "currently_starting": true,
         "change": "Bench him",
         "borderline": true,
-        "rival": "Silva",
-        "margin": 0.13,
+        "rival": "Evanilson",
+        "margin": 0.34,
         "minutes_security": 0.79,
         "availability": 1.0,
-        "reason": "Close call: 0.1 xP behind Silva. Surer of minutes (90 min avg); Tavernier has better season (5.6 pts/game)."
-      },
-      {
-        "gameweek": 15,
-        "slot": 14,
-        "role": "Bench 2",
-        "player_id": 40,
-        "web_name": "Rogers",
-        "position": "MID",
-        "fixtures": "MCI (A) FDR 5",
-        "expected_points": 2.32,
-        "starts": false,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": false,
-        "change": "",
-        "borderline": true,
-        "rival": "Silva",
-        "margin": 0.23,
-        "minutes_security": 1.0,
-        "availability": 1.0,
-        "reason": "Close call: 0.2 xP behind Silva. Better form (5.5 pts in last 4)."
+        "reason": "Close call: 0.3 xP behind Evanilson. Surer of minutes (86 min avg); Tavernier has better form (5.2 pts in last 4)."
       },
       {
         "gameweek": 15,
@@ -10357,11 +10367,11 @@
         "currently_starting": true,
         "change": "Bench him",
         "borderline": true,
-        "rival": "Silva",
-        "margin": 0.31,
+        "rival": "Evanilson",
+        "margin": 0.52,
         "minutes_security": 0.75,
         "availability": 1.0,
-        "reason": "Close call: 0.3 xP behind Silva. Better form (5.5 pts in last 4), more xG/xA; Konsa has easier fixture (BOU (H) FDR 3)."
+        "reason": "Close call: 0.5 xP behind Evanilson. More xG/xA, better form (4.2 pts in last 4); Konsa has easier fixture (BOU (H) FDR 3)."
       }
     ],
     "backtest": [
@@ -10558,9 +10568,9 @@
       "decider_better_weeks": 5,
       "decider_worse_weeks": 4,
       "same_weeks": 3,
-      "next_gw_xp_decider": 41.58,
+      "next_gw_xp_decider": 44.1,
       "next_gw_xp_current": 38.52,
-      "next_gw_changes": 2
+      "next_gw_changes": 3
     }
   }
 }
