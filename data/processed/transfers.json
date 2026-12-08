@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:54:13.324647+00:00",
+  "generated_at": "2026-12-08T13:52:07.429788+00:00",
   "sample_gameweek": 14,
   "next_gameweek": 15,
   "horizon": [
@@ -847,49 +847,49 @@
       "player_id": 453,
       "web_name": "Barnes",
       "team": "NEW",
-      "net": 197260
+      "net": 199699
     },
     {
       "player_id": 346,
       "web_name": "Calvert-Lewin",
       "team": "LEE",
-      "net": 171383
+      "net": 172806
     },
     {
       "player_id": 366,
       "web_name": "Wirtz",
       "team": "LIV",
-      "net": 161404
+      "net": 163413
     },
     {
       "player_id": 426,
       "web_name": "B.Fernandes",
       "team": "MUN",
-      "net": 90954
+      "net": 91974
     },
     {
       "player_id": 428,
       "web_name": "Cunha",
       "team": "MUN",
-      "net": 90884
+      "net": 91922
     },
     {
       "player_id": 480,
       "web_name": "Gibbs-White",
       "team": "NFO",
-      "net": 86807
+      "net": 87969
     },
     {
       "player_id": 504,
       "web_name": "Vuskovic",
       "team": "BHA",
-      "net": 63120
+      "net": 64164
     },
     {
       "player_id": 223,
       "web_name": "Mateta",
       "team": "CRY",
-      "net": 49426
+      "net": 50013
     }
   ],
   "everyone_sold": [
@@ -897,49 +897,49 @@
       "player_id": 40,
       "web_name": "Rogers",
       "team": "CHE",
-      "net": -177467
+      "net": -179754
     },
     {
       "player_id": 166,
       "web_name": "N.Jackson",
       "team": "AVL",
-      "net": -171189
+      "net": -172833
     },
     {
       "player_id": 399,
       "web_name": "Cherki",
       "team": "MCI",
-      "net": -110203
+      "net": -111592
     },
     {
       "player_id": 627,
       "web_name": "Barcola",
       "team": "LIV",
-      "net": -85950
+      "net": -86809
     },
     {
       "player_id": 8,
       "web_name": "Calafiori",
       "team": "ARS",
-      "net": -64531
+      "net": -65976
     },
     {
       "player_id": 154,
       "web_name": "Palmer",
       "team": "CHE",
-      "net": -61903
+      "net": -62748
     },
     {
       "player_id": 379,
       "web_name": "Isak",
       "team": "LIV",
-      "net": -52948
+      "net": -53305
     },
     {
       "player_id": 68,
       "web_name": "Tavernier",
       "team": "BOU",
-      "net": -51951
+      "net": -52779
     }
   ],
   "top10k_ownership": [
@@ -1096,7 +1096,7 @@
       "ownership": 0.575,
       "effective_ownership": 0.485,
       "captain_share": 0.0,
-      "overall_ownership": 0.523,
+      "overall_ownership": 0.524,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.0,
@@ -1577,7 +1577,7 @@
       "ownership": 0.575,
       "effective_ownership": 0.485,
       "captain_share": 0.0,
-      "overall_ownership": 0.523,
+      "overall_ownership": 0.524,
       "i_own": true,
       "my_multiplier": 1,
       "net_transfers_share": 0.0,
@@ -1893,96 +1893,96 @@
           "player_id": 453,
           "web_name": "Barnes",
           "team": "NEW",
-          "net": 197260,
+          "net": 199699,
           "by_day": [
             74780,
             98589,
             164289,
-            197260
+            199699
           ]
         },
         {
           "player_id": 346,
           "web_name": "Calvert-Lewin",
           "team": "LEE",
-          "net": 171383,
+          "net": 172806,
           "by_day": [
             67201,
             91041,
             150427,
-            171383
+            172806
           ]
         },
         {
           "player_id": 366,
           "web_name": "Wirtz",
           "team": "LIV",
-          "net": 161404,
+          "net": 163413,
           "by_day": [
             54437,
             71590,
             134128,
-            161404
+            163413
           ]
         },
         {
           "player_id": 426,
           "web_name": "B.Fernandes",
           "team": "MUN",
-          "net": 90954,
+          "net": 91974,
           "by_day": [
             26327,
             38949,
             76258,
-            90954
+            91974
           ]
         },
         {
           "player_id": 428,
           "web_name": "Cunha",
           "team": "MUN",
-          "net": 90884,
+          "net": 91922,
           "by_day": [
             26078,
             37838,
             75877,
-            90884
+            91922
           ]
         },
         {
           "player_id": 480,
           "web_name": "Gibbs-White",
           "team": "NFO",
-          "net": 86807,
+          "net": 87969,
           "by_day": [
             28217,
             36735,
             67583,
-            86807
+            87969
           ]
         },
         {
           "player_id": 504,
           "web_name": "Vuskovic",
           "team": "BHA",
-          "net": 63120,
+          "net": 64164,
           "by_day": [
             14715,
             22418,
             50148,
-            63120
+            64164
           ]
         },
         {
           "player_id": 223,
           "web_name": "Mateta",
           "team": "CRY",
-          "net": 49426,
+          "net": 50013,
           "by_day": [
             19504,
             24845,
             41385,
-            49426
+            50013
           ]
         }
       ],
@@ -1991,96 +1991,96 @@
           "player_id": 40,
           "web_name": "Rogers",
           "team": "CHE",
-          "net": -177467,
+          "net": -179754,
           "by_day": [
             -62109,
             -81473,
             -146299,
-            -177467
+            -179754
           ]
         },
         {
           "player_id": 166,
           "web_name": "N.Jackson",
           "team": "AVL",
-          "net": -171189,
+          "net": -172833,
           "by_day": [
             -62647,
             -84194,
             -148654,
-            -171189
+            -172833
           ]
         },
         {
           "player_id": 399,
           "web_name": "Cherki",
           "team": "MCI",
-          "net": -110203,
+          "net": -111592,
           "by_day": [
             -30459,
             -44596,
             -89966,
-            -110203
+            -111592
           ]
         },
         {
           "player_id": 627,
           "web_name": "Barcola",
           "team": "LIV",
-          "net": -85950,
+          "net": -86809,
           "by_day": [
             -36357,
             -44881,
             -73619,
-            -85950
+            -86809
           ]
         },
         {
           "player_id": 8,
           "web_name": "Calafiori",
           "team": "ARS",
-          "net": -64531,
+          "net": -65976,
           "by_day": [
             -13642,
             -18631,
             -49645,
-            -64531
+            -65976
           ]
         },
         {
           "player_id": 154,
           "web_name": "Palmer",
           "team": "CHE",
-          "net": -61903,
+          "net": -62748,
           "by_day": [
             -22137,
             -28705,
             -50451,
-            -61903
+            -62748
           ]
         },
         {
           "player_id": 379,
           "web_name": "Isak",
           "team": "LIV",
-          "net": -52948,
+          "net": -53305,
           "by_day": [
             -22484,
             -29218,
             -47856,
-            -52948
+            -53305
           ]
         },
         {
           "player_id": 68,
           "web_name": "Tavernier",
           "team": "BOU",
-          "net": -51951,
+          "net": -52779,
           "by_day": [
             -12994,
             -18506,
             -41232,
-            -51951
+            -52779
           ]
         }
       ]
@@ -2102,7 +2102,7 @@
         "my_multiplier": 0,
         "exposure_pts": -7.58,
         "haul_risk_ranks": 39243,
-        "fpl_net_this_week": 197260
+        "fpl_net_this_week": 199699
       },
       {
         "player_id": 411,
@@ -2120,7 +2120,7 @@
         "my_multiplier": 1,
         "exposure_pts": -0.4,
         "haul_risk_ranks": 2613,
-        "fpl_net_this_week": 40175
+        "fpl_net_this_week": 40513
       },
       {
         "player_id": 346,
@@ -2138,7 +2138,7 @@
         "my_multiplier": 0,
         "exposure_pts": -3.66,
         "haul_risk_ranks": 29372,
-        "fpl_net_this_week": 171383
+        "fpl_net_this_week": 172806
       },
       {
         "player_id": 366,
@@ -2156,7 +2156,7 @@
         "my_multiplier": 2,
         "exposure_pts": 6.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 161404
+        "fpl_net_this_week": 163413
       },
       {
         "player_id": 124,
@@ -2174,7 +2174,7 @@
         "my_multiplier": 1,
         "exposure_pts": 0.6,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -19986
+        "fpl_net_this_week": -20188
       },
       {
         "player_id": 115,
@@ -2192,7 +2192,7 @@
         "my_multiplier": 1,
         "exposure_pts": 0.73,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 35589
+        "fpl_net_this_week": 36091
       },
       {
         "player_id": 109,
@@ -2210,7 +2210,7 @@
         "my_multiplier": 0,
         "exposure_pts": -2.93,
         "haul_risk_ranks": 22620,
-        "fpl_net_this_week": 43461
+        "fpl_net_this_week": 44067
       },
       {
         "player_id": 480,
@@ -2228,7 +2228,7 @@
         "my_multiplier": 1,
         "exposure_pts": 1.71,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 86807
+        "fpl_net_this_week": 87969
       },
       {
         "player_id": 112,
@@ -2246,7 +2246,7 @@
         "my_multiplier": 1,
         "exposure_pts": 1.27,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 15950
+        "fpl_net_this_week": 16291
       },
       {
         "player_id": 334,
@@ -2264,7 +2264,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.49,
         "haul_risk_ranks": 16875,
-        "fpl_net_this_week": 19881
+        "fpl_net_this_week": 19908
       },
       {
         "player_id": 4,
@@ -2282,7 +2282,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.96,
         "haul_risk_ranks": 15794,
-        "fpl_net_this_week": 40769
+        "fpl_net_this_week": 41671
       },
       {
         "player_id": 504,
@@ -2300,7 +2300,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.38,
         "haul_risk_ranks": 12351,
-        "fpl_net_this_week": 63120
+        "fpl_net_this_week": 64164
       },
       {
         "player_id": 362,
@@ -2318,7 +2318,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.95,
         "haul_risk_ranks": 9687,
-        "fpl_net_this_week": 4281
+        "fpl_net_this_week": 4421
       },
       {
         "player_id": 426,
@@ -2336,7 +2336,7 @@
         "my_multiplier": 1,
         "exposure_pts": 3.6,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 90954
+        "fpl_net_this_week": 91974
       },
       {
         "player_id": 496,
@@ -2354,7 +2354,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.01,
         "haul_risk_ranks": 9315,
-        "fpl_net_this_week": 2350
+        "fpl_net_this_week": 2457
       },
       {
         "player_id": 534,
@@ -2372,7 +2372,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.02,
         "haul_risk_ranks": 9017,
-        "fpl_net_this_week": 8308
+        "fpl_net_this_week": 8589
       },
       {
         "player_id": 249,
@@ -2390,7 +2390,7 @@
         "my_multiplier": 1,
         "exposure_pts": 2.27,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 29404
+        "fpl_net_this_week": 29931
       },
       {
         "player_id": 183,
@@ -2408,7 +2408,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.81,
         "haul_risk_ranks": 6060,
-        "fpl_net_this_week": 47808
+        "fpl_net_this_week": 48590
       },
       {
         "player_id": 236,
@@ -2426,7 +2426,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.57,
         "haul_risk_ranks": 5813,
-        "fpl_net_this_week": 13935
+        "fpl_net_this_week": 14231
       },
       {
         "player_id": 166,
@@ -2444,7 +2444,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.46,
         "haul_risk_ranks": 5542,
-        "fpl_net_this_week": -171189
+        "fpl_net_this_week": -172833
       },
       {
         "player_id": 379,
@@ -2462,7 +2462,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.59,
         "haul_risk_ranks": 4789,
-        "fpl_net_this_week": -52948
+        "fpl_net_this_week": -53305
       },
       {
         "player_id": 79,
@@ -2480,7 +2480,7 @@
         "my_multiplier": 1,
         "exposure_pts": 2.44,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -47107
+        "fpl_net_this_week": -47836
       },
       {
         "player_id": 368,
@@ -2498,7 +2498,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.42,
         "haul_risk_ranks": 3390,
-        "fpl_net_this_week": 19647
+        "fpl_net_this_week": 19875
       },
       {
         "player_id": 53,
@@ -2516,7 +2516,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.25,
         "haul_risk_ranks": 2623,
-        "fpl_net_this_week": -30031
+        "fpl_net_this_week": -30401
       },
       {
         "player_id": 356,
@@ -2534,7 +2534,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.2,
         "haul_risk_ranks": 2157,
-        "fpl_net_this_week": -7442
+        "fpl_net_this_week": -7507
       }
     ],
     "threats": [
@@ -2554,7 +2554,7 @@
         "my_multiplier": 0,
         "exposure_pts": -7.58,
         "haul_risk_ranks": 39243,
-        "fpl_net_this_week": 197260
+        "fpl_net_this_week": 199699
       },
       {
         "player_id": 346,
@@ -2572,7 +2572,7 @@
         "my_multiplier": 0,
         "exposure_pts": -3.66,
         "haul_risk_ranks": 29372,
-        "fpl_net_this_week": 171383
+        "fpl_net_this_week": 172806
       },
       {
         "player_id": 109,
@@ -2590,7 +2590,7 @@
         "my_multiplier": 0,
         "exposure_pts": -2.93,
         "haul_risk_ranks": 22620,
-        "fpl_net_this_week": 43461
+        "fpl_net_this_week": 44067
       },
       {
         "player_id": 4,
@@ -2608,7 +2608,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.96,
         "haul_risk_ranks": 15794,
-        "fpl_net_this_week": 40769
+        "fpl_net_this_week": 41671
       },
       {
         "player_id": 334,
@@ -2626,7 +2626,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.49,
         "haul_risk_ranks": 16875,
-        "fpl_net_this_week": 19881
+        "fpl_net_this_week": 19908
       },
       {
         "player_id": 504,
@@ -2644,7 +2644,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.38,
         "haul_risk_ranks": 12351,
-        "fpl_net_this_week": 63120
+        "fpl_net_this_week": 64164
       },
       {
         "player_id": 534,
@@ -2662,7 +2662,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.02,
         "haul_risk_ranks": 9017,
-        "fpl_net_this_week": 8308
+        "fpl_net_this_week": 8589
       },
       {
         "player_id": 496,
@@ -2680,7 +2680,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.01,
         "haul_risk_ranks": 9315,
-        "fpl_net_this_week": 2350
+        "fpl_net_this_week": 2457
       },
       {
         "player_id": 362,
@@ -2698,7 +2698,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.95,
         "haul_risk_ranks": 9687,
-        "fpl_net_this_week": 4281
+        "fpl_net_this_week": 4421
       },
       {
         "player_id": 183,
@@ -2716,7 +2716,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.81,
         "haul_risk_ranks": 6060,
-        "fpl_net_this_week": 47808
+        "fpl_net_this_week": 48590
       }
     ],
     "expected_edge_pts": -2.26,
@@ -2738,7 +2738,7 @@
         "my_multiplier": 0,
         "exposure_pts": -7.58,
         "haul_risk_ranks": 39243,
-        "fpl_net_this_week": 197260
+        "fpl_net_this_week": 199699
       },
       {
         "player_id": 534,
@@ -2756,7 +2756,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.02,
         "haul_risk_ranks": 9017,
-        "fpl_net_this_week": 8308
+        "fpl_net_this_week": 8589
       },
       {
         "player_id": 480,
@@ -2774,7 +2774,7 @@
         "my_multiplier": 1,
         "exposure_pts": 1.71,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 86807
+        "fpl_net_this_week": 87969
       },
       {
         "player_id": 4,
@@ -2792,7 +2792,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.96,
         "haul_risk_ranks": 15794,
-        "fpl_net_this_week": 40769
+        "fpl_net_this_week": 41671
       },
       {
         "player_id": 249,
@@ -2810,7 +2810,7 @@
         "my_multiplier": 1,
         "exposure_pts": 2.27,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": 29404
+        "fpl_net_this_week": 29931
       },
       {
         "player_id": 109,
@@ -2828,7 +2828,7 @@
         "my_multiplier": 0,
         "exposure_pts": -2.93,
         "haul_risk_ranks": 22620,
-        "fpl_net_this_week": 43461
+        "fpl_net_this_week": 44067
       },
       {
         "player_id": 346,
@@ -2846,7 +2846,7 @@
         "my_multiplier": 0,
         "exposure_pts": -3.66,
         "haul_risk_ranks": 29372,
-        "fpl_net_this_week": 171383
+        "fpl_net_this_week": 172806
       },
       {
         "player_id": 572,
@@ -2864,7 +2864,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.13,
         "haul_risk_ranks": 1053,
-        "fpl_net_this_week": 12465
+        "fpl_net_this_week": 12596
       },
       {
         "player_id": 236,
@@ -2882,7 +2882,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.57,
         "haul_risk_ranks": 5813,
-        "fpl_net_this_week": 13935
+        "fpl_net_this_week": 14231
       },
       {
         "player_id": 504,
@@ -2900,7 +2900,7 @@
         "my_multiplier": 0,
         "exposure_pts": -1.38,
         "haul_risk_ranks": 12351,
-        "fpl_net_this_week": 63120
+        "fpl_net_this_week": 64164
       }
     ],
     "predicted_sells": [
@@ -2920,7 +2920,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.04,
         "haul_risk_ranks": 564,
-        "fpl_net_this_week": -51951
+        "fpl_net_this_week": -52779
       },
       {
         "player_id": 166,
@@ -2938,7 +2938,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.46,
         "haul_risk_ranks": 5542,
-        "fpl_net_this_week": -171189
+        "fpl_net_this_week": -172833
       },
       {
         "player_id": 8,
@@ -2956,7 +2956,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -64531
+        "fpl_net_this_week": -65976
       },
       {
         "player_id": 53,
@@ -2974,7 +2974,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.25,
         "haul_risk_ranks": 2623,
-        "fpl_net_this_week": -30031
+        "fpl_net_this_week": -30401
       },
       {
         "player_id": 31,
@@ -2992,7 +2992,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -35863
+        "fpl_net_this_week": -36249
       },
       {
         "player_id": 623,
@@ -3010,7 +3010,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -299
+        "fpl_net_this_week": -304
       },
       {
         "player_id": 497,
@@ -3028,7 +3028,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -3328
+        "fpl_net_this_week": -3390
       },
       {
         "player_id": 427,
@@ -3046,7 +3046,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -29432
+        "fpl_net_this_week": -29825
       },
       {
         "player_id": 15,
@@ -3064,7 +3064,7 @@
         "my_multiplier": 0,
         "exposure_pts": -0.02,
         "haul_risk_ranks": 226,
-        "fpl_net_this_week": -29447
+        "fpl_net_this_week": -30027
       },
       {
         "player_id": 302,
@@ -3082,7 +3082,7 @@
         "my_multiplier": 0,
         "exposure_pts": 0.0,
         "haul_risk_ranks": 0,
-        "fpl_net_this_week": -203
+        "fpl_net_this_week": -206
       }
     ],
     "predicted_pairs": [
