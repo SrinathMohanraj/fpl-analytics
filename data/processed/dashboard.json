@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:09:23.748505+00:00",
+  "generated_at": "2026-12-10T17:33:37.734895+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 14,
@@ -404,16 +404,6 @@
       "value_score": 0.99
     },
     {
-      "web_name": "Hume",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 4.1,
-      "total_points": 50,
-      "form": 5.8,
-      "points_per_million": 12.2,
-      "value_score": 0.982
-    },
-    {
       "web_name": "McBurnie",
       "team_name": "Hull City",
       "position": "FWD",
@@ -421,6 +411,16 @@
       "total_points": 69,
       "form": 7.8,
       "points_per_million": 12.32,
+      "value_score": 0.982
+    },
+    {
+      "web_name": "Hume",
+      "team_name": "Sunderland",
+      "position": "DEF",
+      "price_m": 4.1,
+      "total_points": 50,
+      "form": 5.8,
+      "points_per_million": 12.2,
       "value_score": 0.982
     },
     {
@@ -860,7 +860,7 @@
       "price_m": 6.2,
       "total_points": 55,
       "form": 7.2,
-      "selected_by_percent": 1.2
+      "selected_by_percent": 1.3
     },
     {
       "web_name": "Hill",
@@ -899,6 +899,15 @@
       "selected_by_percent": 1.2
     },
     {
+      "web_name": "Eze",
+      "team_name": "Arsenal",
+      "position": "MID",
+      "price_m": 6.2,
+      "total_points": 33,
+      "form": 6.0,
+      "selected_by_percent": 1.3
+    },
+    {
       "web_name": "Longstaff",
       "team_name": "Leeds",
       "position": "MID",
@@ -915,15 +924,6 @@
       "total_points": 38,
       "form": 6.0,
       "selected_by_percent": 1.2
-    },
-    {
-      "web_name": "Eze",
-      "team_name": "Arsenal",
-      "position": "MID",
-      "price_m": 6.2,
-      "total_points": 33,
-      "form": 6.0,
-      "selected_by_percent": 1.3
     }
   ],
   "injury_watch": [
@@ -1748,8 +1748,8 @@
       "team_name": "Hull City",
       "position": "MID",
       "price_m": 5.0,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
+      "status": "d",
+      "chance_of_playing_next_round": 50.0
     },
     {
       "web_name": "Targett",
@@ -1772,8 +1772,8 @@
       "team_name": "Hull City",
       "position": "MID",
       "price_m": 4.9,
-      "status": "d",
-      "chance_of_playing_next_round": 25.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Johnson",
@@ -1934,6 +1934,14 @@
       "price_m": 4.0,
       "status": "i",
       "chance_of_playing_next_round": 0.0
+    },
+    {
+      "web_name": "Virgil",
+      "team_name": "Liverpool",
+      "position": "DEF",
+      "price_m": 6.5,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Bradley",
@@ -2180,8 +2188,8 @@
       "team_name": "Newcastle",
       "position": "DEF",
       "price_m": 4.8,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "A.Murphy",
@@ -2348,14 +2356,6 @@
       "team_name": "Spurs",
       "position": "MID",
       "price_m": 5.9,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
-    },
-    {
-      "web_name": "Tel",
-      "team_name": "Spurs",
-      "position": "MID",
-      "price_m": 5.6,
       "status": "i",
       "chance_of_playing_next_round": 0.0
     },
@@ -6344,7 +6344,7 @@
         "price": 5.0,
         "xp": 0.0,
         "fix": "TOT (H) FDR 3",
-        "status": "i"
+        "status": "d"
       },
       {
         "id": 556,
@@ -6392,9 +6392,9 @@
         "team": "HUL",
         "pos": "MID",
         "price": 4.9,
-        "xp": 0.23,
+        "xp": 0.0,
         "fix": "TOT (H) FDR 3",
-        "status": "d"
+        "status": "i"
       },
       {
         "id": 585,
@@ -7222,9 +7222,9 @@
         "team": "LIV",
         "pos": "DEF",
         "price": 6.5,
-        "xp": 2.99,
+        "xp": 2.24,
         "fix": "LEE (H) FDR 3",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 357,
@@ -8292,9 +8292,9 @@
         "team": "NEW",
         "pos": "DEF",
         "price": 4.8,
-        "xp": 0.6,
+        "xp": 0.0,
         "fix": "IPS (A) FDR 2",
-        "status": "d"
+        "status": "i"
       },
       {
         "id": 451,
@@ -9084,7 +9084,7 @@
         "price": 5.6,
         "xp": 0.0,
         "fix": "HUL (A) FDR 2",
-        "status": "i"
+        "status": "a"
       },
       {
         "id": 515,
