@@ -61,11 +61,11 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Price (270+ min)"
+                  "Property": "Price (min starts)"
                 }
               },
-              "queryRef": "_Measures.Price (270+ min)",
-              "nativeQueryRef": "Price (270+ min)",
+              "queryRef": "_Measures.Price (min starts)",
+              "nativeQueryRef": "Price (min starts)",
               "displayName": "Price (£m)"
             }
           ]
@@ -80,12 +80,31 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Points per 90 (270+ min)"
+                  "Property": "Points per 90 (min starts)"
                 }
               },
-              "queryRef": "_Measures.Points per 90 (270+ min)",
-              "nativeQueryRef": "Points per 90 (270+ min)",
+              "queryRef": "_Measures.Points per 90 (min starts)",
+              "nativeQueryRef": "Points per 90 (min starts)",
               "displayName": "Points per 90"
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Starts (min starts)"
+                }
+              },
+              "queryRef": "_Measures.Starts (min starts)",
+              "nativeQueryRef": "Starts (min starts)",
+              "displayName": "Starts"
             }
           ]
         }
@@ -105,7 +124,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Price vs points per 90'"
+                  "Value": "'Price vs points per 90 (bigger dot = more starts)'"
                 }
               }
             }

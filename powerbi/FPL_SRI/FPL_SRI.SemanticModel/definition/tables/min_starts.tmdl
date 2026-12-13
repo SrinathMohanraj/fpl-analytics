@@ -1,0 +1,17 @@
+table 'Min Starts'
+	lineageTag: 8934e98c-d6eb-4dfc-bfb6-1e63133debba
+
+	column 'Min Starts'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d9e5a58-8510-488f-aa13-d22150a47a79
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Min Starts]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Min Starts' = calculated
+		mode: import
+		source = SELECTCOLUMNS ( GENERATESERIES ( 0, 19, 1 ), "Min Starts", [Value] )
+

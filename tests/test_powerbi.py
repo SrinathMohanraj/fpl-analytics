@@ -86,3 +86,13 @@ def test_bench_boost_counts_bench_players():
     squad = powerbi.build_fact_my_squad(picks, fact)
     assert squad["points_on_bench"].sum() == 0
     assert squad["points_counted"].sum() == 20 + 0 + 6 + 8
+
+
+def test_fact_player_gw_keeps_starts_and_defaults_missing_to_zero():
+    live = {1: {"elements": [
+        {"id": 1, "stats": {"minutes": 90, "total_points": 6, "starts": 1}},
+        {"id": 2, "stats": {"minutes": 20, "total_points": 1}},  # older payload without starts
+    ]}}
+    fact = powerbi.build_fact_player_gw(live).set_index("player_id")
+    assert fact.loc[1, "starts"] == 1
+    assert fact.loc[2, "starts"] == 0

@@ -151,6 +151,15 @@ table fact_player_gw
 
 		annotation SummarizationSetBy = Automatic
 
+	column starts
+		dataType: int64
+		formatString: 0
+		lineageTag: af03c131-18c2-44aa-8a85-edf97fd63754
+		summarizeBy: none
+		sourceColumn: starts
+
+		annotation SummarizationSetBy = Automatic
+
 	partition fact_player_gw = m
 		mode: import
 		source =
@@ -174,7 +183,8 @@ table fact_player_gw
 				        {"expected_goals", type number},
 				        {"expected_assists", type number},
 				        {"expected_goal_involvements", type number},
-				        {"defensive_contribution", Int64.Type}}, "en-US")
+				        {"defensive_contribution", Int64.Type},
+				        {"starts", Int64.Type}}, "en-US")
 				in
 				    Typed
 

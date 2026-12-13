@@ -6,7 +6,7 @@
     "y": 12,
     "z": 0,
     "height": 70,
-    "width": 900,
+    "width": 760,
     "tabOrder": 0
   },
   "visual": {
@@ -30,7 +30,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Players with 270+ minutes. Use the position slicer to narrow it down.",
+                    "value": "Players with 270+ minutes and at least the minimum starts picked on the right (5 if none picked). Bigger dot = more starts.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#52514e"

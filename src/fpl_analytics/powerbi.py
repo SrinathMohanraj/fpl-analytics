@@ -27,7 +27,7 @@ LIVE_STAT_COLUMNS = [
     "minutes", "total_points", "goals_scored", "assists", "clean_sheets",
     "goals_conceded", "saves", "bonus", "bps", "yellow_cards", "red_cards",
     "expected_goals", "expected_assists", "expected_goal_involvements",
-    "defensive_contribution",
+    "defensive_contribution", "starts",
 ]
 
 

@@ -53,12 +53,27 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Price (270+ min)"
+                  "Property": "Price (min starts)"
                 }
               },
-              "queryRef": "_Measures.Price (270+ min)",
-              "nativeQueryRef": "Price (270+ min)",
+              "queryRef": "_Measures.Price (min starts)",
+              "nativeQueryRef": "Price (min starts)",
               "displayName": "£m"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Starts (min starts)"
+                }
+              },
+              "queryRef": "_Measures.Starts (min starts)",
+              "nativeQueryRef": "Starts (min starts)",
+              "displayName": "Starts"
             },
             {
               "field": {
@@ -83,11 +98,11 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Points per Million (270+ min)"
+                  "Property": "Points per Million (min starts)"
                 }
               },
-              "queryRef": "_Measures.Points per Million (270+ min)",
-              "nativeQueryRef": "Points per Million (270+ min)",
+              "queryRef": "_Measures.Points per Million (min starts)",
+              "nativeQueryRef": "Points per Million (min starts)",
               "displayName": "Pts/£m"
             }
           ]
@@ -103,7 +118,7 @@
                     "Entity": "_Measures"
                   }
                 },
-                "Property": "Points per Million (270+ min)"
+                "Property": "Points per Million (min starts)"
               }
             },
             "direction": "Descending"
