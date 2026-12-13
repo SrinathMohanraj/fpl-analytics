@@ -165,6 +165,33 @@ table _Measures
 		formatString: 0.0
 		lineageTag: 583e2c66-29dd-50fa-9428-1f9b3f1b1771
 
+	measure Starts = SUM ( fact_player_gw[starts] ) + 0
+		formatString: 0
+		lineageTag: e75410e3-65a7-4574-8cb4-1d13d469d3d8
+
+	measure 'Selected Min Starts' = SELECTEDVALUE ( 'Min Starts'[Min Starts], 5 )
+		formatString: 0
+		lineageTag: 81a31f71-8997-4383-b9aa-e498f39ed279
+
+	measure 'Meets Min Starts' = [Minutes] >= 270 && [Starts] >= [Selected Min Starts]
+		lineageTag: dec7d2f1-b181-4f2e-afe7-8a6cc7f92a55
+
+	measure 'Points per 90 (min starts)' = IF ( [Meets Min Starts], [Points per 90] )
+		formatString: 0.00
+		lineageTag: 7fe8d8bb-2922-4b49-bf4b-1710eee50e72
+
+	measure 'Price (min starts)' = IF ( [Meets Min Starts], AVERAGE ( dim_player[price_m] ) )
+		formatString: 0.0
+		lineageTag: b27d5cf9-fe90-4434-af02-9f93077390ab
+
+	measure 'Starts (min starts)' = IF ( [Meets Min Starts], [Starts] )
+		formatString: 0
+		lineageTag: e11e0aa1-624b-41cf-8ac4-dfe8ffcc5212
+
+	measure 'Points per Million (min starts)' = IF ( [Meets Min Starts], DIVIDE ( [Player GW Points], AVERAGE ( dim_player[price_m] ) ) )
+		formatString: 0.00
+		lineageTag: 9cb80ede-ff6f-491b-b688-a165d72996df
+
 	measure 'Points per Million' = DIVIDE ( SUM ( dim_player[total_points] ), SUM ( dim_player[price_m] ) )
 		formatString: 0.00
 		lineageTag: 537aa8a2-db55-5ebe-9aeb-b3d245d8c658
