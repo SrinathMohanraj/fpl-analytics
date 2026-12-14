@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:54:57.711394+00:00",
+  "generated_at": "2026-12-14T18:18:21.556934+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 15,
@@ -7,12 +7,12 @@
     "manager_name": "Srinath M",
     "team_name": "Suiiii FC 2.0",
     "current_gameweek": 15,
-    "total_points": 960,
-    "overall_rank": 48983,
-    "rank_climbed": 349673,
+    "total_points": 963,
+    "overall_rank": 77255,
+    "rank_climbed": 321401,
     "team_value": 105.3,
     "bank": 1.0,
-    "total_bench_points_wasted": 130,
+    "total_bench_points_wasted": 134,
     "total_transfer_cost": 0,
     "best_gameweek": {
       "gw": 2,
@@ -124,10 +124,10 @@
     },
     {
       "gameweek": 15,
-      "points": 53,
-      "total_points": 960,
-      "overall_rank": 48983,
-      "bench_points": 0
+      "points": 56,
+      "total_points": 963,
+      "overall_rank": 77255,
+      "bench_points": 4
     }
   ],
   "bench_waste": [
@@ -203,8 +203,8 @@
     },
     {
       "gameweek": 15,
-      "bench_points": 0,
-      "cumulative_bench_points": 130
+      "bench_points": 4,
+      "cumulative_bench_points": 134
     }
   ],
   "current_squad": {
@@ -373,7 +373,17 @@
       "total_points": 82,
       "form": 5.0,
       "points_per_million": 16.73,
-      "value_score": 0.989
+      "value_score": 0.988
+    },
+    {
+      "web_name": "Rudoni",
+      "team_name": "Coventry City",
+      "position": "MID",
+      "price_m": 5.1,
+      "total_points": 71,
+      "form": 6.4,
+      "points_per_million": 13.92,
+      "value_score": 0.988
     },
     {
       "web_name": "Tzolakis",
@@ -383,16 +393,6 @@
       "total_points": 74,
       "form": 5.0,
       "points_per_million": 15.74,
-      "value_score": 0.989
-    },
-    {
-      "web_name": "Rudoni",
-      "team_name": "Coventry City",
-      "position": "MID",
-      "price_m": 5.1,
-      "total_points": 70,
-      "form": 6.2,
-      "points_per_million": 13.73,
       "value_score": 0.987
     },
     {
@@ -406,16 +406,6 @@
       "value_score": 0.986
     },
     {
-      "web_name": "Ajayi",
-      "team_name": "Hull City",
-      "position": "DEF",
-      "price_m": 4.2,
-      "total_points": 63,
-      "form": 4.2,
-      "points_per_million": 15.0,
-      "value_score": 0.984
-    },
-    {
       "web_name": "Hume",
       "team_name": "Sunderland",
       "position": "DEF",
@@ -426,14 +416,14 @@
       "value_score": 0.984
     },
     {
-      "web_name": "Hill",
-      "team_name": "Bournemouth",
+      "web_name": "Ajayi",
+      "team_name": "Hull City",
       "position": "DEF",
-      "price_m": 5.8,
-      "total_points": 77,
-      "form": 7.0,
-      "points_per_million": 13.28,
-      "value_score": 0.983
+      "price_m": 4.2,
+      "total_points": 63,
+      "form": 4.2,
+      "points_per_million": 15.0,
+      "value_score": 0.982
     },
     {
       "web_name": "Kayode",
@@ -443,17 +433,17 @@
       "total_points": 59,
       "form": 5.0,
       "points_per_million": 13.11,
-      "value_score": 0.976
+      "value_score": 0.977
     },
     {
-      "web_name": "Gomez",
-      "team_name": "Brighton",
-      "position": "MID",
-      "price_m": 5.0,
-      "total_points": 74,
-      "form": 4.6,
-      "points_per_million": 14.8,
-      "value_score": 0.975
+      "web_name": "Hill",
+      "team_name": "Bournemouth",
+      "position": "DEF",
+      "price_m": 5.9,
+      "total_points": 77,
+      "form": 7.0,
+      "points_per_million": 13.05,
+      "value_score": 0.977
     },
     {
       "web_name": "O'Nien",
@@ -463,7 +453,7 @@
       "total_points": 48,
       "form": 5.6,
       "points_per_million": 12.31,
-      "value_score": 0.974
+      "value_score": 0.975
     },
     {
       "web_name": "Hall",
@@ -473,7 +463,7 @@
       "total_points": 71,
       "form": 5.0,
       "points_per_million": 13.65,
-      "value_score": 0.974
+      "value_score": 0.973
     },
     {
       "web_name": "Lewis-Potter",
@@ -483,17 +473,7 @@
       "total_points": 71,
       "form": 6.4,
       "points_per_million": 12.68,
-      "value_score": 0.973
-    },
-    {
-      "web_name": "Trafford",
-      "team_name": "Leeds",
-      "position": "GKP",
-      "price_m": 5.2,
-      "total_points": 77,
-      "form": 4.6,
-      "points_per_million": 14.81,
-      "value_score": 0.971
+      "value_score": 0.972
     },
     {
       "web_name": "McBurnie",
@@ -503,7 +483,27 @@
       "total_points": 69,
       "form": 6.2,
       "points_per_million": 12.32,
-      "value_score": 0.971
+      "value_score": 0.97
+    },
+    {
+      "web_name": "Trafford",
+      "team_name": "Leeds",
+      "position": "GKP",
+      "price_m": 5.2,
+      "total_points": 77,
+      "form": 4.6,
+      "points_per_million": 14.81,
+      "value_score": 0.969
+    },
+    {
+      "web_name": "Barnes",
+      "team_name": "Newcastle",
+      "position": "MID",
+      "price_m": 6.5,
+      "total_points": 80,
+      "form": 7.2,
+      "points_per_million": 12.31,
+      "value_score": 0.968
     },
     {
       "web_name": "Muharemovi\u0107",
@@ -513,7 +513,7 @@
       "total_points": 79,
       "form": 4.6,
       "points_per_million": 14.91,
-      "value_score": 0.97
+      "value_score": 0.968
     }
   ],
   "value_picks_by_position": {
@@ -526,7 +526,7 @@
         "total_points": 82,
         "form": 5.0,
         "points_per_million": 16.73,
-        "value_score": 0.989
+        "value_score": 0.988
       },
       {
         "web_name": "Tzolakis",
@@ -536,7 +536,7 @@
         "total_points": 74,
         "form": 5.0,
         "points_per_million": 15.74,
-        "value_score": 0.989
+        "value_score": 0.987
       },
       {
         "web_name": "Kelleher",
@@ -556,7 +556,7 @@
         "total_points": 77,
         "form": 4.6,
         "points_per_million": 14.81,
-        "value_score": 0.971
+        "value_score": 0.969
       },
       {
         "web_name": "Roefs",
@@ -566,7 +566,7 @@
         "total_points": 57,
         "form": 4.8,
         "points_per_million": 11.88,
-        "value_score": 0.96
+        "value_score": 0.958
       },
       {
         "web_name": "Kinsky",
@@ -576,7 +576,7 @@
         "total_points": 59,
         "form": 3.8,
         "points_per_million": 13.11,
-        "value_score": 0.955
+        "value_score": 0.954
       },
       {
         "web_name": "A.Becker",
@@ -586,7 +586,7 @@
         "total_points": 63,
         "form": 4.2,
         "points_per_million": 11.45,
-        "value_score": 0.933
+        "value_score": 0.93
       },
       {
         "web_name": "Horn\u00ed\u010dek",
@@ -596,7 +596,7 @@
         "total_points": 52,
         "form": 4.4,
         "points_per_million": 10.4,
-        "value_score": 0.928
+        "value_score": 0.923
       }
     ],
     "DEF": [
@@ -618,17 +618,17 @@
         "total_points": 63,
         "form": 4.2,
         "points_per_million": 15.0,
-        "value_score": 0.984
+        "value_score": 0.982
       },
       {
         "web_name": "Hill",
         "team_name": "Bournemouth",
         "position": "DEF",
-        "price_m": 5.8,
+        "price_m": 5.9,
         "total_points": 77,
         "form": 7.0,
-        "points_per_million": 13.28,
-        "value_score": 0.983
+        "points_per_million": 13.05,
+        "value_score": 0.977
       },
       {
         "web_name": "Kayode",
@@ -638,7 +638,7 @@
         "total_points": 59,
         "form": 5.0,
         "points_per_million": 13.11,
-        "value_score": 0.976
+        "value_score": 0.977
       },
       {
         "web_name": "O'Nien",
@@ -648,7 +648,7 @@
         "total_points": 48,
         "form": 5.6,
         "points_per_million": 12.31,
-        "value_score": 0.974
+        "value_score": 0.975
       },
       {
         "web_name": "Hall",
@@ -658,7 +658,7 @@
         "total_points": 71,
         "form": 5.0,
         "points_per_million": 13.65,
-        "value_score": 0.974
+        "value_score": 0.973
       },
       {
         "web_name": "Muharemovi\u0107",
@@ -668,7 +668,7 @@
         "total_points": 79,
         "form": 4.6,
         "points_per_million": 14.91,
-        "value_score": 0.97
+        "value_score": 0.968
       },
       {
         "web_name": "Elvedi",
@@ -678,7 +678,7 @@
         "total_points": 53,
         "form": 5.4,
         "points_per_million": 11.78,
-        "value_score": 0.965
+        "value_score": 0.966
       }
     ],
     "MID": [
@@ -687,20 +687,10 @@
         "team_name": "Coventry City",
         "position": "MID",
         "price_m": 5.1,
-        "total_points": 70,
-        "form": 6.2,
-        "points_per_million": 13.73,
-        "value_score": 0.987
-      },
-      {
-        "web_name": "Gomez",
-        "team_name": "Brighton",
-        "position": "MID",
-        "price_m": 5.0,
-        "total_points": 74,
-        "form": 4.6,
-        "points_per_million": 14.8,
-        "value_score": 0.975
+        "total_points": 71,
+        "form": 6.4,
+        "points_per_million": 13.92,
+        "value_score": 0.988
       },
       {
         "web_name": "Lewis-Potter",
@@ -710,7 +700,7 @@
         "total_points": 71,
         "form": 6.4,
         "points_per_million": 12.68,
-        "value_score": 0.973
+        "value_score": 0.972
       },
       {
         "web_name": "Barnes",
@@ -720,7 +710,27 @@
         "total_points": 80,
         "form": 7.2,
         "points_per_million": 12.31,
-        "value_score": 0.969
+        "value_score": 0.968
+      },
+      {
+        "web_name": "Gomez",
+        "team_name": "Brighton",
+        "position": "MID",
+        "price_m": 5.0,
+        "total_points": 73,
+        "form": 4.4,
+        "points_per_million": 14.6,
+        "value_score": 0.967
+      },
+      {
+        "web_name": "Alysson",
+        "team_name": "Aston Villa",
+        "position": "MID",
+        "price_m": 5.0,
+        "total_points": 58,
+        "form": 6.0,
+        "points_per_million": 11.6,
+        "value_score": 0.963
       },
       {
         "web_name": "Gro\u00df",
@@ -730,7 +740,7 @@
         "total_points": 92,
         "form": 4.4,
         "points_per_million": 14.6,
-        "value_score": 0.952
+        "value_score": 0.949
       },
       {
         "web_name": "Belloumi",
@@ -740,27 +750,17 @@
         "total_points": 67,
         "form": 3.8,
         "points_per_million": 13.14,
-        "value_score": 0.949
+        "value_score": 0.948
       },
       {
-        "web_name": "Neto",
-        "team_name": "Chelsea",
+        "web_name": "Yeremy",
+        "team_name": "Crystal Palace",
         "position": "MID",
-        "price_m": 6.5,
-        "total_points": 71,
+        "price_m": 5.5,
+        "total_points": 58,
         "form": 6.0,
-        "points_per_million": 10.92,
-        "value_score": 0.939
-      },
-      {
-        "web_name": "Janelt",
-        "team_name": "Brentford",
-        "position": "MID",
-        "price_m": 5.0,
-        "total_points": 57,
-        "form": 4.0,
-        "points_per_million": 11.4,
-        "value_score": 0.932
+        "points_per_million": 10.55,
+        "value_score": 0.942
       }
     ],
     "FWD": [
@@ -772,17 +772,17 @@
         "total_points": 69,
         "form": 6.2,
         "points_per_million": 12.32,
-        "value_score": 0.971
+        "value_score": 0.97
       },
       {
         "web_name": "Calvert-Lewin",
         "team_name": "Leeds",
         "position": "FWD",
-        "price_m": 6.3,
+        "price_m": 6.4,
         "total_points": 72,
         "form": 6.6,
-        "points_per_million": 11.43,
-        "value_score": 0.955
+        "points_per_million": 11.25,
+        "value_score": 0.948
       },
       {
         "web_name": "Barry",
@@ -792,7 +792,17 @@
         "total_points": 74,
         "form": 3.8,
         "points_per_million": 12.98,
-        "value_score": 0.935
+        "value_score": 0.931
+      },
+      {
+        "web_name": "N.Jackson",
+        "team_name": "Aston Villa",
+        "position": "FWD",
+        "price_m": 7.1,
+        "total_points": 81,
+        "form": 5.4,
+        "points_per_million": 11.41,
+        "value_score": 0.929
       },
       {
         "web_name": "Evanilson",
@@ -802,17 +812,17 @@
         "total_points": 80,
         "form": 3.8,
         "points_per_million": 11.94,
-        "value_score": 0.91
+        "value_score": 0.908
       },
       {
         "web_name": "Thomas-Asante",
         "team_name": "Coventry City",
         "position": "FWD",
         "price_m": 5.0,
-        "total_points": 44,
-        "form": 4.2,
-        "points_per_million": 8.8,
-        "value_score": 0.889
+        "total_points": 45,
+        "form": 4.4,
+        "points_per_million": 9.0,
+        "value_score": 0.894
       },
       {
         "web_name": "Muniz",
@@ -822,7 +832,7 @@
         "total_points": 42,
         "form": 5.8,
         "points_per_million": 7.92,
-        "value_score": 0.877
+        "value_score": 0.875
       },
       {
         "web_name": "Kostoulas",
@@ -832,17 +842,7 @@
         "total_points": 59,
         "form": 2.4,
         "points_per_million": 10.93,
-        "value_score": 0.867
-      },
-      {
-        "web_name": "Delap",
-        "team_name": "Nott'm Forest",
-        "position": "FWD",
-        "price_m": 5.3,
-        "total_points": 46,
-        "form": 3.2,
-        "points_per_million": 8.68,
-        "value_score": 0.858
+        "value_score": 0.857
       }
     ]
   },
@@ -854,25 +854,16 @@
       "price_m": 6.3,
       "total_points": 61,
       "form": 7.0,
-      "selected_by_percent": 2.1
+      "selected_by_percent": 2.3
     },
     {
-      "web_name": "Hill",
-      "team_name": "Bournemouth",
-      "position": "DEF",
-      "price_m": 5.8,
-      "total_points": 77,
-      "form": 7.0,
-      "selected_by_percent": 9.6
-    },
-    {
-      "web_name": "Kelleher",
-      "team_name": "Brentford",
-      "position": "GKP",
-      "price_m": 5.0,
-      "total_points": 67,
-      "form": 6.4,
-      "selected_by_percent": 6.1
+      "web_name": "Mateta",
+      "team_name": "Crystal Palace",
+      "position": "FWD",
+      "price_m": 6.4,
+      "total_points": 36,
+      "form": 6.6,
+      "selected_by_percent": 2.9
     },
     {
       "web_name": "Lewis-Potter",
@@ -881,16 +872,25 @@
       "price_m": 5.6,
       "total_points": 71,
       "form": 6.4,
-      "selected_by_percent": 2.9
+      "selected_by_percent": 3.1
+    },
+    {
+      "web_name": "Kelleher",
+      "team_name": "Brentford",
+      "position": "GKP",
+      "price_m": 5.0,
+      "total_points": 67,
+      "form": 6.4,
+      "selected_by_percent": 6.2
     },
     {
       "web_name": "Rudoni",
       "team_name": "Coventry City",
       "position": "MID",
       "price_m": 5.1,
-      "total_points": 70,
-      "form": 6.2,
-      "selected_by_percent": 4.7
+      "total_points": 71,
+      "form": 6.4,
+      "selected_by_percent": 4.6
     },
     {
       "web_name": "McBurnie",
@@ -908,7 +908,7 @@
       "price_m": 6.5,
       "total_points": 71,
       "form": 6.0,
-      "selected_by_percent": 4.1
+      "selected_by_percent": 4.3
     },
     {
       "web_name": "Thiaw",
@@ -920,22 +920,22 @@
       "selected_by_percent": 2.1
     },
     {
-      "web_name": "Muniz",
-      "team_name": "Fulham",
-      "position": "FWD",
-      "price_m": 5.3,
-      "total_points": 42,
-      "form": 5.8,
-      "selected_by_percent": 1.1
+      "web_name": "Alysson",
+      "team_name": "Aston Villa",
+      "position": "MID",
+      "price_m": 5.0,
+      "total_points": 58,
+      "form": 6.0,
+      "selected_by_percent": 1.8
     },
     {
-      "web_name": "O'Nien",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 3.9,
-      "total_points": 48,
-      "form": 5.6,
-      "selected_by_percent": 2.6
+      "web_name": "Yeremy",
+      "team_name": "Crystal Palace",
+      "position": "MID",
+      "price_m": 5.5,
+      "total_points": 58,
+      "form": 6.0,
+      "selected_by_percent": 0.5
     }
   ],
   "injury_watch": [
@@ -1004,6 +1004,14 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Lindel\u00f6f",
+      "team_name": "Aston Villa",
+      "position": "DEF",
+      "price_m": 4.5,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
+    },
+    {
       "web_name": "A.Garc\u00eda",
       "team_name": "Aston Villa",
       "position": "DEF",
@@ -1052,12 +1060,28 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Garnacho",
+      "team_name": "Aston Villa",
+      "position": "MID",
+      "price_m": 5.6,
+      "status": "n",
+      "chance_of_playing_next_round": 0.0
+    },
+    {
       "web_name": "Lynch",
       "team_name": "Aston Villa",
       "position": "MID",
       "price_m": 4.5,
       "status": "u",
       "chance_of_playing_next_round": 0.0
+    },
+    {
+      "web_name": "Goretzka",
+      "team_name": "Aston Villa",
+      "position": "MID",
+      "price_m": 5.9,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Dennis",
@@ -1468,6 +1492,14 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Mingueza",
+      "team_name": "Crystal Palace",
+      "position": "DEF",
+      "price_m": 4.2,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
+    },
+    {
       "web_name": "Sarr",
       "team_name": "Crystal Palace",
       "position": "MID",
@@ -1522,14 +1554,6 @@
       "price_m": 5.0,
       "status": "u",
       "chance_of_playing_next_round": 0.0
-    },
-    {
-      "web_name": "Chilwell",
-      "team_name": "Crystal Palace",
-      "position": "DEF",
-      "price_m": 4.3,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "N\u00f8rgaard",
@@ -1591,7 +1615,7 @@
       "web_name": "Bobb",
       "team_name": "Fulham",
       "position": "MID",
-      "price_m": 5.5,
+      "price_m": 5.4,
       "status": "i",
       "chance_of_playing_next_round": 0.0
     },
@@ -2068,6 +2092,14 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "De Ligt",
+      "team_name": "Man Utd",
+      "position": "DEF",
+      "price_m": 4.9,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
+    },
+    {
       "web_name": "Martinez",
       "team_name": "Man Utd",
       "position": "DEF",
@@ -2092,18 +2124,10 @@
       "chance_of_playing_next_round": 0.0
     },
     {
-      "web_name": "Rashford",
+      "web_name": "Cunha",
       "team_name": "Man Utd",
       "position": "MID",
-      "price_m": 6.8,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
-    },
-    {
-      "web_name": "Mainoo",
-      "team_name": "Man Utd",
-      "position": "MID",
-      "price_m": 5.5,
+      "price_m": 7.8,
       "status": "d",
       "chance_of_playing_next_round": 75.0
     },
@@ -2742,25 +2766,19 @@
       "value_change": -0.1,
       "players_rising": 1,
       "players_falling": 2
-    }
-  ],
-  "squad_price_moves": [
-    {
-      "web_name": "Tavernier",
-      "price_m": 6.9,
-      "price_change": -0.1
     },
     {
-      "web_name": "Evanilson",
-      "price_m": 6.7,
-      "price_change": -0.1
-    },
-    {
-      "web_name": "B.Fernandes",
-      "price_m": 11.7,
-      "price_change": 0.1
+      "snapshot_date": "2026-12-14",
+      "gameweek": 15,
+      "squad_value": 104.2,
+      "bank": 1.0,
+      "team_value": 105.2,
+      "value_change": 0.0,
+      "players_rising": 0,
+      "players_falling": 0
     }
   ],
+  "squad_price_moves": [],
   "next_squad": {
     "gameweek": 16,
     "current_gameweek": 15,
@@ -2828,8 +2846,8 @@
         "team": "ARS",
         "pos": "GKP",
         "price": 6.2,
-        "xp": 2.92,
-        "fix": "MUN (H) FDR 3",
+        "xp": 3.34,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2839,7 +2857,7 @@
         "pos": "GKP",
         "price": 4.9,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2849,7 +2867,7 @@
         "pos": "GKP",
         "price": 4.9,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2858,8 +2876,8 @@
         "team": "ARS",
         "pos": "DEF",
         "price": 8.3,
-        "xp": 3.96,
-        "fix": "MUN (H) FDR 3",
+        "xp": 4.53,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2868,8 +2886,8 @@
         "team": "ARS",
         "pos": "DEF",
         "price": 6.5,
-        "xp": 1.2,
-        "fix": "MUN (H) FDR 3",
+        "xp": 1.37,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2878,8 +2896,8 @@
         "team": "ARS",
         "pos": "DEF",
         "price": 5.9,
-        "xp": 0.85,
-        "fix": "MUN (H) FDR 3",
+        "xp": 0.97,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2888,8 +2906,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 5.2,
-        "xp": 0.15,
-        "fix": "MUN (H) FDR 3",
+        "xp": 0.17,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2898,8 +2916,8 @@
         "team": "ARS",
         "pos": "DEF",
         "price": 5.6,
-        "xp": 1.37,
-        "fix": "MUN (H) FDR 3",
+        "xp": 1.57,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2908,8 +2926,8 @@
         "team": "ARS",
         "pos": "DEF",
         "price": 5.2,
-        "xp": 0.45,
-        "fix": "MUN (H) FDR 3",
+        "xp": 0.51,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2918,8 +2936,8 @@
         "team": "ARS",
         "pos": "DEF",
         "price": 5.2,
-        "xp": 1.53,
-        "fix": "MUN (H) FDR 3",
+        "xp": 1.75,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2929,7 +2947,7 @@
         "pos": "DEF",
         "price": 5.0,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2939,7 +2957,7 @@
         "pos": "MID",
         "price": 9.4,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "i"
       },
       {
@@ -2948,8 +2966,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 7.4,
-        "xp": 1.8,
-        "fix": "MUN (H) FDR 3",
+        "xp": 2.04,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2958,8 +2976,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 6.2,
-        "xp": 1.66,
-        "fix": "MUN (H) FDR 3",
+        "xp": 1.9,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2968,8 +2986,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 6.6,
-        "xp": 3.61,
-        "fix": "MUN (H) FDR 3",
+        "xp": 4.13,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2978,8 +2996,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 6.2,
-        "xp": 2.03,
-        "fix": "MUN (H) FDR 3",
+        "xp": 2.32,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2988,8 +3006,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 5.6,
-        "xp": 0.64,
-        "fix": "MUN (H) FDR 3",
+        "xp": 0.74,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -2999,7 +3017,7 @@
         "pos": "MID",
         "price": 6.3,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "u"
       },
       {
@@ -3009,7 +3027,7 @@
         "pos": "MID",
         "price": 5.2,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "d"
       },
       {
@@ -3018,8 +3036,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 5.2,
-        "xp": 0.09,
-        "fix": "MUN (H) FDR 3",
+        "xp": 0.11,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -3029,7 +3047,7 @@
         "pos": "MID",
         "price": 5.4,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "u"
       },
       {
@@ -3039,7 +3057,7 @@
         "pos": "MID",
         "price": 5.5,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "u"
       },
       {
@@ -3049,7 +3067,7 @@
         "pos": "MID",
         "price": 5.5,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "u"
       },
       {
@@ -3058,8 +3076,8 @@
         "team": "ARS",
         "pos": "FWD",
         "price": 6.9,
-        "xp": 0.71,
-        "fix": "MUN (H) FDR 3",
+        "xp": 0.83,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -3068,8 +3086,8 @@
         "team": "ARS",
         "pos": "FWD",
         "price": 7.4,
-        "xp": 2.21,
-        "fix": "MUN (H) FDR 3",
+        "xp": 2.52,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -3079,7 +3097,7 @@
         "pos": "FWD",
         "price": 5.9,
         "xp": 0.0,
-        "fix": "MUN (H) FDR 3",
+        "fix": "MUN (H) FDR 2",
         "status": "u"
       },
       {
@@ -3088,8 +3106,8 @@
         "team": "ARS",
         "pos": "DEF",
         "price": 4.7,
-        "xp": 1.46,
-        "fix": "MUN (H) FDR 3",
+        "xp": 1.67,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -3098,8 +3116,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 6.7,
-        "xp": 2.81,
-        "fix": "MUN (H) FDR 3",
+        "xp": 3.1,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -3108,8 +3126,8 @@
         "team": "ARS",
         "pos": "MID",
         "price": 6.0,
-        "xp": 1.09,
-        "fix": "MUN (H) FDR 3",
+        "xp": 1.24,
+        "fix": "MUN (H) FDR 2",
         "status": "a"
       },
       {
@@ -3138,7 +3156,7 @@
         "team": "AVL",
         "pos": "DEF",
         "price": 4.3,
-        "xp": 0.52,
+        "xp": 0.64,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3148,7 +3166,7 @@
         "team": "AVL",
         "pos": "DEF",
         "price": 4.4,
-        "xp": 0.07,
+        "xp": 0.35,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3158,7 +3176,7 @@
         "team": "AVL",
         "pos": "DEF",
         "price": 4.4,
-        "xp": 1.17,
+        "xp": 1.24,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3178,7 +3196,7 @@
         "team": "AVL",
         "pos": "DEF",
         "price": 4.4,
-        "xp": 0.84,
+        "xp": 1.58,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3188,9 +3206,9 @@
         "team": "AVL",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 1.11,
+        "xp": 0.88,
         "fix": "CHE (A) FDR 4",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 38,
@@ -3218,7 +3236,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 5.7,
-        "xp": 0.71,
+        "xp": 1.04,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3238,7 +3256,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 5.4,
-        "xp": 1.65,
+        "xp": 2.19,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3258,7 +3276,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 5.0,
-        "xp": 0.69,
+        "xp": 1.17,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3308,7 +3326,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 5.0,
-        "xp": 1.0,
+        "xp": 1.57,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3318,7 +3336,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 6.3,
-        "xp": 2.21,
+        "xp": 2.84,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3328,7 +3346,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 5.5,
-        "xp": 1.72,
+        "xp": 2.39,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3360,7 +3378,7 @@
         "price": 5.6,
         "xp": 0.0,
         "fix": "CHE (A) FDR 4",
-        "status": "a"
+        "status": "n"
       },
       {
         "id": 166,
@@ -3368,7 +3386,7 @@
         "team": "AVL",
         "pos": "FWD",
         "price": 7.1,
-        "xp": 1.93,
+        "xp": 3.61,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3398,7 +3416,7 @@
         "team": "AVL",
         "pos": "GKP",
         "price": 5.1,
-        "xp": 1.27,
+        "xp": 1.92,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3438,9 +3456,9 @@
         "team": "AVL",
         "pos": "MID",
         "price": 5.9,
-        "xp": 0.19,
+        "xp": 0.14,
         "fix": "CHE (A) FDR 4",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 630,
@@ -3448,7 +3466,7 @@
         "team": "AVL",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 0.64,
+        "xp": 1.31,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3458,7 +3476,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 6.0,
-        "xp": 0.39,
+        "xp": 0.68,
         "fix": "CHE (A) FDR 4",
         "status": "a"
       },
@@ -3517,8 +3535,8 @@
         "name": "Hill",
         "team": "BOU",
         "pos": "DEF",
-        "price": 5.8,
-        "xp": 4.71,
+        "price": 5.9,
+        "xp": 4.7,
         "fix": "COV (H) FDR 2",
         "status": "a"
       },
@@ -3528,7 +3546,7 @@
         "team": "BOU",
         "pos": "DEF",
         "price": 5.4,
-        "xp": 2.37,
+        "xp": 2.36,
         "fix": "COV (H) FDR 2",
         "status": "a"
       },
@@ -3588,7 +3606,7 @@
         "team": "BOU",
         "pos": "MID",
         "price": 6.3,
-        "xp": 2.06,
+        "xp": 2.08,
         "fix": "COV (H) FDR 2",
         "status": "a"
       },
@@ -3598,7 +3616,7 @@
         "team": "BOU",
         "pos": "MID",
         "price": 6.9,
-        "xp": 3.33,
+        "xp": 3.31,
         "fix": "COV (H) FDR 2",
         "status": "a"
       },
@@ -3608,7 +3626,7 @@
         "team": "BOU",
         "pos": "MID",
         "price": 5.9,
-        "xp": 2.43,
+        "xp": 2.45,
         "fix": "COV (H) FDR 2",
         "status": "a"
       },
@@ -3618,7 +3636,7 @@
         "team": "BOU",
         "pos": "MID",
         "price": 5.9,
-        "xp": 1.85,
+        "xp": 1.84,
         "fix": "COV (H) FDR 2",
         "status": "a"
       },
@@ -3688,7 +3706,7 @@
         "team": "BOU",
         "pos": "MID",
         "price": 4.8,
-        "xp": 0.52,
+        "xp": 0.53,
         "fix": "COV (H) FDR 2",
         "status": "a"
       },
@@ -3698,7 +3716,7 @@
         "team": "BOU",
         "pos": "MID",
         "price": 7.3,
-        "xp": 0.93,
+        "xp": 0.94,
         "fix": "COV (H) FDR 2",
         "status": "a"
       },
@@ -3887,7 +3905,7 @@
         "name": "Schade",
         "team": "BRE",
         "pos": "MID",
-        "price": 5.9,
+        "price": 5.8,
         "xp": 1.5,
         "fix": "NEW (H) FDR 3",
         "status": "a"
@@ -4088,7 +4106,7 @@
         "team": "BHA",
         "pos": "DEF",
         "price": 4.3,
-        "xp": 3.17,
+        "xp": 3.18,
         "fix": "IPS (H) FDR 2",
         "status": "a"
       },
@@ -4108,7 +4126,7 @@
         "team": "BHA",
         "pos": "DEF",
         "price": 5.7,
-        "xp": 4.67,
+        "xp": 4.71,
         "fix": "IPS (H) FDR 2",
         "status": "a"
       },
@@ -4188,7 +4206,7 @@
         "team": "BHA",
         "pos": "MID",
         "price": 5.8,
-        "xp": 1.29,
+        "xp": 1.3,
         "fix": "IPS (H) FDR 2",
         "status": "a"
       },
@@ -4198,7 +4216,7 @@
         "team": "BHA",
         "pos": "MID",
         "price": 6.3,
-        "xp": 5.65,
+        "xp": 5.68,
         "fix": "IPS (H) FDR 2",
         "status": "a"
       },
@@ -4228,7 +4246,7 @@
         "team": "BHA",
         "pos": "MID",
         "price": 5.0,
-        "xp": 4.05,
+        "xp": 3.99,
         "fix": "IPS (H) FDR 2",
         "status": "a"
       },
@@ -4247,7 +4265,7 @@
         "name": "Ayari",
         "team": "BHA",
         "pos": "MID",
-        "price": 5.4,
+        "price": 5.3,
         "xp": 1.73,
         "fix": "IPS (H) FDR 2",
         "status": "a"
@@ -4318,7 +4336,7 @@
         "team": "BHA",
         "pos": "FWD",
         "price": 5.4,
-        "xp": 1.54,
+        "xp": 1.53,
         "fix": "IPS (H) FDR 2",
         "status": "a"
       },
@@ -4798,8 +4816,8 @@
         "team": "COV",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 1.35,
-        "fix": "BOU (A) FDR 4",
+        "xp": 1.91,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4808,8 +4826,8 @@
         "team": "COV",
         "pos": "MID",
         "price": 4.8,
-        "xp": 0.17,
-        "fix": "BOU (A) FDR 4",
+        "xp": 0.2,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4818,8 +4836,8 @@
         "team": "COV",
         "pos": "GKP",
         "price": 4.4,
-        "xp": 1.28,
-        "fix": "BOU (A) FDR 4",
+        "xp": 1.77,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4829,7 +4847,7 @@
         "pos": "GKP",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "u"
       },
       {
@@ -4839,7 +4857,7 @@
         "pos": "GKP",
         "price": 4.4,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4848,8 +4866,8 @@
         "team": "COV",
         "pos": "DEF",
         "price": 3.9,
-        "xp": 1.55,
-        "fix": "BOU (A) FDR 4",
+        "xp": 2.34,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4859,7 +4877,7 @@
         "pos": "DEF",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "u"
       },
       {
@@ -4868,8 +4886,8 @@
         "team": "COV",
         "pos": "DEF",
         "price": 3.8,
-        "xp": 1.01,
-        "fix": "BOU (A) FDR 4",
+        "xp": 1.34,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4878,8 +4896,8 @@
         "team": "COV",
         "pos": "DEF",
         "price": 4.0,
-        "xp": 0.46,
-        "fix": "BOU (A) FDR 4",
+        "xp": 0.74,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4889,7 +4907,7 @@
         "pos": "DEF",
         "price": 3.9,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4899,7 +4917,7 @@
         "pos": "DEF",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4909,7 +4927,7 @@
         "pos": "DEF",
         "price": 3.9,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4919,7 +4937,7 @@
         "pos": "DEF",
         "price": 3.9,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "i"
       },
       {
@@ -4929,7 +4947,7 @@
         "pos": "DEF",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "u"
       },
       {
@@ -4939,7 +4957,7 @@
         "pos": "DEF",
         "price": 3.8,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4948,8 +4966,8 @@
         "team": "COV",
         "pos": "MID",
         "price": 5.1,
-        "xp": 2.38,
-        "fix": "BOU (A) FDR 4",
+        "xp": 3.66,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4958,8 +4976,8 @@
         "team": "COV",
         "pos": "MID",
         "price": 4.7,
-        "xp": 0.52,
-        "fix": "BOU (A) FDR 4",
+        "xp": 0.61,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4968,8 +4986,8 @@
         "team": "COV",
         "pos": "MID",
         "price": 4.8,
-        "xp": 1.18,
-        "fix": "BOU (A) FDR 4",
+        "xp": 1.77,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4978,8 +4996,8 @@
         "team": "COV",
         "pos": "MID",
         "price": 5.2,
-        "xp": 0.08,
-        "fix": "BOU (A) FDR 4",
+        "xp": 0.15,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -4989,7 +5007,7 @@
         "pos": "MID",
         "price": 4.7,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "i"
       },
       {
@@ -4998,8 +5016,8 @@
         "team": "COV",
         "pos": "MID",
         "price": 5.2,
-        "xp": 0.77,
-        "fix": "BOU (A) FDR 4",
+        "xp": 1.41,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5009,7 +5027,7 @@
         "pos": "MID",
         "price": 4.3,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5019,7 +5037,7 @@
         "pos": "MID",
         "price": 5.2,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5029,7 +5047,7 @@
         "pos": "MID",
         "price": 4.5,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "u"
       },
       {
@@ -5039,7 +5057,7 @@
         "pos": "MID",
         "price": 4.5,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "u"
       },
       {
@@ -5049,7 +5067,7 @@
         "pos": "FWD",
         "price": 5.3,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "i"
       },
       {
@@ -5058,8 +5076,8 @@
         "team": "COV",
         "pos": "FWD",
         "price": 5.0,
-        "xp": 1.44,
-        "fix": "BOU (A) FDR 4",
+        "xp": 2.18,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5068,8 +5086,8 @@
         "team": "COV",
         "pos": "FWD",
         "price": 4.7,
-        "xp": 0.07,
-        "fix": "BOU (A) FDR 4",
+        "xp": 0.09,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5079,7 +5097,7 @@
         "pos": "FWD",
         "price": 5.0,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "u"
       },
       {
@@ -5089,7 +5107,7 @@
         "pos": "FWD",
         "price": 4.5,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "u"
       },
       {
@@ -5099,7 +5117,7 @@
         "pos": "FWD",
         "price": 5.4,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "i"
       },
       {
@@ -5107,9 +5125,9 @@
         "name": "Yirenkyi",
         "team": "COV",
         "pos": "MID",
-        "price": 4.7,
-        "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "price": 4.6,
+        "xp": 0.05,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5118,8 +5136,8 @@
         "team": "COV",
         "pos": "MID",
         "price": 5.2,
-        "xp": 0.24,
-        "fix": "BOU (A) FDR 4",
+        "xp": 0.46,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5128,8 +5146,8 @@
         "team": "COV",
         "pos": "FWD",
         "price": 5.0,
-        "xp": 0.25,
-        "fix": "BOU (A) FDR 4",
+        "xp": 0.35,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5139,7 +5157,7 @@
         "pos": "GKP",
         "price": 3.9,
         "xp": 0.0,
-        "fix": "BOU (A) FDR 4",
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5148,8 +5166,8 @@
         "team": "COV",
         "pos": "MID",
         "price": 5.5,
-        "xp": 0.62,
-        "fix": "BOU (A) FDR 4",
+        "xp": 0.78,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5158,8 +5176,8 @@
         "team": "COV",
         "pos": "DEF",
         "price": 4.0,
-        "xp": 1.79,
-        "fix": "BOU (A) FDR 4",
+        "xp": 2.49,
+        "fix": "BOU (A) FDR 3",
         "status": "a"
       },
       {
@@ -5178,7 +5196,7 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.4,
-        "xp": 0.74,
+        "xp": 1.34,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5188,7 +5206,7 @@
         "team": "CRY",
         "pos": "GKP",
         "price": 4.9,
-        "xp": 0.98,
+        "xp": 1.6,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5208,7 +5226,7 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.8,
-        "xp": 1.19,
+        "xp": 1.67,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5218,7 +5236,7 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.7,
-        "xp": 0.51,
+        "xp": 0.98,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5258,9 +5276,9 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.2,
-        "xp": 0.23,
+        "xp": 0.59,
         "fix": "SUN (A) FDR 3",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 208,
@@ -5278,7 +5296,7 @@
         "team": "CRY",
         "pos": "MID",
         "price": 5.3,
-        "xp": 1.67,
+        "xp": 2.3,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5288,7 +5306,7 @@
         "team": "CRY",
         "pos": "MID",
         "price": 5.5,
-        "xp": 1.2,
+        "xp": 2.01,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5308,7 +5326,7 @@
         "team": "CRY",
         "pos": "MID",
         "price": 4.8,
-        "xp": 0.52,
+        "xp": 0.56,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5318,7 +5336,7 @@
         "team": "CRY",
         "pos": "MID",
         "price": 5.0,
-        "xp": 1.45,
+        "xp": 2.11,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5408,7 +5426,7 @@
         "team": "CRY",
         "pos": "FWD",
         "price": 6.4,
-        "xp": 1.32,
+        "xp": 3.34,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5438,7 +5456,7 @@
         "team": "CRY",
         "pos": "MID",
         "price": 5.2,
-        "xp": 0.6,
+        "xp": 0.63,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5468,7 +5486,7 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.9,
-        "xp": 0.29,
+        "xp": 0.35,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5498,9 +5516,9 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.3,
-        "xp": 0.41,
+        "xp": 0.99,
         "fix": "SUN (A) FDR 3",
-        "status": "d"
+        "status": "a"
       },
       {
         "id": 644,
@@ -5518,7 +5536,7 @@
         "team": "CRY",
         "pos": "MID",
         "price": 5.4,
-        "xp": 0.41,
+        "xp": 1.33,
         "fix": "SUN (A) FDR 3",
         "status": "a"
       },
@@ -5529,7 +5547,7 @@
         "pos": "MID",
         "price": 4.8,
         "xp": 0.0,
-        "fix": "NFO (A) FDR 2",
+        "fix": "NFO (A) FDR 3",
         "status": "i"
       },
       {
@@ -5538,8 +5556,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 5.7,
-        "xp": 0.03,
-        "fix": "NFO (A) FDR 2",
+        "xp": 0.02,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5548,8 +5566,8 @@
         "team": "EVE",
         "pos": "GKP",
         "price": 5.5,
-        "xp": 2.22,
-        "fix": "NFO (A) FDR 2",
+        "xp": 1.93,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5559,7 +5577,7 @@
         "pos": "GKP",
         "price": 5.0,
         "xp": 0.0,
-        "fix": "NFO (A) FDR 2",
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5569,7 +5587,7 @@
         "pos": "GKP",
         "price": 4.4,
         "xp": 0.0,
-        "fix": "NFO (A) FDR 2",
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5578,8 +5596,8 @@
         "team": "EVE",
         "pos": "DEF",
         "price": 6.1,
-        "xp": 0.7,
-        "fix": "NFO (A) FDR 2",
+        "xp": 0.61,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5588,8 +5606,8 @@
         "team": "EVE",
         "pos": "DEF",
         "price": 5.5,
-        "xp": 3.67,
-        "fix": "NFO (A) FDR 2",
+        "xp": 3.36,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5598,8 +5616,8 @@
         "team": "EVE",
         "pos": "DEF",
         "price": 4.6,
-        "xp": 0.55,
-        "fix": "NFO (A) FDR 2",
+        "xp": 0.48,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5608,8 +5626,8 @@
         "team": "EVE",
         "pos": "DEF",
         "price": 4.8,
-        "xp": 1.34,
-        "fix": "NFO (A) FDR 2",
+        "xp": 1.16,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5618,8 +5636,8 @@
         "team": "EVE",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 2.44,
-        "fix": "NFO (A) FDR 2",
+        "xp": 2.12,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5629,7 +5647,7 @@
         "pos": "DEF",
         "price": 4.5,
         "xp": 0.0,
-        "fix": "NFO (A) FDR 2",
+        "fix": "NFO (A) FDR 3",
         "status": "u"
       },
       {
@@ -5639,7 +5657,7 @@
         "pos": "DEF",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "NFO (A) FDR 2",
+        "fix": "NFO (A) FDR 3",
         "status": "u"
       },
       {
@@ -5648,8 +5666,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 6.7,
-        "xp": 4.47,
-        "fix": "NFO (A) FDR 2",
+        "xp": 3.88,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5658,8 +5676,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 6.5,
-        "xp": 1.65,
-        "fix": "NFO (A) FDR 2",
+        "xp": 1.43,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5668,8 +5686,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 6.0,
-        "xp": 2.72,
-        "fix": "NFO (A) FDR 2",
+        "xp": 2.36,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5678,8 +5696,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 5.5,
-        "xp": 0.22,
-        "fix": "NFO (A) FDR 2",
+        "xp": 0.19,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5688,8 +5706,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 4.7,
-        "xp": 0.07,
-        "fix": "NFO (A) FDR 2",
+        "xp": 0.06,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5698,8 +5716,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 5.0,
-        "xp": 0.32,
-        "fix": "NFO (A) FDR 2",
+        "xp": 0.28,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5708,8 +5726,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 5.3,
-        "xp": 1.69,
-        "fix": "NFO (A) FDR 2",
+        "xp": 1.47,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5718,8 +5736,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 4.9,
-        "xp": 1.4,
-        "fix": "NFO (A) FDR 2",
+        "xp": 1.22,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5728,8 +5746,8 @@
         "team": "EVE",
         "pos": "MID",
         "price": 5.2,
-        "xp": 1.35,
-        "fix": "NFO (A) FDR 2",
+        "xp": 1.18,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5739,7 +5757,7 @@
         "pos": "FWD",
         "price": 5.4,
         "xp": 0.0,
-        "fix": "NFO (A) FDR 2",
+        "fix": "NFO (A) FDR 3",
         "status": "u"
       },
       {
@@ -5748,8 +5766,8 @@
         "team": "EVE",
         "pos": "FWD",
         "price": 5.7,
-        "xp": 4.0,
-        "fix": "NFO (A) FDR 2",
+        "xp": 3.47,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5758,8 +5776,8 @@
         "team": "EVE",
         "pos": "DEF",
         "price": 4.4,
-        "xp": 0.51,
-        "fix": "NFO (A) FDR 2",
+        "xp": 0.45,
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5769,7 +5787,7 @@
         "pos": "MID",
         "price": 4.4,
         "xp": 0.0,
-        "fix": "NFO (A) FDR 2",
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5779,7 +5797,7 @@
         "pos": "GKP",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "NFO (A) FDR 2",
+        "fix": "NFO (A) FDR 3",
         "status": "a"
       },
       {
@@ -5788,8 +5806,8 @@
         "team": "FUL",
         "pos": "GKP",
         "price": 4.5,
-        "xp": 1.87,
-        "fix": "LEE (A) FDR 3",
+        "xp": 1.59,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5799,7 +5817,7 @@
         "pos": "GKP",
         "price": 3.9,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "i"
       },
       {
@@ -5809,7 +5827,7 @@
         "pos": "GKP",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "u"
       },
       {
@@ -5818,8 +5836,8 @@
         "team": "FUL",
         "pos": "DEF",
         "price": 5.0,
-        "xp": 0.04,
-        "fix": "LEE (A) FDR 3",
+        "xp": 0.03,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5828,8 +5846,8 @@
         "team": "FUL",
         "pos": "DEF",
         "price": 4.3,
-        "xp": 1.76,
-        "fix": "LEE (A) FDR 3",
+        "xp": 1.5,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5838,8 +5856,8 @@
         "team": "FUL",
         "pos": "DEF",
         "price": 4.4,
-        "xp": 0.14,
-        "fix": "LEE (A) FDR 3",
+        "xp": 0.12,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5848,8 +5866,8 @@
         "team": "FUL",
         "pos": "DEF",
         "price": 4.4,
-        "xp": 1.65,
-        "fix": "LEE (A) FDR 3",
+        "xp": 1.4,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5858,8 +5876,8 @@
         "team": "FUL",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 1.32,
-        "fix": "LEE (A) FDR 3",
+        "xp": 1.12,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5868,8 +5886,8 @@
         "team": "FUL",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 0.5,
-        "fix": "LEE (A) FDR 3",
+        "xp": 0.43,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5878,8 +5896,8 @@
         "team": "FUL",
         "pos": "MID",
         "price": 5.4,
-        "xp": 1.45,
-        "fix": "LEE (A) FDR 3",
+        "xp": 1.23,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5889,7 +5907,7 @@
         "pos": "MID",
         "price": 5.2,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "i"
       },
       {
@@ -5898,8 +5916,8 @@
         "team": "FUL",
         "pos": "MID",
         "price": 5.1,
-        "xp": 0.4,
-        "fix": "LEE (A) FDR 3",
+        "xp": 0.34,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5907,9 +5925,9 @@
         "name": "Bobb",
         "team": "FUL",
         "pos": "MID",
-        "price": 5.5,
+        "price": 5.4,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "i"
       },
       {
@@ -5918,8 +5936,8 @@
         "team": "FUL",
         "pos": "MID",
         "price": 4.8,
-        "xp": 1.99,
-        "fix": "LEE (A) FDR 3",
+        "xp": 1.69,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5928,8 +5946,8 @@
         "team": "FUL",
         "pos": "MID",
         "price": 4.9,
-        "xp": 0.14,
-        "fix": "LEE (A) FDR 3",
+        "xp": 0.12,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5939,7 +5957,7 @@
         "pos": "MID",
         "price": 5.2,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "i"
       },
       {
@@ -5949,7 +5967,7 @@
         "pos": "DEF",
         "price": 4.3,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "i"
       },
       {
@@ -5957,9 +5975,9 @@
         "name": "Reed",
         "team": "FUL",
         "pos": "MID",
-        "price": 4.3,
+        "price": 4.2,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5968,8 +5986,8 @@
         "team": "FUL",
         "pos": "FWD",
         "price": 5.3,
-        "xp": 3.12,
-        "fix": "LEE (A) FDR 3",
+        "xp": 2.65,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5979,7 +5997,7 @@
         "pos": "FWD",
         "price": 4.2,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5988,8 +6006,8 @@
         "team": "FUL",
         "pos": "FWD",
         "price": 5.6,
-        "xp": 0.44,
-        "fix": "LEE (A) FDR 3",
+        "xp": 0.38,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -5998,8 +6016,8 @@
         "team": "FUL",
         "pos": "MID",
         "price": 5.2,
-        "xp": 0.53,
-        "fix": "LEE (A) FDR 3",
+        "xp": 0.45,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -6008,8 +6026,8 @@
         "team": "FUL",
         "pos": "MID",
         "price": 4.9,
-        "xp": 2.09,
-        "fix": "LEE (A) FDR 3",
+        "xp": 1.78,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -6019,7 +6037,7 @@
         "pos": "DEF",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "u"
       },
       {
@@ -6029,7 +6047,7 @@
         "pos": "MID",
         "price": 4.4,
         "xp": 0.02,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -6039,7 +6057,7 @@
         "pos": "MID",
         "price": 5.0,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "i"
       },
       {
@@ -6049,7 +6067,7 @@
         "pos": "MID",
         "price": 5.0,
         "xp": 0.01,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -6058,8 +6076,8 @@
         "team": "FUL",
         "pos": "DEF",
         "price": 4.4,
-        "xp": 2.26,
-        "fix": "LEE (A) FDR 3",
+        "xp": 1.92,
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -6069,7 +6087,7 @@
         "pos": "GKP",
         "price": 4.0,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -6079,7 +6097,7 @@
         "pos": "MID",
         "price": 4.5,
         "xp": 0.0,
-        "fix": "LEE (A) FDR 3",
+        "fix": "LEE (A) FDR 4",
         "status": "a"
       },
       {
@@ -6767,7 +6785,7 @@
         "name": "McAteer",
         "team": "IPS",
         "pos": "MID",
-        "price": 4.3,
+        "price": 4.2,
         "xp": 0.0,
         "fix": "BHA (A) FDR 4",
         "status": "a"
@@ -7067,7 +7085,7 @@
         "name": "Calvert-Lewin",
         "team": "LEE",
         "pos": "FWD",
-        "price": 6.3,
+        "price": 6.4,
         "xp": 4.9,
         "fix": "FUL (H) FDR 2",
         "status": "a"
@@ -7477,7 +7495,7 @@
         "name": "Isak",
         "team": "LIV",
         "pos": "FWD",
-        "price": 9.4,
+        "price": 9.3,
         "xp": 3.33,
         "fix": "TOT (H) FDR 3",
         "status": "a"
@@ -7568,8 +7586,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 6.8,
-        "xp": 3.35,
-        "fix": "HUL (H) FDR 2",
+        "xp": 2.93,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7578,8 +7596,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 5.6,
-        "xp": 2.4,
-        "fix": "HUL (H) FDR 2",
+        "xp": 2.1,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7588,8 +7606,8 @@
         "team": "MCI",
         "pos": "GKP",
         "price": 5.4,
-        "xp": 2.5,
-        "fix": "HUL (H) FDR 2",
+        "xp": 2.19,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7599,7 +7617,7 @@
         "pos": "GKP",
         "price": 4.4,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7608,8 +7626,8 @@
         "team": "MCI",
         "pos": "DEF",
         "price": 6.2,
-        "xp": 0.69,
-        "fix": "HUL (H) FDR 2",
+        "xp": 0.6,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7618,8 +7636,8 @@
         "team": "MCI",
         "pos": "DEF",
         "price": 5.9,
-        "xp": 3.12,
-        "fix": "HUL (H) FDR 2",
+        "xp": 2.73,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7628,8 +7646,8 @@
         "team": "MCI",
         "pos": "DEF",
         "price": 5.9,
-        "xp": 2.09,
-        "fix": "HUL (H) FDR 2",
+        "xp": 1.83,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7638,8 +7656,8 @@
         "team": "MCI",
         "pos": "DEF",
         "price": 5.5,
-        "xp": 0.91,
-        "fix": "HUL (H) FDR 2",
+        "xp": 0.79,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7648,8 +7666,8 @@
         "team": "MCI",
         "pos": "DEF",
         "price": 5.5,
-        "xp": 2.97,
-        "fix": "HUL (H) FDR 2",
+        "xp": 2.6,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7659,7 +7677,7 @@
         "pos": "DEF",
         "price": 5.1,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7668,8 +7686,8 @@
         "team": "MCI",
         "pos": "DEF",
         "price": 5.3,
-        "xp": 1.88,
-        "fix": "HUL (H) FDR 2",
+        "xp": 1.65,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7679,7 +7697,7 @@
         "pos": "DEF",
         "price": 5.0,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "u"
       },
       {
@@ -7689,7 +7707,7 @@
         "pos": "DEF",
         "price": 4.3,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7699,7 +7717,7 @@
         "pos": "DEF",
         "price": 4.4,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7708,8 +7726,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 8.1,
-        "xp": 1.21,
-        "fix": "HUL (H) FDR 2",
+        "xp": 1.06,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7718,8 +7736,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 6.8,
-        "xp": 0.25,
-        "fix": "HUL (H) FDR 2",
+        "xp": 0.22,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7728,8 +7746,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 7.5,
-        "xp": 0.18,
-        "fix": "HUL (H) FDR 2",
+        "xp": 0.15,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7738,8 +7756,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 7.4,
-        "xp": 2.41,
-        "fix": "HUL (H) FDR 2",
+        "xp": 2.11,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7749,7 +7767,7 @@
         "pos": "MID",
         "price": 6.5,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "u"
       },
       {
@@ -7759,7 +7777,7 @@
         "pos": "MID",
         "price": 6.0,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "u"
       },
       {
@@ -7768,8 +7786,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 5.3,
-        "xp": 0.22,
-        "fix": "HUL (H) FDR 2",
+        "xp": 0.2,
+        "fix": "HUL (H) FDR 3",
         "status": "d"
       },
       {
@@ -7779,7 +7797,7 @@
         "pos": "MID",
         "price": 4.9,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "u"
       },
       {
@@ -7789,7 +7807,7 @@
         "pos": "MID",
         "price": 5.0,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "u"
       },
       {
@@ -7799,7 +7817,7 @@
         "pos": "MID",
         "price": 4.5,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "u"
       },
       {
@@ -7809,7 +7827,7 @@
         "pos": "MID",
         "price": 4.9,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "u"
       },
       {
@@ -7818,8 +7836,8 @@
         "team": "MCI",
         "pos": "FWD",
         "price": 15.8,
-        "xp": 7.04,
-        "fix": "HUL (H) FDR 2",
+        "xp": 6.16,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7828,8 +7846,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 6.2,
-        "xp": 3.06,
-        "fix": "HUL (H) FDR 2",
+        "xp": 2.68,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7839,7 +7857,7 @@
         "pos": "GKP",
         "price": 4.9,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7848,8 +7866,8 @@
         "team": "MCI",
         "pos": "MID",
         "price": 5.5,
-        "xp": 1.65,
-        "fix": "HUL (H) FDR 2",
+        "xp": 1.44,
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7859,7 +7877,7 @@
         "pos": "MID",
         "price": 4.3,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7869,7 +7887,7 @@
         "pos": "DEF",
         "price": 3.9,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7879,7 +7897,7 @@
         "pos": "MID",
         "price": 6.0,
         "xp": 0.01,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7889,7 +7907,7 @@
         "pos": "MID",
         "price": 4.4,
         "xp": 0.0,
-        "fix": "HUL (H) FDR 2",
+        "fix": "HUL (H) FDR 3",
         "status": "a"
       },
       {
@@ -7898,7 +7916,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 5.6,
-        "xp": 1.05,
+        "xp": 1.38,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -7918,7 +7936,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 4.6,
-        "xp": 0.22,
+        "xp": 0.41,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -7938,7 +7956,7 @@
         "team": "MUN",
         "pos": "GKP",
         "price": 4.7,
-        "xp": 0.66,
+        "xp": 0.89,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -7968,7 +7986,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 5.7,
-        "xp": 0.45,
+        "xp": 0.55,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -7978,9 +7996,9 @@
         "team": "MUN",
         "pos": "DEF",
         "price": 4.9,
-        "xp": 0.49,
+        "xp": 0.36,
         "fix": "ARS (A) FDR 5",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 417,
@@ -7988,7 +8006,7 @@
         "team": "MUN",
         "pos": "DEF",
         "price": 4.7,
-        "xp": 0.49,
+        "xp": 0.72,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -7998,7 +8016,7 @@
         "team": "MUN",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 0.34,
+        "xp": 0.67,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8028,7 +8046,7 @@
         "team": "MUN",
         "pos": "DEF",
         "price": 4.2,
-        "xp": 0.04,
+        "xp": 0.1,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8048,7 +8066,7 @@
         "team": "MUN",
         "pos": "DEF",
         "price": 4.2,
-        "xp": 0.68,
+        "xp": 1.01,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8078,7 +8096,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 11.7,
-        "xp": 2.16,
+        "xp": 3.04,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8088,7 +8106,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 7.6,
-        "xp": 0.9,
+        "xp": 1.79,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8098,9 +8116,9 @@
         "team": "MUN",
         "pos": "MID",
         "price": 7.8,
-        "xp": 0.83,
+        "xp": 0.62,
         "fix": "ARS (A) FDR 5",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 429,
@@ -8108,9 +8126,9 @@
         "team": "MUN",
         "pos": "MID",
         "price": 6.8,
-        "xp": 0.0,
+        "xp": 0.13,
         "fix": "ARS (A) FDR 5",
-        "status": "d"
+        "status": "a"
       },
       {
         "id": 430,
@@ -8118,7 +8136,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 5.4,
-        "xp": 0.22,
+        "xp": 0.49,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8128,7 +8146,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 5.7,
-        "xp": 0.25,
+        "xp": 0.26,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8138,9 +8156,9 @@
         "team": "MUN",
         "pos": "MID",
         "price": 5.5,
-        "xp": 0.6,
+        "xp": 0.89,
         "fix": "ARS (A) FDR 5",
-        "status": "d"
+        "status": "a"
       },
       {
         "id": 433,
@@ -8168,7 +8186,7 @@
         "team": "MUN",
         "pos": "MID",
         "price": 4.9,
-        "xp": 0.02,
+        "xp": 0.06,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8218,7 +8236,7 @@
         "team": "MUN",
         "pos": "FWD",
         "price": 5.3,
-        "xp": 0.44,
+        "xp": 0.6,
         "fix": "ARS (A) FDR 5",
         "status": "a"
       },
@@ -8231,6 +8249,16 @@
         "xp": 0.0,
         "fix": "ARS (A) FDR 5",
         "status": "u"
+      },
+      {
+        "id": 683,
+        "name": "Armer",
+        "team": "MUN",
+        "pos": "DEF",
+        "price": 4.0,
+        "xp": 0.0,
+        "fix": "ARS (A) FDR 5",
+        "status": "a"
       },
       {
         "id": 405,
@@ -9358,7 +9386,7 @@
         "team": "SUN",
         "pos": "DEF",
         "price": 5.3,
-        "xp": 3.63,
+        "xp": 3.67,
         "fix": "CRY (H) FDR 2",
         "status": "a"
       },
@@ -9418,7 +9446,7 @@
         "team": "SUN",
         "pos": "DEF",
         "price": 3.9,
-        "xp": 4.69,
+        "xp": 4.78,
         "fix": "CRY (H) FDR 2",
         "status": "a"
       },
@@ -9558,7 +9586,7 @@
         "team": "SUN",
         "pos": "FWD",
         "price": 5.3,
-        "xp": 2.27,
+        "xp": 2.28,
         "fix": "CRY (H) FDR 2",
         "status": "d"
       },
@@ -9578,7 +9606,7 @@
         "team": "SUN",
         "pos": "MID",
         "price": 4.4,
-        "xp": 3.34,
+        "xp": 3.35,
         "fix": "CRY (H) FDR 2",
         "status": "a"
       },
@@ -9654,15 +9682,15 @@
         "web_name": "Haaland",
         "position": "FWD",
         "on_bench": false,
-        "fixtures": "HUL (H) FDR 2",
-        "expected_points": 7.04,
+        "fixtures": "HUL (H) FDR 3",
+        "expected_points": 6.16,
         "form": 7.25,
         "season_ppg": 6.73,
         "threat": 3.5,
         "minutes_security": 1.0,
-        "fixture_factor": 1.2,
+        "fixture_factor": 1.05,
         "availability": 1.0,
-        "reason": "6.7 pts/game this season, 7.2 in last 4; easy fixture; xGI 0.88/GW"
+        "reason": "6.7 pts/game this season, 7.2 in last 4; average fixture; xGI 0.88/GW"
       },
       {
         "gameweek": 16,
@@ -9672,14 +9700,14 @@
         "position": "MID",
         "on_bench": false,
         "fixtures": "IPS (H) FDR 2",
-        "expected_points": 5.65,
+        "expected_points": 5.68,
         "form": 4.5,
         "season_ppg": 6.13,
-        "threat": 2.47,
+        "threat": 2.56,
         "minutes_security": 1.0,
         "fixture_factor": 1.2,
         "availability": 1.0,
-        "reason": "6.1 pts/game this season, 4.5 in last 4; easy fixture; xGI 0.60/GW"
+        "reason": "6.1 pts/game this season, 4.5 in last 4; easy fixture; xGI 0.61/GW"
       },
       {
         "gameweek": 16,
@@ -9706,14 +9734,14 @@
         "position": "DEF",
         "on_bench": false,
         "fixtures": "IPS (H) FDR 2",
-        "expected_points": 4.67,
+        "expected_points": 4.71,
         "form": 3.75,
         "season_ppg": 6.07,
-        "threat": 2.15,
+        "threat": 2.3,
         "minutes_security": 0.88,
         "fixture_factor": 1.2,
         "availability": 1.0,
-        "reason": "6.1 pts/game this season, 3.8 in last 4; easy fixture; xGI 0.47/GW"
+        "reason": "6.1 pts/game this season, 3.8 in last 4; easy fixture; xGI 0.50/GW"
       },
       {
         "gameweek": 16,
@@ -9752,23 +9780,6 @@
       {
         "gameweek": 16,
         "rank": 7,
-        "player_id": 249,
-        "web_name": "Barry",
-        "position": "FWD",
-        "on_bench": false,
-        "fixtures": "NFO (A) FDR 2",
-        "expected_points": 4.0,
-        "form": 4.25,
-        "season_ppg": 4.93,
-        "threat": 1.85,
-        "minutes_security": 0.9,
-        "fixture_factor": 1.15,
-        "availability": 1.0,
-        "reason": "4.9 pts/game this season, 4.2 in last 4; easy fixture; xGI 0.47/GW"
-      },
-      {
-        "gameweek": 16,
-        "rank": 8,
         "player_id": 566,
         "web_name": "Silva",
         "position": "DEF",
@@ -9777,7 +9788,7 @@
         "expected_points": 3.83,
         "form": 4.0,
         "season_ppg": 4.27,
-        "threat": 0.87,
+        "threat": 0.86,
         "minutes_security": 1.0,
         "fixture_factor": 1.2,
         "availability": 1.0,
@@ -9785,7 +9796,7 @@
       },
       {
         "gameweek": 16,
-        "rank": 9,
+        "rank": 8,
         "player_id": 79,
         "web_name": "Evanilson",
         "position": "FWD",
@@ -9794,11 +9805,28 @@
         "expected_points": 3.81,
         "form": 3.25,
         "season_ppg": 5.33,
-        "threat": 0.75,
+        "threat": 0.73,
         "minutes_security": 0.9,
         "fixture_factor": 1.2,
         "availability": 1.0,
         "reason": "5.3 pts/game this season, 3.2 in last 4; easy fixture"
+      },
+      {
+        "gameweek": 16,
+        "rank": 9,
+        "player_id": 249,
+        "web_name": "Barry",
+        "position": "FWD",
+        "on_bench": false,
+        "fixtures": "NFO (A) FDR 3",
+        "expected_points": 3.47,
+        "form": 4.25,
+        "season_ppg": 4.93,
+        "threat": 1.85,
+        "minutes_security": 0.9,
+        "fixture_factor": 1.0,
+        "availability": 1.0,
+        "reason": "4.9 pts/game this season, 4.2 in last 4; average fixture; xGI 0.47/GW"
       },
       {
         "gameweek": 16,
@@ -9808,10 +9836,10 @@
         "position": "MID",
         "on_bench": true,
         "fixtures": "COV (H) FDR 2",
-        "expected_points": 3.33,
+        "expected_points": 3.31,
         "form": 3.75,
         "season_ppg": 5.4,
-        "threat": 1.12,
+        "threat": 1.06,
         "minutes_security": 0.73,
         "fixture_factor": 1.2,
         "availability": 1.0,
@@ -9842,18 +9870,35 @@
         "position": "MID",
         "on_bench": false,
         "fixtures": "ARS (A) FDR 5",
-        "expected_points": 2.16,
-        "form": 5.25,
-        "season_ppg": 5.23,
-        "threat": 1.51,
-        "minutes_security": 0.75,
+        "expected_points": 3.04,
+        "form": 6.0,
+        "season_ppg": 5.07,
+        "threat": 2.04,
+        "minutes_security": 1.0,
         "fixture_factor": 0.7,
         "availability": 1.0,
-        "reason": "5.2 pts/game this season, 5.2 in last 4; tough fixture; xGI 0.41/GW"
+        "reason": "5.1 pts/game this season, 6.0 in last 4; tough fixture; xGI 0.57/GW"
       },
       {
         "gameweek": 16,
         "rank": 13,
+        "player_id": 31,
+        "web_name": "Konsa",
+        "position": "DEF",
+        "on_bench": true,
+        "fixtures": "MUN (H) FDR 2",
+        "expected_points": 1.67,
+        "form": 1.0,
+        "season_ppg": 5.17,
+        "threat": 0.02,
+        "minutes_security": 0.5,
+        "fixture_factor": 1.2,
+        "availability": 1.0,
+        "reason": "5.2 pts/game this season, 1.0 in last 4; easy fixture; minutes at risk"
+      },
+      {
+        "gameweek": 16,
+        "rank": 14,
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF",
@@ -9867,23 +9912,6 @@
         "fixture_factor": 0.85,
         "availability": 1.0,
         "reason": "5.1 pts/game this season, 2.2 in last 4; tough fixture; minutes at risk"
-      },
-      {
-        "gameweek": 16,
-        "rank": 14,
-        "player_id": 31,
-        "web_name": "Konsa",
-        "position": "DEF",
-        "on_bench": true,
-        "fixtures": "MUN (H) FDR 3",
-        "expected_points": 1.46,
-        "form": 1.0,
-        "season_ppg": 5.17,
-        "threat": 0.02,
-        "minutes_security": 0.5,
-        "fixture_factor": 1.05,
-        "availability": 1.0,
-        "reason": "5.2 pts/game this season, 1.0 in last 4; average fixture; minutes at risk"
       },
       {
         "gameweek": 16,
@@ -9919,16 +9947,16 @@
       },
       {
         "gameweek": 4,
-        "picker_captain": "Jo\u00e3o Pedro",
-        "picker_expected": 6.84,
-        "picker_points": 12.0,
+        "picker_captain": "Haaland",
+        "picker_expected": 6.73,
+        "picker_points": 9.0,
         "my_captain": "Palmer",
         "my_points": 5.0,
         "best_captain": "Gro\u00df",
         "best_points": 17.0,
-        "picker_vs_me": 7.0,
+        "picker_vs_me": 4.0,
         "my_regret": 12.0,
-        "picker_regret": 5.0
+        "picker_regret": 8.0
       },
       {
         "gameweek": 5,
@@ -9997,16 +10025,16 @@
       },
       {
         "gameweek": 10,
-        "picker_captain": "Haaland",
-        "picker_expected": 6.62,
-        "picker_points": 2.0,
+        "picker_captain": "Evanilson",
+        "picker_expected": 5.8,
+        "picker_points": 9.0,
         "my_captain": "Haaland",
         "my_points": 2.0,
         "best_captain": "Barry",
         "best_points": 16.0,
-        "picker_vs_me": 0.0,
+        "picker_vs_me": 7.0,
         "my_regret": 14.0,
-        "picker_regret": 14.0
+        "picker_regret": 7.0
       },
       {
         "gameweek": 11,
@@ -10023,16 +10051,16 @@
       },
       {
         "gameweek": 12,
-        "picker_captain": "Gro\u00df",
-        "picker_expected": 5.08,
-        "picker_points": 2.0,
+        "picker_captain": "Evanilson",
+        "picker_expected": 5.85,
+        "picker_points": 7.0,
         "my_captain": "De Cuyper",
         "my_points": 2.0,
         "best_captain": "Tavernier",
         "best_points": 10.0,
-        "picker_vs_me": 0.0,
+        "picker_vs_me": 5.0,
         "my_regret": 8.0,
-        "picker_regret": 8.0
+        "picker_regret": 3.0
       },
       {
         "gameweek": 13,
@@ -10049,8 +10077,8 @@
       },
       {
         "gameweek": 14,
-        "picker_captain": "Evanilson",
-        "picker_expected": 5.39,
+        "picker_captain": "Wirtz",
+        "picker_expected": 5.06,
         "picker_points": 2.0,
         "my_captain": "Haaland",
         "my_points": 6.0,
@@ -10062,28 +10090,28 @@
       },
       {
         "gameweek": 15,
-        "picker_captain": "Wirtz",
-        "picker_expected": 5.3,
-        "picker_points": 3.0,
+        "picker_captain": "Haaland",
+        "picker_expected": 5.78,
+        "picker_points": 6.0,
         "my_captain": "Haaland",
         "my_points": 6.0,
         "best_captain": "Trafford",
         "best_points": 11.0,
-        "picker_vs_me": -3.0,
+        "picker_vs_me": 0.0,
         "my_regret": 5.0,
-        "picker_regret": 8.0
+        "picker_regret": 5.0
       }
     ],
     "summary": {
       "gameweeks": 13,
       "from_gw": 3,
       "to_gw": 15,
-      "picker_points": 69.0,
+      "picker_points": 81.0,
       "my_points": 64.0,
       "best_points": 157.0,
-      "picker_gain": 5.0,
-      "picker_better_weeks": 4,
-      "picker_worse_weeks": 3,
+      "picker_gain": 17.0,
+      "picker_better_weeks": 6,
+      "picker_worse_weeks": 2,
       "picker_hits": 1,
       "my_hits": 2
     }
@@ -10120,18 +10148,18 @@
         "web_name": "De Cuyper",
         "position": "DEF",
         "fixtures": "IPS (H) FDR 2",
-        "expected_points": 4.67,
+        "expected_points": 4.71,
         "starts": true,
         "is_captain": false,
         "is_vice_captain": false,
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
+        "rival": "Konsa",
         "margin": 3.04,
         "minutes_security": 0.88,
         "availability": 1.0,
-        "reason": "6.1 pts/game this season, 3.8 in last 4; easy fixture; xGI 0.47/GW"
+        "reason": "6.1 pts/game this season, 3.8 in last 4; easy fixture; xGI 0.50/GW"
       },
       {
         "gameweek": 16,
@@ -10148,8 +10176,8 @@
         "currently_starting": false,
         "change": "Start him",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 2.2,
+        "rival": "Konsa",
+        "margin": 2.16,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "4.3 pts/game this season, 4.0 in last 4; easy fixture"
@@ -10169,8 +10197,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 1.57,
+        "rival": "Konsa",
+        "margin": 1.53,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "4.7 pts/game this season, 6.0 in last 4; tough fixture"
@@ -10183,7 +10211,7 @@
         "web_name": "Gro\u00df",
         "position": "MID",
         "fixtures": "IPS (H) FDR 2",
-        "expected_points": 5.65,
+        "expected_points": 5.68,
         "starts": true,
         "is_captain": false,
         "is_vice_captain": true,
@@ -10191,10 +10219,10 @@
         "change": "",
         "borderline": false,
         "rival": "B.Fernandes",
-        "margin": 3.49,
+        "margin": 2.64,
         "minutes_security": 1.0,
         "availability": 1.0,
-        "reason": "6.1 pts/game this season, 4.5 in last 4; easy fixture; xGI 0.60/GW"
+        "reason": "6.1 pts/game this season, 4.5 in last 4; easy fixture; xGI 0.61/GW"
       },
       {
         "gameweek": 16,
@@ -10212,7 +10240,7 @@
         "change": "",
         "borderline": false,
         "rival": "B.Fernandes",
-        "margin": 2.79,
+        "margin": 1.91,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "4.8 pts/game this season, 6.5 in last 4; average fixture; xGI 0.76/GW"
@@ -10233,7 +10261,7 @@
         "change": "",
         "borderline": false,
         "rival": "B.Fernandes",
-        "margin": 2.5,
+        "margin": 1.62,
         "minutes_security": 0.97,
         "availability": 1.0,
         "reason": "5.5 pts/game this season, 5.5 in last 4; average fixture; xGI 0.63/GW"
@@ -10246,18 +10274,18 @@
         "web_name": "Tavernier",
         "position": "MID",
         "fixtures": "COV (H) FDR 2",
-        "expected_points": 3.33,
+        "expected_points": 3.31,
         "starts": true,
         "is_captain": false,
         "is_vice_captain": false,
         "currently_starting": false,
         "change": "Start him",
-        "borderline": false,
+        "borderline": true,
         "rival": "B.Fernandes",
-        "margin": 1.17,
+        "margin": 0.27,
         "minutes_security": 0.73,
         "availability": 1.0,
-        "reason": "5.4 pts/game this season, 3.8 in last 4; easy fixture"
+        "reason": "Close call: starts over B.Fernandes by 0.3 xP. Easier fixture (COV (H) FDR 2); B.Fernandes has better form (6.0 pts in last 4)."
       },
       {
         "gameweek": 16,
@@ -10266,8 +10294,8 @@
         "player_id": 411,
         "web_name": "Haaland",
         "position": "FWD",
-        "fixtures": "HUL (H) FDR 2",
-        "expected_points": 7.04,
+        "fixtures": "HUL (H) FDR 3",
+        "expected_points": 6.16,
         "starts": true,
         "is_captain": true,
         "is_vice_captain": false,
@@ -10275,35 +10303,14 @@
         "change": "",
         "borderline": false,
         "rival": "B.Fernandes",
-        "margin": 4.88,
+        "margin": 3.12,
         "minutes_security": 1.0,
         "availability": 1.0,
-        "reason": "6.7 pts/game this season, 7.2 in last 4; easy fixture; xGI 0.88/GW"
+        "reason": "6.7 pts/game this season, 7.2 in last 4; average fixture; xGI 0.88/GW"
       },
       {
         "gameweek": 16,
         "slot": 10,
-        "role": "Start",
-        "player_id": 249,
-        "web_name": "Barry",
-        "position": "FWD",
-        "fixtures": "NFO (A) FDR 2",
-        "expected_points": 4.0,
-        "starts": true,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "",
-        "borderline": false,
-        "rival": "B.Fernandes",
-        "margin": 1.84,
-        "minutes_security": 0.9,
-        "availability": 1.0,
-        "reason": "4.9 pts/game this season, 4.2 in last 4; easy fixture; xGI 0.47/GW"
-      },
-      {
-        "gameweek": 16,
-        "slot": 11,
         "role": "Start",
         "player_id": 79,
         "web_name": "Evanilson",
@@ -10315,12 +10322,33 @@
         "is_vice_captain": false,
         "currently_starting": true,
         "change": "",
-        "borderline": false,
+        "borderline": true,
         "rival": "B.Fernandes",
-        "margin": 1.65,
+        "margin": 0.77,
         "minutes_security": 0.9,
         "availability": 1.0,
-        "reason": "5.3 pts/game this season, 3.2 in last 4; easy fixture"
+        "reason": "Close call: starts over B.Fernandes by 0.8 xP. Easier fixture (COV (H) FDR 2); B.Fernandes has better form (6.0 pts in last 4)."
+      },
+      {
+        "gameweek": 16,
+        "slot": 11,
+        "role": "Start",
+        "player_id": 249,
+        "web_name": "Barry",
+        "position": "FWD",
+        "fixtures": "NFO (A) FDR 3",
+        "expected_points": 3.47,
+        "starts": true,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "",
+        "borderline": true,
+        "rival": "B.Fernandes",
+        "margin": 0.43,
+        "minutes_security": 0.9,
+        "availability": 1.0,
+        "reason": "Close call: starts over B.Fernandes by 0.4 xP. Easier fixture (NFO (A) FDR 3); B.Fernandes has better form (6.0 pts in last 4)."
       },
       {
         "gameweek": 16,
@@ -10351,23 +10379,44 @@
         "web_name": "B.Fernandes",
         "position": "MID",
         "fixtures": "ARS (A) FDR 5",
-        "expected_points": 2.16,
+        "expected_points": 3.04,
         "starts": false,
         "is_captain": false,
         "is_vice_captain": false,
         "currently_starting": true,
         "change": "Bench him",
-        "borderline": false,
+        "borderline": true,
         "rival": "Tavernier",
-        "margin": 1.17,
-        "minutes_security": 0.75,
+        "margin": 0.27,
+        "minutes_security": 1.0,
         "availability": 1.0,
-        "reason": "5.2 pts/game this season, 5.2 in last 4; tough fixture; xGI 0.41/GW"
+        "reason": "Close call: 0.3 xP behind Tavernier. Easier fixture (COV (H) FDR 2); B.Fernandes has better form (6.0 pts in last 4)."
       },
       {
         "gameweek": 16,
         "slot": 14,
         "role": "Bench 2",
+        "player_id": 31,
+        "web_name": "Konsa",
+        "position": "DEF",
+        "fixtures": "MUN (H) FDR 2",
+        "expected_points": 1.67,
+        "starts": false,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": false,
+        "change": "",
+        "borderline": false,
+        "rival": "Hall",
+        "margin": 1.53,
+        "minutes_security": 0.5,
+        "availability": 1.0,
+        "reason": "5.2 pts/game this season, 1.0 in last 4; easy fixture; minutes at risk"
+      },
+      {
+        "gameweek": 16,
+        "slot": 15,
+        "role": "Bench 3",
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF",
@@ -10384,27 +10433,6 @@
         "minutes_security": 0.62,
         "availability": 1.0,
         "reason": "5.1 pts/game this season, 2.2 in last 4; tough fixture; minutes at risk"
-      },
-      {
-        "gameweek": 16,
-        "slot": 15,
-        "role": "Bench 3",
-        "player_id": 31,
-        "web_name": "Konsa",
-        "position": "DEF",
-        "fixtures": "MUN (H) FDR 3",
-        "expected_points": 1.46,
-        "starts": false,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": false,
-        "change": "",
-        "borderline": false,
-        "rival": "Hall",
-        "margin": 1.74,
-        "minutes_security": 0.5,
-        "availability": 1.0,
-        "reason": "5.2 pts/game this season, 1.0 in last 4; average fixture; minutes at risk"
       }
     ],
     "backtest": [
@@ -10459,13 +10487,13 @@
         "my_xi_points": 78.0,
         "my_bench_points": 20.0,
         "official_bench_points": 20,
-        "decider_xi_points": 71.0,
-        "decider_bench_points": 27.0,
+        "decider_xi_points": 75.0,
+        "decider_bench_points": 23.0,
         "best_xi_points": 92.0,
         "best_bench_points": 6.0,
-        "decider_vs_me": -7.0,
+        "decider_vs_me": -3.0,
         "decider_started": "Jo\u00e3o Pedro (12), Thomas (4)",
-        "decider_benched": "Dewsbury-Hall (13), Cherki (10)",
+        "decider_benched": "Dewsbury-Hall (13), Barry (6)",
         "decider_auto_subs": 0
       },
       {
@@ -10474,11 +10502,11 @@
         "my_xi_points": 60.0,
         "my_bench_points": 7.0,
         "official_bench_points": 7,
-        "decider_xi_points": 56.0,
-        "decider_bench_points": 11.0,
+        "decider_xi_points": 55.0,
+        "decider_bench_points": 12.0,
         "best_xi_points": 63.0,
         "best_bench_points": 4.0,
-        "decider_vs_me": -4.0,
+        "decider_vs_me": -5.0,
         "decider_started": "Hall (4), Cherki (0)",
         "decider_benched": "Konsa (9), Barry (2)",
         "decider_auto_subs": 1
@@ -10519,13 +10547,13 @@
         "my_xi_points": 64.0,
         "my_bench_points": 23.0,
         "official_bench_points": 23,
-        "decider_xi_points": 72.0,
-        "decider_bench_points": 15.0,
+        "decider_xi_points": 68.0,
+        "decider_bench_points": 19.0,
         "best_xi_points": 81.0,
         "best_bench_points": 6.0,
-        "decider_vs_me": 8.0,
+        "decider_vs_me": 4.0,
         "decider_started": "Gro\u00df (10)",
-        "decider_benched": "Palmer (2)",
+        "decider_benched": "Calafiori (6)",
         "decider_auto_subs": 0
       },
       {
@@ -10564,13 +10592,13 @@
         "my_xi_points": 45.0,
         "my_bench_points": 3.0,
         "official_bench_points": 3,
-        "decider_xi_points": 45.0,
-        "decider_bench_points": 3.0,
+        "decider_xi_points": 40.0,
+        "decider_bench_points": 8.0,
         "best_xi_points": 47.0,
         "best_bench_points": 1.0,
-        "decider_vs_me": 0.0,
-        "decider_started": "",
-        "decider_benched": "",
+        "decider_vs_me": -5.0,
+        "decider_started": "Gro\u00df (3)",
+        "decider_benched": "Gibbs-White (8)",
         "decider_auto_subs": 0
       },
       {
@@ -10594,15 +10622,15 @@
       "from_gw": 3,
       "to_gw": 14,
       "my_bench_points": 113.0,
-      "decider_bench_points": 105.0,
+      "decider_bench_points": 111.0,
       "best_bench_points": 35.0,
-      "points_saved": 8.0,
+      "points_saved": 2.0,
       "max_saveable": 78.0,
       "decider_better_weeks": 5,
-      "decider_worse_weeks": 4,
-      "same_weeks": 3,
-      "next_gw_xp_decider": 49.48,
-      "next_gw_xp_current": 46.11,
+      "decider_worse_weeks": 5,
+      "same_weeks": 2,
+      "next_gw_xp_decider": 48.12,
+      "next_gw_xp_current": 45.65,
       "next_gw_changes": 2
     }
   }
