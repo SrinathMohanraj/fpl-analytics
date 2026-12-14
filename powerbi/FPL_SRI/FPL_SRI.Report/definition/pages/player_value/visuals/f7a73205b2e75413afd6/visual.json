@@ -32,25 +32,6 @@
             }
           ]
         },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_player"
-                    }
-                  },
-                  "Property": "position"
-                }
-              },
-              "queryRef": "dim_player.position",
-              "nativeQueryRef": "position",
-              "displayName": "Position"
-            }
-          ]
-        },
         "X": {
           "projections": [
             {
@@ -88,25 +69,6 @@
               "displayName": "Points per 90"
             }
           ]
-        },
-        "Size": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
-                  "Property": "Starts (min starts)"
-                }
-              },
-              "queryRef": "_Measures.Starts (min starts)",
-              "nativeQueryRef": "Starts (min starts)",
-              "displayName": "Starts"
-            }
-          ]
         }
       }
     },
@@ -124,7 +86,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Price vs points per 90 (bigger dot = more starts)'"
+                  "Value": "'Price vs points per 90 (purple GKP, blue DEF, orange MID, green FWD, red = found)'"
                 }
               }
             }
@@ -132,6 +94,39 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_Measures"
+                        }
+                      },
+                      "Property": "Dot Colour"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
   }
 }

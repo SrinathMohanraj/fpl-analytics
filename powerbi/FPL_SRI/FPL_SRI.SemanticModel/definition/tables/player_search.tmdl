@@ -1,0 +1,16 @@
+table 'Player Search'
+	lineageTag: 8ae31a86-b5b0-48d3-b9cf-f5e34b7d235d
+
+	column Player
+		dataType: string
+		lineageTag: 4bc6c272-3bdd-40c3-92ae-9db935d6aff8
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Player]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Player Search' = calculated
+		mode: import
+		source = DISTINCT ( SELECTCOLUMNS ( dim_player, "Player", dim_player[Player Label] ) )
+
