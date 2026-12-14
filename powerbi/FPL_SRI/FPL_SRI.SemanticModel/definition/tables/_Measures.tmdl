@@ -192,6 +192,31 @@ table _Measures
 		formatString: 0.00
 		lineageTag: 9cb80ede-ff6f-491b-b688-a165d72996df
 
+	measure 'Search Match' =
+			IF (
+			    ISFILTERED ( 'Player Search'[Player] )
+			        && SELECTEDVALUE ( dim_player[Player Label] ) IN VALUES ( 'Player Search'[Player] ),
+			    1,
+			    0
+			)
+		formatString: 0
+		lineageTag: 5184971b-7bc7-41d1-927f-fd3145eb44d0
+
+	measure 'Dot Colour' =
+			IF (
+			    [Search Match] = 1,
+			    "#E0245E",
+			    SWITCH (
+			        SELECTEDVALUE ( dim_player[position] ),
+			        "GKP", "#8E5CC4",
+			        "DEF", "#3B6FD4",
+			        "MID", "#D9822B",
+			        "FWD", "#2A9D8F",
+			        "#999999"
+			    )
+			)
+		lineageTag: a187a62d-6fd7-4ca1-96bb-f5f2e5610188
+
 	measure 'Points per Million' = DIVIDE ( SUM ( dim_player[total_points] ), SUM ( dim_player[price_m] ) )
 		formatString: 0.00
 		lineageTag: 537aa8a2-db55-5ebe-9aeb-b3d245d8c658

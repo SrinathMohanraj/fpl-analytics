@@ -6,7 +6,7 @@
     "y": 12,
     "z": 0,
     "height": 70,
-    "width": 760,
+    "width": 560,
     "tabOrder": 0
   },
   "visual": {
@@ -30,7 +30,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Players with 270+ minutes and at least the minimum starts picked on the right (5 if none picked). Bigger dot = more starts.",
+                    "value": "270+ minutes and at least the minimum starts (5 if none picked). Pick names in Find players to turn them red.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#52514e"
