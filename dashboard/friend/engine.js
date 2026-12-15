@@ -35,10 +35,23 @@
   var WORKERS = 6;
 
   // ---- small helpers ----------------------------------------------------------
-  function r2(x) { return Math.round(x * 100) / 100; }
-  function rn(x, n) { var f = Math.pow(10, n); return Math.round(x * f) / f; }
+  // Python's rounding (ties go to the even digit: 7.25 -> "7.2"), so the
+  // numbers and reasons read exactly like the main dashboard's
+  function pyFixed(x, n) {
+    if (!isFinite(x)) return String(x);
+    var tail = Math.abs(x).toFixed(Math.min(100, n + 25));
+    tail = tail.slice(tail.indexOf(".") + 1 + n);
+    if (/^50*$/.test(tail)) {
+      var f = Math.pow(10, n), v = Math.floor(Math.abs(x) * f);
+      if (v % 2 === 1) v += 1;
+      return (x < 0 && v ? "-" : "") + (v / f).toFixed(n);
+    }
+    return x.toFixed(n);
+  }
+  function r2(x) { return Number(pyFixed(x, 2)); }
+  function rn(x, n) { return Number(pyFixed(x, n)); }
   function sum(a) { return a.reduce(function (s, x) { return s + x; }, 0); }
-  function fmtSigned1(x) { return (x >= 0 ? "+" : "") + x.toFixed(1); }
+  function fmtSigned1(x) { return (x >= 0 ? "+" : "") + pyFixed(x, 1); }
   function fmtSignedInt(x) { return (x >= 0 ? "+" : "-") + Math.abs(x).toLocaleString("en-GB"); }
 
   function fetchJson(url, ms) {
@@ -145,10 +158,10 @@
     if (r.availability === 0) return "Flagged injured or suspended";
     var parts = [];
     if (r.n_fixtures > 1) parts.push("Double gameweek");
-    parts.push(r.season_ppg.toFixed(1) + " pts/game this season, " + r.form.toFixed(1) + " in last " + FORM_WINDOW);
+    parts.push(pyFixed(r.season_ppg, 1) + " pts/game this season, " + pyFixed(r.form, 1) + " in last " + FORM_WINDOW);
     var ease = r.fdr <= 2 ? "easy" : (r.fdr >= 4 ? "tough" : "average");
     parts.push(ease + " fixture");
-    if (r.xg + r.xa >= 0.4) parts.push("xGI " + (r.xg + r.xa).toFixed(2) + "/GW");
+    if (r.xg + r.xa >= 0.4) parts.push("xGI " + pyFixed((r.xg + r.xa), 2) + "/GW");
     if (r.minutes_security < 0.7) parts.push("minutes at risk");
     if (r.availability > 0 && r.availability < 1) parts.push("injury doubt");
     return parts.join("; ");
@@ -251,15 +264,15 @@
     }
     if (Math.abs(a.minutes_security - b.minutes_security) >= 0.15) {
       var g2 = a.minutes_security > b.minutes_security ? a : b;
-      add(Math.abs(a.minutes_security - b.minutes_security) * 4, g2 === a, "surer of minutes (" + (g2.minutes_security * 90).toFixed(0) + " min avg)");
+      add(Math.abs(a.minutes_security - b.minutes_security) * 4, g2 === a, "surer of minutes (" + pyFixed((g2.minutes_security * 90), 0) + " min avg)");
     }
     if (Math.abs(a.season_ppg - b.season_ppg) >= 0.5) {
       var g3 = a.season_ppg > b.season_ppg ? a : b;
-      add(Math.abs(a.season_ppg - b.season_ppg), g3 === a, "better season (" + g3.season_ppg.toFixed(1) + " pts/game)");
+      add(Math.abs(a.season_ppg - b.season_ppg), g3 === a, "better season (" + pyFixed(g3.season_ppg, 1) + " pts/game)");
     }
     if (Math.abs(a.form - b.form) >= 1.0) {
       var g4 = a.form > b.form ? a : b;
-      add(Math.abs(a.form - b.form) * 0.5, g4 === a, "better form (" + g4.form.toFixed(1) + " pts in last " + FORM_WINDOW + ")");
+      add(Math.abs(a.form - b.form) * 0.5, g4 === a, "better form (" + pyFixed(g4.form, 1) + " pts in last " + FORM_WINDOW + ")");
     }
     if (Math.abs(a.threat - b.threat) >= 0.5) {
       var g5 = a.threat > b.threat ? a : b;
@@ -298,8 +311,8 @@
       var other = rows[rival[r.player_id]];
       if (out.borderline && other) {
         out.reason = r.starts
-          ? "Close call: starts over " + other.web_name + " by " + out.margin.toFixed(1) + " xP. " + cap(edge(r, other)) + "."
-          : "Close call: " + out.margin.toFixed(1) + " xP behind " + other.web_name + ". " + cap(edge(other, r)) + ".";
+          ? "Close call: starts over " + other.web_name + " by " + pyFixed(out.margin, 1) + " xP. " + cap(edge(r, other)) + "."
+          : "Close call: " + pyFixed(out.margin, 1) + " xP behind " + other.web_name + ". " + cap(edge(other, r)) + ".";
       } else if (r.position === "GKP" && !r.starts) {
         out.reason = "Backup keeper (only comes on if the starter doesn't play)";
       } else {
@@ -376,7 +389,7 @@
       var byPts = function (a, b) { return (pts[b] || 0) - (pts[a] || 0); };
       var swappedIn = Object.keys(pkXi).map(Number).filter(function (p) { return !myXi[p]; }).sort(byPts);
       var swappedOut = Object.keys(myXi).map(Number).filter(function (p) { return !pkXi[p]; }).sort(byPts);
-      var fmt = function (ids) { return ids.map(function (p) { return S.player(p).web_name + " (" + (pts[p] || 0).toFixed(0) + ")"; }).join(", "); };
+      var fmt = function (ids) { return ids.map(function (p) { return S.player(p).web_name + " (" + pyFixed((pts[p] || 0), 0) + ")"; }).join(", "); };
       var bestRows = sq.map(function (r) { return { player_id: r.player_id, position: r.position, actual: pts[r.player_id] || 0 }; });
       var bestLu = pickLineup(bestRows, "actual");
       var best = sum(bestLu.filter(function (r) { return r.starts; }).map(function (r) { return r.actual; }));
@@ -463,7 +476,7 @@
       applied.push({ out_id: outId, out_name: name(outId), in_id: inId, in_name: name(inId), sell_m: outPrice / 10, buy_m: inPrice / 10, source: src });
     });
     hist.bank = bank;
-    if (bank < 0) notes.push("Bank would be £" + (bank / 10).toFixed(1) + "m: these transfers cost more than the bank holds");
+    if (bank < 0) notes.push("Bank would be £" + pyFixed((bank / 10), 1) + "m: these transfers cost more than the bank holds");
     return { picks: picks, applied: applied, notes: notes };
   }
   function nextSquad(S, entryPicks, transfers, current) {
@@ -649,7 +662,7 @@
       cands.forEach(function (cd) {
         var c = proj[cd.id], inId = cd.id, gain = r2(cd.gain);
         var eoIn = eo[inId] || 0, eoOut = eo[outId] || 0, netGain = r2(gain - hit);
-        var reason = [c.xp.toFixed(1) + " vs " + o.xp.toFixed(1) + " expected pts over GW" + horizon[0] + "-" + horizon[horizon.length - 1]];
+        var reason = [pyFixed(c.xp, 1) + " vs " + pyFixed(o.xp, 1) + " expected pts over GW" + horizon[0] + "-" + horizon[horizon.length - 1]];
         if (gain < c.xp - o.xp - 0.5) reason.push("only part of that reaches my XI (bench cover)");
         if ((ow[inId] || 0) > 0) reason.push("top 10k: " + pct(ow[inId]) + " own, EO " + pct(eoIn));
         else reason.push("no one in the top-10k sample owns him");
