@@ -607,6 +607,18 @@
 <div class="tooltip" id="tooltip"></div>
 
 <script>
+// The friend page (friend/) reuses this dashboard for any team ID: it sets
+// window.FPL_SOURCE to build each data file in the browser instead of
+// reading dashboard/data/.
+function fplLoadData(name) {
+  if (typeof window.FPL_SOURCE === "function") return Promise.resolve(window.FPL_SOURCE(name));
+  return fetch("./data/" + name + ".json").then(function (r) {
+    if (!r.ok) throw new Error("no " + name + " data");
+    return r.json();
+  });
+}
+</script>
+<script>
 (function () {
   "use strict";
 
@@ -633,9 +645,10 @@
 
   function fmtInt(n) { return Number(n).toLocaleString("en-GB"); }
 
+  var FRIEND = typeof window.FPL_SOURCE === "function";
+
   // ---- load data ------------------------------------------------------
-  fetch("./data/dashboard.json")
-    .then(function (r) { if (!r.ok) throw new Error("no data"); return r.json(); })
+  fplLoadData("dashboard")
     .then(render)
     .catch(function (err) {
       document.getElementById("team-name").textContent = "No data yet";
@@ -964,7 +977,7 @@
     ns.pool.forEach(function (p) { pool[p.id] = p; });
     var base = ns.base_ids.slice();
     var saved = ns.squad_ids.slice();
-    var key = "fpl-picker-gw" + gw + "-" + base.join(".");
+    var key = "fpl-picker-" + (FRIEND ? "friend-" : "") + "gw" + gw + "-" + base.join(".");
     var squad = saved.slice();
     try {
       var stored = JSON.parse(localStorage.getItem(key) || "null");
@@ -1048,7 +1061,8 @@
         : "No transfers yet");
       parts.push("Bank <strong>£" + bank.toFixed(1) + "m</strong>" + (bank < 0 ? ' <span class="warn">(over budget)</span>' : ""));
       if (ft != null) parts.push("Free transfers: " + ft + (hit ? ' · <span class="warn">hit −' + hit + "</span>" : ""));
-      if (unsaved) parts.push('<span class="warn">Unsaved changes: only in this browser until you press “Save for the next refresh”.</span>');
+      if (unsaved) parts.push(FRIEND ? '<span class="warn">Your plan is kept in this browser only. Make the transfers on the FPL site when you\'re happy.</span>'
+        : '<span class="warn">Unsaved changes: only in this browser until you press “Save for the next refresh”.</span>');
       else if (ns.applied && ns.applied.length) parts.push("Saved transfers are already in the numbers above and in the captain picker, Starting XI decider and transfer suggester.");
       (ns.notes || []).forEach(function (n) { parts.push('<span class="warn">' + esc(n) + "</span>"); });
       document.getElementById("pick-status").innerHTML = parts.join(" · ");
@@ -1056,7 +1070,7 @@
       document.getElementById("pick-edit").textContent = editing ? "Done" : "Make transfers";
       document.getElementById("pick-reset").style.display = (unsaved || (editing && moves.length)) ? "" : "none";
       document.getElementById("pick-reset").textContent = unsaved ? "Undo my changes" : "Undo all transfers";
-      document.getElementById("pick-save").style.display = unsaved ? "" : "none";
+      document.getElementById("pick-save").style.display = unsaved && !FRIEND ? "" : "none";
       document.getElementById("pick-copy").style.display = moves.length ? "" : "none";
       drawReplacements(bank);
     }
@@ -1303,10 +1317,9 @@
   }
   function signed(n) { return n > 0 ? "+" + n : String(n); }
 
-  fetch("./data/rivals.json")
-    .then(function (r) { if (!r.ok) throw new Error("no rivals data"); return r.json(); })
+  fplLoadData("rivals")
     .then(function (d) {
-      if (!d.leagues || !d.leagues.length) return;
+      if (!d || !d.leagues || !d.leagues.length) return;
       data = d;
       document.getElementById("rival-panel").style.display = "";
       var sel = document.getElementById("league-select");
@@ -1478,8 +1491,7 @@
     return (n > 0 ? "+" : "") + v;
   }
 
-  fetch("./data/transfers.json")
-    .then(function (r) { if (!r.ok) throw new Error("no transfers data"); return r.json(); })
+  fplLoadData("transfers")
     .then(render)
     .catch(function (err) { console.info("Transfer suggester:", err.message); });
 

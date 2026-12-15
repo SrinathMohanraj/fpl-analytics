@@ -616,15 +616,22 @@ def run(raw: dict, my_entry_id: int, powerbi_dir: Path, out_paths: list[Path],
 
     # top-10k planner: trends, projected EO, inferred plans (failure-tolerant)
     from . import plans
+    planner_shared: dict = {}
     try:
         planner = plans.run(
             sample, own, proj, players, tables["fact_team_fixture"], tables["dim_team"],
             bootstrap, my_picks, next_gw, rpp, HAUL_POINTS, powerbi_dir,
             sell_fn=lambda picks, tr: selling_prices(picks, tr, bootstrap),
-            ft_estimate=free_transfers_estimate)
+            ft_estimate=free_transfers_estimate, shared=planner_shared)
     except Exception as exc:  # noqa: BLE001 - the suggester still works without it
         print(f"Top-10k planner skipped: {exc}")
         planner = None
+    # general top-10k data for the friend page (friend.py), without my team
+    try:
+        from . import friend
+        raw["_friend_top10k"] = friend.top10k_section(sample, own, proj, planner_shared or None)
+    except Exception as exc:  # noqa: BLE001
+        print(f"Friend page top-10k data skipped: {exc}")
 
     me = {"overall_rank": my_rank, "total_points": entry.get("summary_overall_points"),
           "bank_m": bank, "free_transfers": ft}

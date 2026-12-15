@@ -382,7 +382,7 @@ def _upsert(path: Path, new: pd.DataFrame, key: str, cols: list[str]) -> pd.Data
 def run(sample: dict, own: pd.DataFrame, proj: pd.DataFrame | None, players: pd.DataFrame,
         fixtures: pd.DataFrame, teams: pd.DataFrame, bootstrap: dict, my_picks: dict,
         next_gw: int | None, rpp: float | None, haul_points: int, powerbi_dir: Path,
-        sell_fn, ft_estimate, today: str | None = None) -> dict:
+        sell_fn, ft_estimate, today: str | None = None, shared: dict | None = None) -> dict:
     """Build every planner table and return the dashboard section."""
     my_squad = [pk["element"] for pk in my_picks["picks"]]
     daily = record_daily_fpl_transfers(bootstrap, next_gw, powerbi_dir / "fact_fpl_transfers_daily.csv", today)
@@ -395,6 +395,7 @@ def run(sample: dict, own: pd.DataFrame, proj: pd.DataFrame | None, players: pd.
     xeo = pd.DataFrame(columns=XEO_COLUMNS)
     summary = pd.DataFrame(columns=SUMMARY_COLUMNS)
     pairs: dict = {}
+    sim = None
     if proj is not None and not proj.empty:
         p = proj.set_index("player_id")
         sim, states, pairs = simulate(sample, p, players, next_gw, sell_fn, ft_estimate)
@@ -416,12 +417,22 @@ def run(sample: dict, own: pd.DataFrame, proj: pd.DataFrame | None, players: pd.
             "xeo", "eo_now", "predicted_in", "predicted_out", "my_multiplier", "exposure_pts",
             "haul_risk_ranks", "fpl_net_this_week"]
     movers = xeo.assign(net_pred=xeo["predicted_in"] - xeo["predicted_out"]) if not xeo.empty else xeo
+    method = {"roll_threshold": ROLL_THRESHOLD, "multi_threshold": MULTI_THRESHOLD,
+              "captain_temperature": CAPTAIN_TEMPERATURE, "swing_window": SWING_WINDOW}
+    gwt, dt = gw_trend(history), daily_trend(daily, next_gw)
+    pair_rows = [{"out": names.get(o, str(o)), "in": names.get(i, str(i)),
+                  "share": round(k / total, 3)} for (o, i), k in top_pairs]
+    if shared is not None:
+        # the general part, for the friend page (friend.py): no team of mine
+        from . import friend
+        shared.update(friend.planner_shared(sim, summary.to_dict(orient="records"), pair_rows,
+                                            gwt, dt, swings, method))
     return {
         "next_gameweek": next_gw,
         "method": {"roll_threshold": ROLL_THRESHOLD, "multi_threshold": MULTI_THRESHOLD,
                    "captain_temperature": CAPTAIN_TEMPERATURE, "swing_window": SWING_WINDOW},
-        "gw_trend": gw_trend(history),
-        "daily_trend": daily_trend(daily, next_gw),
+        "gw_trend": gwt,
+        "daily_trend": dt,
         "xeo": xeo[cols].head(25).to_dict(orient="records") if not xeo.empty else [],
         "threats": threats[cols].head(10).to_dict(orient="records") if not threats.empty else [],
         "expected_edge_pts": round(expected_edge, 2),
@@ -430,8 +441,7 @@ def run(sample: dict, own: pd.DataFrame, proj: pd.DataFrame | None, players: pd.
                            .to_dict(orient="records") if not movers.empty else []),
         "predicted_sells": (movers[movers["predicted_out"] > 0].nlargest(10, "predicted_out")[cols]
                             .to_dict(orient="records") if not movers.empty else []),
-        "predicted_pairs": [{"out": names.get(o, str(o)), "in": names.get(i, str(i)),
-                             "share": round(k / total, 3)} for (o, i), k in top_pairs],
+        "predicted_pairs": pair_rows,
         "fixture_swings": swings.to_dict(orient="records"),
         "summary": summary.to_dict(orient="records"),
     }
