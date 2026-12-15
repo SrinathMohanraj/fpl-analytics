@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:06:07.755820+00:00",
+  "generated_at": "2026-12-15T12:47:19.229329+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 15,
@@ -10660,20 +10660,35 @@
         "decider_started": "Gro\u00df (3)",
         "decider_benched": "Konsa (3)",
         "decider_auto_subs": 0
+      },
+      {
+        "gameweek": 15,
+        "squad_points": 54.0,
+        "my_xi_points": 52.0,
+        "my_bench_points": 2.0,
+        "official_bench_points": 2,
+        "decider_xi_points": 52.0,
+        "decider_bench_points": 2.0,
+        "best_xi_points": 52.0,
+        "best_bench_points": 2.0,
+        "decider_vs_me": 0.0,
+        "decider_started": "Van Hecke (0)",
+        "decider_benched": "Silva (2)",
+        "decider_auto_subs": 1
       }
     ],
     "summary": {
-      "gameweeks": 12,
+      "gameweeks": 13,
       "from_gw": 3,
-      "to_gw": 14,
-      "my_bench_points": 113.0,
-      "decider_bench_points": 111.0,
-      "best_bench_points": 35.0,
+      "to_gw": 15,
+      "my_bench_points": 115.0,
+      "decider_bench_points": 113.0,
+      "best_bench_points": 37.0,
       "points_saved": 2.0,
       "max_saveable": 78.0,
       "decider_better_weeks": 5,
       "decider_worse_weeks": 5,
-      "same_weeks": 2,
+      "same_weeks": 3,
       "next_gw_xp_decider": 48.12,
       "next_gw_xp_current": 47.85,
       "next_gw_changes": 1
