@@ -38,7 +38,18 @@ def run(entry_id: int, raw_dir: Path = DEFAULT_RAW_DIR,
     out = _process(entry_id, raw, processed_dir, is_demo=False)
     run_rivals(entry_id, raw, processed_dir, league_ids or [])
     run_transfers(entry_id, raw, processed_dir)
+    run_friend(raw)
     return out
+
+
+def run_friend(raw: dict) -> None:
+    """Shared data for the friend page (dashboard/friend/): everything that
+    doesn't depend on whose team it is. Never blocks the refresh."""
+    from . import friend
+    try:
+        friend.pipeline_step(raw, DASHBOARD_DATA_DIR)
+    except Exception as exc:  # noqa: BLE001 - log and carry on
+        print(f"Friend page data skipped: {exc}")
 
 
 def run_transfers(entry_id: int, raw: dict, processed_dir: Path) -> None:
@@ -176,13 +187,9 @@ def _process(entry_id: int, raw: dict, processed_dir: Path, is_demo: bool) -> Pa
     except Exception as exc:  # noqa: BLE001 - never block the main refresh
         print(f"Starting XI decider skipped: {exc}")
 
-    # Friend page (dashboard/friend/): expected points for every player, so
-    # anyone can score their own team in their browser. Public data only.
-    from . import friend
-    try:
-        friend.pipeline_step(raw, DASHBOARD_DATA_DIR)
-    except Exception as exc:  # noqa: BLE001 - never block the main refresh
-        print(f"Friend page projections skipped: {exc}")
+    # general tables the friend page shows as they are (no team of mine)
+    raw["_friend_common"] = {k: dashboard_payload[k] for k in (
+        "value_picks_overall", "value_picks_by_position", "differentials", "injury_watch")}
 
     out_path = processed_dir / "dashboard.json"
     payload_json = json.dumps(dashboard_payload, indent=2, default=str)
