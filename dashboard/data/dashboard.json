@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:09:43.904269+00:00",
+  "generated_at": "2026-12-15T12:06:07.755820+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 15,
@@ -7,12 +7,12 @@
     "manager_name": "Srinath M",
     "team_name": "Suiiii FC 2.0",
     "current_gameweek": 15,
-    "total_points": 963,
-    "overall_rank": 78872,
-    "rank_climbed": 319784,
+    "total_points": 965,
+    "overall_rank": 87242,
+    "rank_climbed": 311414,
     "team_value": 105.3,
     "bank": 1.0,
-    "total_bench_points_wasted": 134,
+    "total_bench_points_wasted": 132,
     "total_transfer_cost": 0,
     "best_gameweek": {
       "gw": 2,
@@ -124,10 +124,10 @@
     },
     {
       "gameweek": 15,
-      "points": 56,
-      "total_points": 963,
-      "overall_rank": 78872,
-      "bench_points": 4
+      "points": 58,
+      "total_points": 965,
+      "overall_rank": 87242,
+      "bench_points": 2
     }
   ],
   "bench_waste": [
@@ -203,8 +203,8 @@
     },
     {
       "gameweek": 15,
-      "bench_points": 4,
-      "cumulative_bench_points": 134
+      "bench_points": 2,
+      "cumulative_bench_points": 132
     }
   ],
   "current_squad": {
@@ -221,10 +221,10 @@
       },
       {
         "squad_slot": 2,
-        "element": 449,
+        "element": 566,
         "position": "DEF",
-        "web_name": "Hall",
-        "team_name": "Newcastle",
+        "web_name": "Silva",
+        "team_name": "Bournemouth",
         "price_m": 5.2,
         "multiplier": 1,
         "role": ""
@@ -241,11 +241,11 @@
       },
       {
         "squad_slot": 4,
-        "element": 112,
+        "element": 449,
         "position": "DEF",
-        "web_name": "Van Hecke",
-        "team_name": "Spurs",
-        "price_m": 5.3,
+        "web_name": "Hall",
+        "team_name": "Newcastle",
+        "price_m": 5.2,
         "multiplier": 1,
         "role": ""
       },
@@ -271,16 +271,6 @@
       },
       {
         "squad_slot": 7,
-        "element": 480,
-        "position": "MID",
-        "web_name": "Gibbs-White",
-        "team_name": "Nott'm Forest",
-        "price_m": 8.0,
-        "multiplier": 1,
-        "role": ""
-      },
-      {
-        "squad_slot": 8,
         "element": 366,
         "position": "MID",
         "web_name": "Wirtz",
@@ -290,17 +280,17 @@
         "role": ""
       },
       {
-        "squad_slot": 9,
-        "element": 249,
-        "position": "FWD",
-        "web_name": "Barry",
-        "team_name": "Everton",
-        "price_m": 5.7,
+        "squad_slot": 8,
+        "element": 480,
+        "position": "MID",
+        "web_name": "Gibbs-White",
+        "team_name": "Nott'm Forest",
+        "price_m": 8.0,
         "multiplier": 1,
         "role": ""
       },
       {
-        "squad_slot": 10,
+        "squad_slot": 9,
         "element": 79,
         "position": "FWD",
         "web_name": "Evanilson",
@@ -310,7 +300,7 @@
         "role": ""
       },
       {
-        "squad_slot": 11,
+        "squad_slot": 10,
         "element": 411,
         "position": "FWD",
         "web_name": "Haaland",
@@ -318,6 +308,16 @@
         "price_m": 15.8,
         "multiplier": 2,
         "role": "Captain"
+      },
+      {
+        "squad_slot": 11,
+        "element": 249,
+        "position": "FWD",
+        "web_name": "Barry",
+        "team_name": "Everton",
+        "price_m": 5.7,
+        "multiplier": 1,
+        "role": ""
       }
     ],
     "bench": [
@@ -353,11 +353,11 @@
       },
       {
         "squad_slot": 15,
-        "element": 566,
+        "element": 112,
         "position": "DEF",
-        "web_name": "Silva",
-        "team_name": "Bournemouth",
-        "price_m": 5.2,
+        "web_name": "Van Hecke",
+        "team_name": "Spurs",
+        "price_m": 5.3,
         "multiplier": 0,
         "role": ""
       }
@@ -917,7 +917,7 @@
       "price_m": 5.0,
       "total_points": 58,
       "form": 6.0,
-      "selected_by_percent": 1.8
+      "selected_by_percent": 1.9
     },
     {
       "web_name": "Thiaw",
@@ -926,7 +926,7 @@
       "price_m": 4.9,
       "total_points": 48,
       "form": 6.0,
-      "selected_by_percent": 2.1
+      "selected_by_percent": 2.2
     },
     {
       "web_name": "Muniz",
@@ -2829,56 +2829,56 @@
     "current_gameweek": 15,
     "base_ids": [
       385,
-      449,
+      566,
       115,
-      112,
+      449,
       124,
       426,
-      480,
       366,
-      249,
+      480,
       79,
       411,
+      249,
       497,
       68,
       31,
-      566
+      112
     ],
     "squad_ids": [
       385,
-      449,
+      566,
       115,
-      112,
+      449,
       124,
       426,
-      480,
       366,
-      249,
+      480,
       79,
       411,
+      249,
       497,
       68,
       31,
-      566
+      112
     ],
     "base_bank_m": 1.0,
     "bank_m": 1.0,
     "sell_m": {
       "385": 5.1,
-      "449": 5.1,
+      "566": 5.1,
       "115": 5.3,
-      "112": 5.1,
+      "449": 5.1,
       "124": 5.9,
       "426": 11.6,
-      "480": 7.9,
       "366": 7.7,
-      "249": 5.6,
+      "480": 7.9,
       "79": 6.5,
       "411": 15.6,
+      "249": 5.6,
       "497": 3.8,
       "68": 6.5,
       "31": 4.5,
-      "566": 5.1
+      "112": 5.1
     },
     "free_transfers": 3,
     "applied": [],
@@ -9828,7 +9828,7 @@
         "player_id": 566,
         "web_name": "Silva",
         "position": "DEF",
-        "on_bench": true,
+        "on_bench": false,
         "fixtures": "COV (H) FDR 2",
         "expected_points": 3.83,
         "form": 4.0,
@@ -9947,7 +9947,7 @@
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF",
-        "on_bench": false,
+        "on_bench": true,
         "fixtures": "LIV (A) FDR 4",
         "expected_points": 1.22,
         "form": 2.25,
@@ -10218,8 +10218,8 @@
         "starts": true,
         "is_captain": false,
         "is_vice_captain": false,
-        "currently_starting": false,
-        "change": "Start him",
+        "currently_starting": true,
+        "change": "",
         "borderline": false,
         "rival": "Konsa",
         "margin": 2.16,
@@ -10470,8 +10470,8 @@
         "starts": false,
         "is_captain": false,
         "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "Bench him",
+        "currently_starting": false,
+        "change": "",
         "borderline": false,
         "rival": "Hall",
         "margin": 1.98,
@@ -10675,8 +10675,8 @@
       "decider_worse_weeks": 5,
       "same_weeks": 2,
       "next_gw_xp_decider": 48.12,
-      "next_gw_xp_current": 45.24,
-      "next_gw_changes": 2
+      "next_gw_xp_current": 47.85,
+      "next_gw_changes": 1
     }
   }
 }

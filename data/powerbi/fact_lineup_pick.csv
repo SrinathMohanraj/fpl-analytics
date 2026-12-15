@@ -1,7 +1,7 @@
 gameweek,slot,role,player_id,web_name,position,fixtures,expected_points,starts,is_captain,is_vice_captain,currently_starting,change,borderline,rival,margin,minutes_security,availability,reason
 16,1,Start,385,Trafford,GKP,FUL (H) FDR 2,4.34,True,False,False,True,,False,Dubravka,4.34,1.0,1.0,"5.1 pts/game this season, 5.2 in last 4; easy fixture"
 16,2,Start,115,De Cuyper,DEF,IPS (H) FDR 2,4.71,True,False,False,True,,False,Konsa,3.04,0.88,1.0,"6.1 pts/game this season, 3.8 in last 4; easy fixture; xGI 0.50/GW"
-16,3,Start,566,Silva,DEF,COV (H) FDR 2,3.83,True,False,False,False,Start him,False,Konsa,2.16,1.0,1.0,"4.3 pts/game this season, 4.0 in last 4; easy fixture"
+16,3,Start,566,Silva,DEF,COV (H) FDR 2,3.83,True,False,False,True,,False,Konsa,2.16,1.0,1.0,"4.3 pts/game this season, 4.0 in last 4; easy fixture"
 16,4,Start,449,Hall,DEF,BRE (A) FDR 4,3.2,True,False,False,True,,False,Konsa,1.53,1.0,1.0,"4.7 pts/game this season, 6.0 in last 4; tough fixture"
 16,5,Start,124,Groß,MID,IPS (H) FDR 2,5.68,True,False,True,True,,False,B.Fernandes,2.64,1.0,1.0,"6.1 pts/game this season, 4.5 in last 4; easy fixture; xGI 0.61/GW"
 16,6,Start,480,Gibbs-White,MID,EVE (H) FDR 3,4.95,True,False,False,True,,False,B.Fernandes,1.91,1.0,1.0,"4.8 pts/game this season, 6.5 in last 4; average fixture; xGI 0.76/GW"
@@ -13,4 +13,4 @@ gameweek,slot,role,player_id,web_name,position,fixtures,expected_points,starts,i
 16,12,Bench GK,497,Dubravka,GKP,LIV (A) FDR 4,0.0,False,False,False,False,,False,Trafford,4.34,0.0,1.0,Backup keeper (only comes on if the starter doesn't play)
 16,13,Bench 1,426,B.Fernandes,MID,ARS (A) FDR 5,3.04,False,False,False,True,Bench him,True,Tavernier,0.27,1.0,1.0,Close call: 0.3 xP behind Tavernier. Easier fixture (COV (H) FDR 2); B.Fernandes has better form (6.0 pts in last 4).
 16,14,Bench 2,31,Konsa,DEF,MUN (H) FDR 2,1.67,False,False,False,False,,False,Hall,1.53,0.5,1.0,"5.2 pts/game this season, 1.0 in last 4; easy fixture; minutes at risk"
-16,15,Bench 3,112,Van Hecke,DEF,LIV (A) FDR 4,1.22,False,False,False,True,Bench him,False,Hall,1.98,0.62,0.75,"5.1 pts/game this season, 2.2 in last 4; tough fixture; minutes at risk; injury doubt"
+16,15,Bench 3,112,Van Hecke,DEF,LIV (A) FDR 4,1.22,False,False,False,False,,False,Hall,1.98,0.62,0.75,"5.1 pts/game this season, 2.2 in last 4; tough fixture; minutes at risk; injury doubt"
