@@ -176,6 +176,14 @@ def _process(entry_id: int, raw: dict, processed_dir: Path, is_demo: bool) -> Pa
     except Exception as exc:  # noqa: BLE001 - never block the main refresh
         print(f"Starting XI decider skipped: {exc}")
 
+    # Friend page (dashboard/friend/): expected points for every player, so
+    # anyone can score their own team in their browser. Public data only.
+    from . import friend
+    try:
+        friend.pipeline_step(raw, DASHBOARD_DATA_DIR)
+    except Exception as exc:  # noqa: BLE001 - never block the main refresh
+        print(f"Friend page projections skipped: {exc}")
+
     out_path = processed_dir / "dashboard.json"
     payload_json = json.dumps(dashboard_payload, indent=2, default=str)
     out_path.write_text(payload_json)

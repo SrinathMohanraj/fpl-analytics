@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>My FPL helper</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#6b6b73; --line:#e6e3ea; --brand:#37003c; --soft:#f5f0f6;
+          --good:#1e7b3a; --goodbg:#e8f6ec; --warn:#a15c00; --warnbg:#fff4e0; --bad:#b3261e; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink);
+         background:#f3f2f5; font-size:17px; line-height:1.45; }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 14px 60px; }
+  .card { background:#fff; border-radius:14px; padding:22px; box-shadow:0 1px 4px #0001; margin-bottom:16px; }
+  h1 { margin:0 0 4px; font-size:28px; }
+  h2 { margin:0 0 6px; font-size:22px; }
+  h3 { margin:18px 0 8px; font-size:18px; }
+  p { margin:6px 0; }
+  .muted { color:var(--muted); }
+  .small { font-size:14px; }
+  form { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  input { flex:1 1 220px; font-size:26px; padding:12px 14px; border:2px solid var(--brand);
+          border-radius:10px; min-width:0; }
+  button.go { flex:0 0 auto; font-size:20px; padding:12px 22px; background:var(--brand); color:#fff;
+              border:0; border-radius:10px; cursor:pointer; }
+  button.go:disabled { opacity:.6; cursor:wait; }
+  details { margin-top:12px; }
+  summary { cursor:pointer; color:var(--brand); }
+  .msg { margin-top:14px; padding:12px 14px; border-radius:10px; }
+  .msg.err { background:#fdecea; color:var(--bad); }
+  .msg.wait { background:var(--soft); }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px,1fr)); gap:10px; margin:12px 0 4px; }
+  .tile { background:var(--soft); border-radius:10px; padding:10px 12px; }
+  .tile b { display:block; font-size:24px; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 14px; }
+  .tabs button { font-size:16px; padding:8px 16px; border-radius:20px; border:0; background:#ecebef; cursor:pointer; color:var(--ink); }
+  .tabs button[aria-selected="true"] { background:var(--brand); color:#fff; }
+  .advice { padding:12px 14px; border-radius:10px; background:var(--goodbg); color:var(--good); font-weight:600; margin:8px 0 12px; }
+  .note { padding:10px 14px; border-radius:10px; background:var(--warnbg); color:var(--warn); margin:8px 0; font-size:15px; }
+  table { width:100%; border-collapse:collapse; font-size:16px; }
+  th { text-align:left; color:var(--muted); font-weight:600; font-size:14px; padding:6px 6px; border-bottom:1px solid var(--line); }
+  td { padding:8px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.num, th.num { text-align:right; white-space:nowrap; }
+  tr.top td { background:var(--goodbg); }
+  .why { color:var(--muted); font-size:14px; }
+  .pos { display:inline-block; min-width:38px; font-size:12px; font-weight:700; color:var(--muted); }
+  .tag { display:inline-block; font-size:12px; padding:1px 7px; border-radius:10px; margin-left:6px; vertical-align:2px; }
+  .tag.in { background:var(--goodbg); color:var(--good); }
+  .tag.out { background:#fdecea; color:var(--bad); }
+  .tag.c { background:var(--brand); color:#fff; }
+  .tag.inj { background:var(--warnbg); color:var(--warn); }
+  .swap { display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; }
+  .swap .arrow { color:var(--muted); }
+  .bars { display:flex; align-items:flex-end; gap:3px; height:140px; margin:10px 0 2px; border-bottom:1px solid var(--line); }
+  .bars div { flex:1; background:var(--brand); border-radius:4px 4px 0 0; min-height:2px; }
+  .bars div:hover { opacity:.75; }
+  .barlbl { display:flex; gap:3px; font-size:11px; color:var(--muted); }
+  .barlbl span { flex:1; text-align:center; }
+  .hide { display:none; }
+  footer { font-size:13px; color:var(--muted); text-align:center; margin-top:20px; }
+  @media (max-width:520px) { .hide-sm { display:none; } body { font-size:16px; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <h1>⚽ My FPL helper</h1>
+    <p class="muted">Type your FPL team ID and press Enter.</p>
+    <form id="f" autocomplete="off">
+      <input id="id" inputmode="numeric" pattern="[0-9]*" placeholder="Your team ID" aria-label="FPL team ID">
+      <button class="go" id="go" type="submit">Show my team</button>
+    </form>
+    <details>
+      <summary>Where do I find my team ID?</summary>
+      <p class="small">Open the Fantasy Premier League website, sign in, and tap <b>Points</b>.
+      Look at the web address at the top: it looks like
+      <code>fantasy.premierleague.com/entry/<b>1234567</b>/event/16</code>.
+      The number after <code>entry/</code> is your team ID.</p>
+    </details>
+    <div id="msg"></div>
+  </section>
+
+  <section class="card hide" id="out">
+    <h2 id="teamname"></h2>
+    <div class="muted small" id="manager"></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="captain" aria-selected="true">Captain</button>
+      <button role="tab" data-tab="xi" aria-selected="false">Starting XI</button>
+      <button role="tab" data-tab="transfers" aria-selected="false">Transfers</button>
+      <button role="tab" data-tab="season" aria-selected="false">My season</button>
+    </div>
+    <div id="tab-captain"></div>
+    <div id="tab-xi" class="hide"></div>
+    <div id="tab-transfers" class="hide"></div>
+    <div id="tab-season" class="hide"></div>
+  </section>
+
+  <footer>Your team ID stays on this device. Nothing about your team is saved anywhere else.<br>
+  Expected points come from a simple model (points per game, goal threat, minutes, fixture, injuries). It's a guide, not a promise.</footer>
+</main>
+
+<script>
+"use strict";
+const FPL = "https://fantasy.premierleague.com/api/";
+// Browsers can't read the FPL site directly, so requests go through a free
+// public relay. If the first one fails, the next is tried.
+const RELAYS = [
+  u => "https://proxy.cors.dev/" + u,
+  u => "https://api.allorigins.win/raw?url=" + encodeURIComponent(u),
+];
+const PROJECTIONS = "../data/player_projections.json";
+const HIT = 4, MIN_GAIN = 0.5, BENCH_WEIGHT = 0.1, MAX_FT = 5;
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f1 = x => (Math.round(x * 10) / 10).toFixed(1);
+// plain words for a non-expert: "CHE (H) FDR 3" -> "CHE (H)", "xGI" -> goal involvement
+const fx = s => String(s ?? "").replace(/ FDR \d/g, "");
+const plain = s => String(s ?? "").replace(/xGI ([\d.]+)\/GW/, "expected goals+assists $1 a game");
+const big = n => n == null ? "–" : n >= 1e6 ? (n / 1e6).toFixed(2).replace(/0$/, "") + "M"
+  : n >= 1e4 ? Math.round(n / 1e3) + "K" : n.toLocaleString("en-GB");
+
+async function fetchJson(url, timeoutMs = 15000) {
+  const r = await fetch(url, { signal: AbortSignal.timeout(timeoutMs) });
+  if (!r.ok) { const e = new Error("HTTP " + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function fpl(path) {
+  let last;
+  for (const relay of RELAYS) {
+    try { return await fetchJson(relay(FPL + path)); }
+    catch (e) { last = e; if (e.status === 404) throw e; }
+  }
+  throw last;
+}
+
+let proj = null;
+async function loadProjections() {
+  if (!proj) proj = await fetchJson(PROJECTIONS + "?t=" + Date.now());
+  return proj;
+}
+
+// ---------- the model bits (same rules as the main dashboard) ----------
+const FORMATION_MIN = { GKP: 1, DEF: 3, MID: 2, FWD: 1 };
+function bestXiPoints(list) { // list of [pos, xp]
+  const by = {};
+  for (const [pos, xp] of list) (by[pos] ||= []).push(xp);
+  Object.values(by).forEach(v => v.sort((a, b) => b - a));
+  let xi = [], rest = [];
+  for (const [pos, need] of Object.entries(FORMATION_MIN)) {
+    const got = by[pos] || [];
+    xi.push(...got.slice(0, need));
+    if (pos !== "GKP") rest.push(...got.slice(need));
+  }
+  rest.sort((a, b) => b - a);
+  xi.push(...rest.slice(0, 11 - xi.length));
+  const all = list.reduce((s, [, x]) => s + x, 0), xiSum = xi.reduce((s, x) => s + x, 0);
+  return xiSum + BENCH_WEIGHT * (all - xiSum);
+}
+function squadPoints(P, ids, nGw) {
+  let t = 0;
+  for (let g = 0; g < nGw; g++) t += bestXiPoints(ids.filter(i => P[i]).map(i => [P[i].pos, P[i].xp[g]]));
+  return t;
+}
+function pickLineup(squad) { // squad: [{id,pos,x,ppg}]
+  const order = (a, b) => b.x - a.x || b.ppg - a.ppg || a.id - b.id;
+  const by = { GKP: [], DEF: [], MID: [], FWD: [] };
+  squad.forEach(p => by[p.pos].push(p));
+  Object.values(by).forEach(v => v.sort(order));
+  let best = null;
+  for (let d = 3; d <= 5; d++) for (let m = 2; m <= 5; m++) for (let f = 1; f <= 3; f++) {
+    if (d + m + f !== 10 || d > by.DEF.length || m > by.MID.length || f > by.FWD.length || !by.GKP.length) continue;
+    const xi = [by.GKP[0], ...by.DEF.slice(0, d), ...by.MID.slice(0, m), ...by.FWD.slice(0, f)];
+    const tot = xi.reduce((s, p) => s + p.x, 0);
+    if (!best || tot > best.tot + 1e-9) best = { xi, tot, shape: `${d}-${m}-${f}` };
+  }
+  const inXi = new Set(best.xi.map(p => p.id));
+  const bench = [...by.GKP.slice(1), ...squad.filter(p => p.pos !== "GKP" && !inXi.has(p.id)).sort(order)];
+  return { ...best, bench };
+}
+function freeTransfers(history, nextGw) {
+  const chips = {}; (history.chips || []).forEach(c => chips[c.event] = c.name);
+  const made = {}; (history.current || []).forEach(g => made[g.event] = g.event_transfers || 0);
+  const gws = Object.keys(made).map(Number);
+  if (!gws.length) return 1;
+  let ft = 1;
+  for (let gw = Math.min(...gws) + 1; gw < (nextGw || Math.max(...gws) + 1); gw++) {
+    if (gw in made) ft = (chips[gw] === "wildcard" || chips[gw] === "freehit")
+      ? Math.min(MAX_FT, ft + 1) : Math.min(MAX_FT, Math.max(0, ft - made[gw]) + 1);
+    else ft = Math.min(MAX_FT, ft + 1);
+  }
+  return ft;
+}
+function sellingPrices(picks, transfers, P) {
+  const bought = {};
+  [...(transfers || [])].sort((a, b) => (a.time || "").localeCompare(b.time || ""))
+    .forEach(t => { if (t.element_in_cost != null) bought[t.element_in] = t.element_in_cost; });
+  const out = {};
+  for (const pk of picks) {
+    const p = P[pk.element]; if (!p) continue;
+    const now = Math.round(p.price * 10), paid = bought[pk.element] ?? (now - (p.cost_change_start || 0));
+    out[pk.element] = (now > paid ? paid + Math.floor((now - paid) / 2) : now) / 10;
+  }
+  return out;
+}
+function suggestTransfers(P, squadIds, sell, bank, ft, nGw) {
+  const hit = ft >= 1 ? 0 : HIT;
+  const sum = p => p.xp.slice(0, nGw).reduce((s, x) => s + x, 0);
+  const clubs = {}; squadIds.forEach(i => { if (P[i]) clubs[P[i].team_id] = (clubs[P[i].team_id] || 0) + 1; });
+  const base = squadPoints(P, squadIds, nGw);
+  const inSquad = new Set(squadIds);
+  const pool = Object.values(P).filter(p => !inSquad.has(p.id) && p.availability > 0.5 && sum(p) > 0);
+  const rows = [];
+  for (const outId of squadIds) {
+    const o = P[outId]; if (!o) continue;
+    const budget = Math.round((bank + (sell[outId] ?? o.price)) * 10) / 10;
+    const others = squadIds.filter(i => i !== outId);
+    const cands = pool.filter(c => c.pos === o.pos && c.price <= budget + 1e-9
+      && (clubs[c.team_id] || 0) - (c.team_id === o.team_id ? 1 : 0) < 3
+      && sum(c) - sum(o) >= MIN_GAIN)
+      .map(c => ({ c, gain: squadPoints(P, [...others, c.id], nGw) - base }))
+      .filter(r => r.gain >= MIN_GAIN).sort((a, b) => b.gain - a.gain).slice(0, 3);
+    for (const { c, gain } of cands) rows.push({ o, c, gain, net: gain - hit, hit,
+      xpOut: sum(o), xpIn: sum(c), bankAfter: budget - c.price, sellPrice: sell[outId] ?? o.price });
+  }
+  rows.sort((a, b) => b.net - a.net);
+  const seen = new Set(), out = [];
+  for (const r of rows) { if (seen.has(r.c.id)) continue; seen.add(r.c.id); out.push(r); if (out.length >= 8) break; }
+  return out;
+}
+
+// ---------- page ----------
+const TABS = ["captain", "xi", "transfers", "season"];
+$("#tabs").addEventListener("click", e => {
+  const t = e.target.closest("button[data-tab]"); if (!t) return;
+  TABS.forEach(n => {
+    $("#tab-" + n).classList.toggle("hide", n !== t.dataset.tab);
+    document.querySelector(`[data-tab="${n}"]`).setAttribute("aria-selected", n === t.dataset.tab);
+  });
+});
+
+function say(html, cls) { $("#msg").innerHTML = html ? `<div class="msg ${cls}">${html}</div>` : ""; }
+function nameTag(p, extra = "") {
+  const inj = p.availability < 1 ? `<span class="tag inj" title="${esc(p.news)}">${p.availability === 0 ? "out" : Math.round(p.availability * 100) + "%"}</span>` : "";
+  return `<span class="pos">${p.pos}</span><b>${esc(p.name)}</b> <span class="muted small">${esc(p.team)}</span>${extra}${inj}`;
+}
+
+async function show(id) {
+  const btn = $("#go"); btn.disabled = true;
+  $("#out").classList.add("hide");
+  say("Getting your team from the FPL site… (this takes a few seconds)", "wait");
+  try {
+    const [P0, entry, history] = await Promise.all([loadProjections(), fpl(`entry/${id}/`), fpl(`entry/${id}/history/`)]);
+    if (!entry.current_event) throw Object.assign(new Error("no picks"), { friendly: "This team hasn't played a gameweek yet." });
+    const [picks, transfers] = await Promise.all([fpl(`entry/${id}/event/${entry.current_event}/picks/`), fpl(`entry/${id}/transfers/`).catch(() => [])]);
+    try { localStorage.setItem("fplHelperId", id); } catch (_) {}
+    render(P0, entry, history, picks, transfers);
+    say("");
+  } catch (e) {
+    console.error(e);
+    say(e.friendly ? esc(e.friendly)
+      : e.status === 404 ? "No FPL team found with that ID. Please check the number and try again."
+      : "Sorry, the FPL site didn't answer. Please wait a minute and press the button again.", "err");
+  } finally { btn.disabled = false; }
+}
+
+function render(proj, entry, history, picksRes, transfers) {
+  const P = {}; proj.players.forEach(p => P[p.id] = p);
+  const gw = proj.next_gameweek, H = proj.horizon || [gw], nGw = H.length;
+  const picks = picksRes.picks || [];
+  const ids = picks.map(p => p.element);
+  const squad = ids.map(i => P[i]).filter(Boolean);
+  const bank = (picksRes.entry_history?.bank || 0) / 10;
+  const ft = freeTransfers(history, gw);
+  const last = (history.current || []).slice(-1)[0] || {};
+
+  $("#teamname").textContent = entry.name || "Your team";
+  $("#manager").textContent = `${entry.player_first_name || ""} ${entry.player_last_name || ""}`.trim() + (gw ? ` · advice for Gameweek ${gw}` : "");
+  $("#tiles").innerHTML = [
+    ["Total points", entry.summary_overall_points],
+    ["Overall rank", big(entry.summary_overall_rank)],
+    [`GW${entry.current_event} points`, entry.summary_event_points ?? last.points],
+    ["Money in bank", "£" + bank.toFixed(1) + "m"],
+  ].map(([k, v]) => `<div class="tile">${k}<b>${v ?? "–"}</b></div>`).join("");
+  const staleNote = entry.current_event >= gw ? "" :
+    `<div class="note">If you've already made transfers for Gameweek ${gw}, FPL keeps them hidden until the deadline, so this page still shows your Gameweek ${entry.current_event} team.</div>`;
+
+  // Captain
+  const ranked = [...squad].sort((a, b) => b.xp[0] - a.xp[0]);
+  const cap = ranked[0], vice = ranked[1];
+  const curCap = P[(picks.find(p => p.is_captain) || {}).element];
+  $("#tab-captain").innerHTML = !cap ? "<p>No player data yet.</p>" : `
+    <div class="advice">✔ Captain ${esc(cap.name)} for Gameweek ${gw}. Vice-captain: ${esc(vice?.name || "–")}.</div>
+    ${curCap && curCap.id !== cap.id ? `<p class="small muted">Last week your captain was ${esc(curCap.name)}.</p>` : ""}
+    ${staleNote}
+    <table><thead><tr><th>#</th><th>Player</th><th class="hide-sm">Next match</th><th class="num">Expected pts</th></tr></thead><tbody>
+    ${ranked.map((p, i) => `<tr class="${i === 0 ? "top" : ""}"><td>${i + 1}</td>
+      <td>${nameTag(p, i === 0 ? '<span class="tag c">C</span>' : "")}<div class="why">${esc(plain(p.reason))}</div></td>
+      <td class="hide-sm small">${esc(fx(p.fixtures))}</td><td class="num"><b>${f1(p.xp[0])}</b></td></tr>`).join("")}
+    </tbody></table>`;
+
+  // Starting XI
+  const now = new Set(picks.filter(p => p.position <= 11).map(p => p.element));
+  const lu = pickLineup(squad.map(p => ({ id: p.id, pos: p.pos, x: p.xp[0], ppg: p.season_ppg, p })));
+  const xiIds = new Set(lu.xi.map(r => r.id));
+  const ins = lu.xi.filter(r => !now.has(r.id)).map(r => r.p.name);
+  const outs = squad.filter(p => now.has(p.id) && !xiIds.has(p.id)).map(p => p.name);
+  const row = r => `<tr><td>${nameTag(r.p, !now.has(r.id) && xiIds.has(r.id) ? '<span class="tag in">start him</span>' : now.has(r.id) && !xiIds.has(r.id) ? '<span class="tag out">bench him</span>' : "")}
+    <div class="why">${esc(fx(r.p.fixtures))}</div></td><td class="num">${f1(r.x)}</td></tr>`;
+  $("#tab-xi").innerHTML = `
+    <div class="advice">${ins.length ? `✔ Change your team: start ${ins.map(esc).join(", ")}; bench ${outs.map(esc).join(", ")}.` : "✔ Your current starting XI is already the best pick. No changes needed."}</div>
+    ${staleNote}
+    <p class="small muted">Best formation: ${lu.shape} · ${f1(lu.tot)} expected points.</p>
+    <table><thead><tr><th>Starting XI</th><th class="num">Expected pts</th></tr></thead><tbody>${lu.xi.map(row).join("")}</tbody></table>
+    <h3>Bench (in this order)</h3>
+    <table><tbody>${lu.bench.map((r, i) => row(r).replace("<td>", `<td><span class="muted small">${i + 1}.</span> `)).join("")}</tbody></table>`;
+
+  // Transfers
+  const sell = sellingPrices(picks, transfers, P);
+  const sug = suggestTransfers(P, ids, sell, bank, ft, nGw);
+  const span = nGw > 1 ? `Gameweeks ${H[0]}–${H[nGw - 1]}` : `Gameweek ${H[0]}`;
+  $("#tab-transfers").innerHTML = `
+    <p>You probably have <b>${ft} free transfer${ft === 1 ? "" : "s"}</b> and <b>£${bank.toFixed(1)}m</b> in the bank.
+    Ideas are judged on expected points over ${span}.</p>
+    ${staleNote}
+    ${!sug.length ? `<div class="advice">✔ No transfer looks clearly better right now. Save your free transfer.</div>` : `
+    <div class="advice">✔ Best move: ${esc(sug[0].o.name)} → ${esc(sug[0].c.name)} (+${f1(sug[0].net)} expected points${sug[0].hit ? ", after a 4-point hit" : ""}).</div>
+    ${ft < 1 ? `<div class="note">You have no free transfer, so every idea below costs a 4-point hit (already taken off).</div>` : ""}
+    <table><thead><tr><th>Sell → Buy</th><th class="num">Gain</th></tr></thead><tbody>
+    ${sug.map(s => `<tr><td><div class="swap"><span>${nameTag(s.o)}</span><span class="arrow">→</span><span>${nameTag(s.c)}</span></div>
+      <div class="why">Sell £${s.sellPrice.toFixed(1)}m, buy £${s.c.price.toFixed(1)}m, £${s.bankAfter.toFixed(1)}m left.
+      ${esc(fx(s.c.fixtures))} next. ${f1(s.xpIn)} vs ${f1(s.xpOut)} expected pts.</div></td>
+      <td class="num"><b>+${f1(s.net)}</b></td></tr>`).join("")}
+    </tbody></table>
+    <p class="small muted">Selling prices are estimates (FPL gives back half of any price rise).</p>`}`;
+
+  // Season
+  const cur = history.current || [];
+  const maxPts = Math.max(1, ...cur.map(g => g.points));
+  const chips = (history.chips || []).map(c => `${c.name.replace("bboost", "Bench Boost").replace("3xc", "Triple Captain").replace("freehit", "Free Hit").replace("wildcard", "Wildcard").replace("manager", "Assistant Manager")} (GW${c.event})`);
+  const best = cur.reduce((b, g) => !b || g.points > b.points ? g : b, null);
+  $("#tab-season").innerHTML = !cur.length ? "<p>No gameweeks played yet.</p>" : `
+    <p>Best week: <b>GW${best.event}, ${best.points} pts</b>. Points left on the bench all season: <b>${cur.reduce((s, g) => s + (g.points_on_bench || 0), 0)}</b>.</p>
+    <p class="small muted">Chips used: ${chips.length ? chips.map(esc).join(", ") : "none yet"}.</p>
+    <h3>Points per gameweek</h3>
+    <div class="bars" role="img" aria-label="Points per gameweek">${cur.map(g => `<div style="height:${Math.max(2, g.points / maxPts * 100)}%" title="GW${g.event}: ${g.points} pts"></div>`).join("")}</div>
+    <div class="barlbl">${cur.map(g => `<span>${g.event}</span>`).join("")}</div>
+    <h3>Week by week</h3>
+    <table><thead><tr><th>GW</th><th class="num">Points</th><th class="num hide-sm">Bench pts</th><th class="num hide-sm">Transfers</th><th class="num">Overall rank</th></tr></thead><tbody>
+    ${[...cur].reverse().map(g => `<tr><td>${g.event}</td><td class="num">${g.points}${g.event_transfers_cost ? ` <span class="muted small">(−${g.event_transfers_cost})</span>` : ""}</td>
+      <td class="num hide-sm">${g.points_on_bench}</td><td class="num hide-sm">${g.event_transfers}</td><td class="num">${big(g.overall_rank)}</td></tr>`).join("")}
+    </tbody></table>`;
+
+  $("#out").classList.remove("hide");
+  $("#out").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+$("#f").addEventListener("submit", e => {
+  e.preventDefault();
+  const id = $("#id").value.replace(/\D/g, "");
+  if (!id) { say("Please type your team ID (numbers only).", "err"); return; }
+  $("#id").value = id;
+  show(id);
+});
+// Remember the ID on this device only, so next time it's one tap.
+const saved = new URLSearchParams(location.search).get("id") || (() => { try { return localStorage.getItem("fplHelperId"); } catch (_) { return null; } })();
+if (saved && /^\d+$/.test(saved)) $("#id").value = saved;
+</script>
+</body>
+</html>
