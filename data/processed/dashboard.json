@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:28:57.977103+00:00",
+  "generated_at": "2026-12-16T02:09:32.554037+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 15,
@@ -881,7 +881,7 @@
       "price_m": 5.0,
       "total_points": 67,
       "form": 6.4,
-      "selected_by_percent": 6.3
+      "selected_by_percent": 6.4
     },
     {
       "web_name": "Rudoni",
@@ -2826,20 +2826,19 @@
       "value_change": 0.0,
       "players_rising": 1,
       "players_falling": 1
-    }
-  ],
-  "squad_price_moves": [
-    {
-      "web_name": "Konsa",
-      "price_m": 4.6,
-      "price_change": -0.1
     },
     {
-      "web_name": "Wirtz",
-      "price_m": 8.1,
-      "price_change": 0.1
+      "snapshot_date": "2026-12-16",
+      "gameweek": 15,
+      "squad_value": 104.2,
+      "bank": 1.0,
+      "team_value": 105.2,
+      "value_change": 0.0,
+      "players_rising": 0,
+      "players_falling": 0
     }
   ],
+  "squad_price_moves": [],
   "next_squad": {
     "gameweek": 16,
     "current_gameweek": 15,
@@ -7226,7 +7225,7 @@
         "name": "Cairns",
         "team": "LEE",
         "pos": "GKP",
-        "price": 4.0,
+        "price": 3.9,
         "xp": 0.0,
         "fix": "FUL (H) FDR 2",
         "status": "a"
@@ -7316,7 +7315,7 @@
         "name": "Davies",
         "team": "LIV",
         "pos": "GKP",
-        "price": 4.0,
+        "price": 3.9,
         "xp": 0.0,
         "fix": "TOT (H) FDR 3",
         "status": "a"
