@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:09:32.554037+00:00",
+  "generated_at": "2026-12-16T13:52:45.585433+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 15,
@@ -8,8 +8,8 @@
     "team_name": "Suiiii FC 2.0",
     "current_gameweek": 15,
     "total_points": 965,
-    "overall_rank": 87242,
-    "rank_climbed": 311414,
+    "overall_rank": 87241,
+    "rank_climbed": 311415,
     "team_value": 105.3,
     "bank": 1.0,
     "total_bench_points_wasted": 132,
@@ -126,7 +126,7 @@
       "gameweek": 15,
       "points": 58,
       "total_points": 965,
-      "overall_rank": 87242,
+      "overall_rank": 87241,
       "bench_points": 2
     }
   ],
@@ -446,16 +446,6 @@
       "value_score": 0.973
     },
     {
-      "web_name": "Kayode",
-      "team_name": "Brentford",
-      "position": "DEF",
-      "price_m": 4.5,
-      "total_points": 59,
-      "form": 5.0,
-      "points_per_million": 13.11,
-      "value_score": 0.972
-    },
-    {
       "web_name": "Hill",
       "team_name": "Bournemouth",
       "position": "DEF",
@@ -463,6 +453,16 @@
       "total_points": 77,
       "form": 7.0,
       "points_per_million": 13.05,
+      "value_score": 0.972
+    },
+    {
+      "web_name": "Kayode",
+      "team_name": "Brentford",
+      "position": "DEF",
+      "price_m": 4.5,
+      "total_points": 59,
+      "form": 5.0,
+      "points_per_million": 13.11,
       "value_score": 0.972
     },
     {
@@ -476,16 +476,6 @@
       "value_score": 0.971
     },
     {
-      "web_name": "Lewis-Potter",
-      "team_name": "Brentford",
-      "position": "MID",
-      "price_m": 5.6,
-      "total_points": 71,
-      "form": 6.4,
-      "points_per_million": 12.68,
-      "value_score": 0.968
-    },
-    {
       "web_name": "Trafford",
       "team_name": "Leeds",
       "position": "GKP",
@@ -493,6 +483,16 @@
       "total_points": 77,
       "form": 4.6,
       "points_per_million": 14.81,
+      "value_score": 0.968
+    },
+    {
+      "web_name": "Lewis-Potter",
+      "team_name": "Brentford",
+      "position": "MID",
+      "price_m": 5.6,
+      "total_points": 71,
+      "form": 6.4,
+      "points_per_million": 12.68,
       "value_score": 0.968
     },
     {
@@ -866,6 +866,15 @@
       "selected_by_percent": 3.1
     },
     {
+      "web_name": "Rudoni",
+      "team_name": "Coventry City",
+      "position": "MID",
+      "price_m": 5.1,
+      "total_points": 71,
+      "form": 6.4,
+      "selected_by_percent": 4.6
+    },
+    {
       "web_name": "Lewis-Potter",
       "team_name": "Brentford",
       "position": "MID",
@@ -884,13 +893,13 @@
       "selected_by_percent": 6.4
     },
     {
-      "web_name": "Rudoni",
-      "team_name": "Coventry City",
-      "position": "MID",
-      "price_m": 5.1,
-      "total_points": 71,
-      "form": 6.4,
-      "selected_by_percent": 4.6
+      "web_name": "Thiaw",
+      "team_name": "Newcastle",
+      "position": "DEF",
+      "price_m": 4.9,
+      "total_points": 48,
+      "form": 6.0,
+      "selected_by_percent": 2.2
     },
     {
       "web_name": "Yeremy",
@@ -918,15 +927,6 @@
       "total_points": 58,
       "form": 6.0,
       "selected_by_percent": 1.9
-    },
-    {
-      "web_name": "Thiaw",
-      "team_name": "Newcastle",
-      "position": "DEF",
-      "price_m": 4.9,
-      "total_points": 48,
-      "form": 6.0,
-      "selected_by_percent": 2.2
     },
     {
       "web_name": "Muniz",
