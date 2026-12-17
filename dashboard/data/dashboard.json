@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:09:37.970366+00:00",
+  "generated_at": "2026-12-17T09:06:57.246528+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 15,
@@ -476,16 +476,6 @@
       "value_score": 0.971
     },
     {
-      "web_name": "Trafford",
-      "team_name": "Leeds",
-      "position": "GKP",
-      "price_m": 5.2,
-      "total_points": 77,
-      "form": 4.6,
-      "points_per_million": 14.81,
-      "value_score": 0.968
-    },
-    {
       "web_name": "Lewis-Potter",
       "team_name": "Brentford",
       "position": "MID",
@@ -496,14 +486,14 @@
       "value_score": 0.968
     },
     {
-      "web_name": "Barnes",
-      "team_name": "Newcastle",
-      "position": "MID",
-      "price_m": 6.5,
-      "total_points": 80,
-      "form": 7.2,
-      "points_per_million": 12.31,
-      "value_score": 0.965
+      "web_name": "Trafford",
+      "team_name": "Leeds",
+      "position": "GKP",
+      "price_m": 5.2,
+      "total_points": 77,
+      "form": 4.6,
+      "points_per_million": 14.81,
+      "value_score": 0.968
     },
     {
       "web_name": "Gomez",
@@ -513,6 +503,16 @@
       "total_points": 73,
       "form": 4.4,
       "points_per_million": 14.6,
+      "value_score": 0.965
+    },
+    {
+      "web_name": "Barnes",
+      "team_name": "Newcastle",
+      "position": "MID",
+      "price_m": 6.5,
+      "total_points": 80,
+      "form": 7.2,
+      "points_per_million": 12.31,
       "value_score": 0.965
     }
   ],
@@ -703,16 +703,6 @@
         "value_score": 0.968
       },
       {
-        "web_name": "Gomez",
-        "team_name": "Brighton",
-        "position": "MID",
-        "price_m": 5.0,
-        "total_points": 73,
-        "form": 4.4,
-        "points_per_million": 14.6,
-        "value_score": 0.965
-      },
-      {
         "web_name": "Barnes",
         "team_name": "Newcastle",
         "position": "MID",
@@ -720,6 +710,16 @@
         "total_points": 80,
         "form": 7.2,
         "points_per_million": 12.31,
+        "value_score": 0.965
+      },
+      {
+        "web_name": "Gomez",
+        "team_name": "Brighton",
+        "position": "MID",
+        "price_m": 5.0,
+        "total_points": 73,
+        "form": 4.4,
+        "points_per_million": 14.6,
         "value_score": 0.965
       },
       {
@@ -2524,12 +2524,20 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Rigg",
+      "team_name": "Sunderland",
+      "position": "MID",
+      "price_m": 4.7,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
+    },
+    {
       "web_name": "Talbi",
       "team_name": "Sunderland",
       "position": "MID",
       "price_m": 5.2,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Isidor",
@@ -2537,7 +2545,7 @@
       "position": "FWD",
       "price_m": 5.3,
       "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "chance_of_playing_next_round": 50.0
     },
     {
       "web_name": "Browne",
@@ -9598,9 +9606,9 @@
         "team": "SUN",
         "pos": "MID",
         "price": 4.7,
-        "xp": 1.47,
+        "xp": 1.1,
         "fix": "CRY (H) FDR 2",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 549,
@@ -9608,9 +9616,9 @@
         "team": "SUN",
         "pos": "MID",
         "price": 5.2,
-        "xp": 0.9,
+        "xp": 0.0,
         "fix": "CRY (H) FDR 2",
-        "status": "d"
+        "status": "i"
       },
       {
         "id": 550,
@@ -9648,7 +9656,7 @@
         "team": "SUN",
         "pos": "FWD",
         "price": 5.3,
-        "xp": 2.28,
+        "xp": 1.52,
         "fix": "CRY (H) FDR 2",
         "status": "d"
       },
