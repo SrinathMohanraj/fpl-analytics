@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:52:45.585433+00:00",
+  "generated_at": "2026-12-17T02:09:37.970366+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 15,
@@ -446,16 +446,6 @@
       "value_score": 0.973
     },
     {
-      "web_name": "Hill",
-      "team_name": "Bournemouth",
-      "position": "DEF",
-      "price_m": 5.9,
-      "total_points": 77,
-      "form": 7.0,
-      "points_per_million": 13.05,
-      "value_score": 0.972
-    },
-    {
       "web_name": "Kayode",
       "team_name": "Brentford",
       "position": "DEF",
@@ -463,6 +453,16 @@
       "total_points": 59,
       "form": 5.0,
       "points_per_million": 13.11,
+      "value_score": 0.972
+    },
+    {
+      "web_name": "Hill",
+      "team_name": "Bournemouth",
+      "position": "DEF",
+      "price_m": 5.9,
+      "total_points": 77,
+      "form": 7.0,
+      "points_per_million": 13.05,
       "value_score": 0.972
     },
     {
@@ -586,7 +586,7 @@
         "total_points": 63,
         "form": 4.2,
         "points_per_million": 11.45,
-        "value_score": 0.927
+        "value_score": 0.928
       },
       {
         "web_name": "Horn\u00ed\u010dek",
@@ -641,16 +641,6 @@
         "value_score": 0.973
       },
       {
-        "web_name": "Kayode",
-        "team_name": "Brentford",
-        "position": "DEF",
-        "price_m": 4.5,
-        "total_points": 59,
-        "form": 5.0,
-        "points_per_million": 13.11,
-        "value_score": 0.972
-      },
-      {
         "web_name": "Hill",
         "team_name": "Bournemouth",
         "position": "DEF",
@@ -658,6 +648,16 @@
         "total_points": 77,
         "form": 7.0,
         "points_per_million": 13.05,
+        "value_score": 0.972
+      },
+      {
+        "web_name": "Kayode",
+        "team_name": "Brentford",
+        "position": "DEF",
+        "price_m": 4.5,
+        "total_points": 59,
+        "form": 5.0,
+        "points_per_million": 13.11,
         "value_score": 0.972
       },
       {
@@ -772,7 +772,7 @@
         "total_points": 72,
         "form": 6.6,
         "points_per_million": 11.25,
-        "value_score": 0.945
+        "value_score": 0.946
       },
       {
         "web_name": "N.Jackson",
@@ -854,7 +854,7 @@
       "price_m": 6.3,
       "total_points": 61,
       "form": 7.0,
-      "selected_by_percent": 2.4
+      "selected_by_percent": 2.5
     },
     {
       "web_name": "Mateta",
@@ -863,16 +863,7 @@
       "price_m": 6.4,
       "total_points": 36,
       "form": 6.6,
-      "selected_by_percent": 3.1
-    },
-    {
-      "web_name": "Rudoni",
-      "team_name": "Coventry City",
-      "position": "MID",
-      "price_m": 5.1,
-      "total_points": 71,
-      "form": 6.4,
-      "selected_by_percent": 4.6
+      "selected_by_percent": 3.2
     },
     {
       "web_name": "Lewis-Potter",
@@ -881,7 +872,7 @@
       "price_m": 5.6,
       "total_points": 71,
       "form": 6.4,
-      "selected_by_percent": 3.3
+      "selected_by_percent": 3.4
     },
     {
       "web_name": "Kelleher",
@@ -893,13 +884,13 @@
       "selected_by_percent": 6.4
     },
     {
-      "web_name": "Thiaw",
-      "team_name": "Newcastle",
-      "position": "DEF",
-      "price_m": 4.9,
-      "total_points": 48,
-      "form": 6.0,
-      "selected_by_percent": 2.2
+      "web_name": "Rudoni",
+      "team_name": "Coventry City",
+      "position": "MID",
+      "price_m": 5.1,
+      "total_points": 71,
+      "form": 6.4,
+      "selected_by_percent": 4.6
     },
     {
       "web_name": "Yeremy",
@@ -917,7 +908,7 @@
       "price_m": 6.5,
       "total_points": 71,
       "form": 6.0,
-      "selected_by_percent": 4.5
+      "selected_by_percent": 4.6
     },
     {
       "web_name": "Alysson",
@@ -927,6 +918,15 @@
       "total_points": 58,
       "form": 6.0,
       "selected_by_percent": 1.9
+    },
+    {
+      "web_name": "Thiaw",
+      "team_name": "Newcastle",
+      "position": "DEF",
+      "price_m": 4.9,
+      "total_points": 48,
+      "form": 6.0,
+      "selected_by_percent": 2.2
     },
     {
       "web_name": "Muniz",
@@ -1490,14 +1490,6 @@
       "price_m": 4.3,
       "status": "i",
       "chance_of_playing_next_round": 0.0
-    },
-    {
-      "web_name": "Mingueza",
-      "team_name": "Crystal Palace",
-      "position": "DEF",
-      "price_m": 4.2,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Sarr",
@@ -2836,6 +2828,16 @@
       "value_change": 0.0,
       "players_rising": 0,
       "players_falling": 0
+    },
+    {
+      "snapshot_date": "2026-12-17",
+      "gameweek": 15,
+      "squad_value": 104.2,
+      "bank": 1.0,
+      "team_value": 105.2,
+      "value_change": 0.0,
+      "players_rising": 0,
+      "players_falling": 0
     }
   ],
   "squad_price_moves": [],
@@ -3045,7 +3047,7 @@
         "name": "\u00d8degaard",
         "team": "ARS",
         "pos": "MID",
-        "price": 6.6,
+        "price": 6.7,
         "xp": 4.13,
         "fix": "MUN (H) FDR 2",
         "status": "a"
@@ -5336,9 +5338,9 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.2,
-        "xp": 0.59,
+        "xp": 0.79,
         "fix": "SUN (A) FDR 3",
-        "status": "d"
+        "status": "a"
       },
       {
         "id": 208,
@@ -5835,7 +5837,7 @@
         "name": "Maitland-Niles",
         "team": "EVE",
         "pos": "DEF",
-        "price": 4.4,
+        "price": 4.3,
         "xp": 0.45,
         "fix": "NFO (A) FDR 3",
         "status": "a"
@@ -6765,7 +6767,7 @@
         "name": "Fatawu",
         "team": "IPS",
         "pos": "MID",
-        "price": 5.4,
+        "price": 5.3,
         "xp": 1.24,
         "fix": "BHA (A) FDR 4",
         "status": "a"
@@ -6795,7 +6797,7 @@
         "name": "Philogene",
         "team": "IPS",
         "pos": "MID",
-        "price": 5.4,
+        "price": 5.3,
         "xp": 0.14,
         "fix": "BHA (A) FDR 4",
         "status": "a"
