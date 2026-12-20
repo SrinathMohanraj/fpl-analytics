@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:09:34.292651+00:00",
+  "generated_at": "2026-12-20T08:55:49.829615+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 16,
@@ -438,16 +438,6 @@
       "value_score": 0.982
     },
     {
-      "web_name": "Rudoni",
-      "team_name": "Coventry City",
-      "position": "MID",
-      "price_m": 5.1,
-      "total_points": 73,
-      "form": 5.7,
-      "points_per_million": 14.31,
-      "value_score": 0.981
-    },
-    {
       "web_name": "Verbruggen",
       "team_name": "Brighton",
       "position": "GKP",
@@ -455,6 +445,16 @@
       "total_points": 82,
       "form": 4.2,
       "points_per_million": 16.73,
+      "value_score": 0.981
+    },
+    {
+      "web_name": "Rudoni",
+      "team_name": "Coventry City",
+      "position": "MID",
+      "price_m": 5.1,
+      "total_points": 73,
+      "form": 5.7,
+      "points_per_million": 14.31,
       "value_score": 0.981
     },
     {
@@ -884,7 +884,7 @@
       "price_m": 5.7,
       "total_points": 73,
       "form": 5.7,
-      "selected_by_percent": 4.0
+      "selected_by_percent": 4.1
     },
     {
       "web_name": "Rudoni",
@@ -905,15 +905,6 @@
       "selected_by_percent": 3.7
     },
     {
-      "web_name": "Thiaw",
-      "team_name": "Newcastle",
-      "position": "DEF",
-      "price_m": 4.9,
-      "total_points": 50,
-      "form": 5.3,
-      "selected_by_percent": 2.2
-    },
-    {
       "web_name": "Elvedi",
       "team_name": "Leeds",
       "position": "DEF",
@@ -921,6 +912,15 @@
       "total_points": 58,
       "form": 5.3,
       "selected_by_percent": 0.6
+    },
+    {
+      "web_name": "Thiaw",
+      "team_name": "Newcastle",
+      "position": "DEF",
+      "price_m": 4.9,
+      "total_points": 50,
+      "form": 5.3,
+      "selected_by_percent": 2.2
     },
     {
       "web_name": "Enzo",
@@ -7704,7 +7704,7 @@
         "team": "LIV",
         "pos": "FWD",
         "price": 9.2,
-        "xp": 2.87,
+        "xp": 2.86,
         "fix": "HUL (A) FDR 3",
         "status": "a"
       },
@@ -9174,7 +9174,7 @@
         "team": "TOT",
         "pos": "MID",
         "price": 5.2,
-        "xp": 1.8,
+        "xp": 1.73,
         "fix": "BOU (H) FDR 3",
         "status": "a"
       },
@@ -9374,7 +9374,7 @@
         "team": "TOT",
         "pos": "MID",
         "price": 6.2,
-        "xp": 2.3,
+        "xp": 2.27,
         "fix": "BOU (H) FDR 3",
         "status": "a"
       },
@@ -9484,7 +9484,7 @@
         "team": "TOT",
         "pos": "FWD",
         "price": 5.8,
-        "xp": 1.5,
+        "xp": 1.49,
         "fix": "BOU (H) FDR 3",
         "status": "a"
       },
