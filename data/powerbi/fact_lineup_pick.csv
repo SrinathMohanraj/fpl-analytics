@@ -1,16 +1,16 @@
 gameweek,slot,role,player_id,web_name,position,fixtures,expected_points,starts,is_captain,is_vice_captain,currently_starting,change,borderline,rival,margin,minutes_security,availability,reason
-16,1,Start,385,Trafford,GKP,FUL (H) FDR 2,4.34,True,False,False,True,,False,Dubravka,4.34,1.0,1.0,"5.1 pts/game this season, 5.2 in last 4; easy fixture"
-16,2,Start,115,De Cuyper,DEF,IPS (H) FDR 2,4.71,True,False,False,True,,False,Konsa,3.04,0.88,1.0,"6.1 pts/game this season, 3.8 in last 4; easy fixture; xGI 0.50/GW"
-16,3,Start,566,Silva,DEF,COV (H) FDR 2,3.83,True,False,False,True,,False,Konsa,2.16,1.0,1.0,"4.3 pts/game this season, 4.0 in last 4; easy fixture"
-16,4,Start,449,Hall,DEF,BRE (A) FDR 4,3.2,True,False,False,True,,False,Konsa,1.53,1.0,1.0,"4.7 pts/game this season, 6.0 in last 4; tough fixture"
-16,5,Start,124,Groß,MID,IPS (H) FDR 2,5.68,True,False,True,True,,False,B.Fernandes,2.64,1.0,1.0,"6.1 pts/game this season, 4.5 in last 4; easy fixture; xGI 0.61/GW"
-16,6,Start,480,Gibbs-White,MID,EVE (H) FDR 3,4.95,True,False,False,True,,False,B.Fernandes,1.91,1.0,1.0,"4.8 pts/game this season, 6.5 in last 4; average fixture; xGI 0.76/GW"
-16,7,Start,366,Wirtz,MID,TOT (H) FDR 3,4.66,True,False,False,True,,False,B.Fernandes,1.62,0.97,1.0,"5.5 pts/game this season, 5.5 in last 4; average fixture; xGI 0.63/GW"
-16,8,Start,68,Tavernier,MID,COV (H) FDR 2,3.31,True,False,False,False,Start him,True,B.Fernandes,0.27,0.73,1.0,Close call: starts over B.Fernandes by 0.3 xP. Easier fixture (COV (H) FDR 2); B.Fernandes has better form (6.0 pts in last 4).
-16,9,Start,411,Haaland,FWD,HUL (H) FDR 3,6.16,True,True,False,True,,False,B.Fernandes,3.12,1.0,1.0,"6.7 pts/game this season, 7.2 in last 4; average fixture; xGI 0.88/GW"
-16,10,Start,79,Evanilson,FWD,COV (H) FDR 2,3.81,True,False,False,True,,True,B.Fernandes,0.77,0.9,1.0,Close call: starts over B.Fernandes by 0.8 xP. Easier fixture (COV (H) FDR 2); B.Fernandes has better form (6.0 pts in last 4).
-16,11,Start,249,Barry,FWD,NFO (A) FDR 3,3.47,True,False,False,True,,True,B.Fernandes,0.43,0.9,1.0,Close call: starts over B.Fernandes by 0.4 xP. Easier fixture (NFO (A) FDR 3); B.Fernandes has better form (6.0 pts in last 4).
-16,12,Bench GK,497,Dubravka,GKP,LIV (A) FDR 4,0.0,False,False,False,False,,False,Trafford,4.34,0.0,1.0,Backup keeper (only comes on if the starter doesn't play)
-16,13,Bench 1,426,B.Fernandes,MID,ARS (A) FDR 5,3.04,False,False,False,True,Bench him,True,Tavernier,0.27,1.0,1.0,Close call: 0.3 xP behind Tavernier. Easier fixture (COV (H) FDR 2); B.Fernandes has better form (6.0 pts in last 4).
-16,14,Bench 2,31,Konsa,DEF,MUN (H) FDR 2,1.67,False,False,False,False,,False,Hall,1.53,0.5,1.0,"5.2 pts/game this season, 1.0 in last 4; easy fixture; minutes at risk"
-16,15,Bench 3,112,Van Hecke,DEF,LIV (A) FDR 4,1.63,False,False,False,False,,False,Hall,1.57,0.62,1.0,"5.1 pts/game this season, 2.2 in last 4; tough fixture; minutes at risk"
+17,1,Start,385,Trafford,GKP,AVL (A) FDR 3,3.59,True,False,False,True,,False,Dubravka,3.59,1.0,1.0,"5.2 pts/game this season, 5.0 in last 4; average fixture"
+17,2,Start,566,Silva,DEF,TOT (A) FDR 3,4.05,True,False,False,True,,False,Van Hecke,2.18,1.0,1.0,"4.6 pts/game this season, 5.5 in last 4; average fixture"
+17,3,Start,449,Hall,DEF,MCI (H) FDR 4,3.32,True,False,False,False,Start him,False,Van Hecke,1.45,1.0,1.0,"4.9 pts/game this season, 5.2 in last 4; tough fixture"
+17,4,Start,115,De Cuyper,DEF,FUL (A) FDR 2,3.07,True,False,False,True,,False,Van Hecke,1.2,0.63,1.0,"6.1 pts/game this season, 3.2 in last 4; easy fixture; xGI 0.41/GW; minutes at risk"
+17,5,Start,366,Wirtz,MID,HUL (A) FDR 3,4.38,True,False,False,True,,False,Tavernier,2.1,0.98,1.0,"5.5 pts/game this season, 5.2 in last 4; average fixture; xGI 0.59/GW"
+17,6,Start,124,Groß,MID,FUL (A) FDR 2,3.81,True,False,False,True,,False,Tavernier,1.53,0.75,1.0,"6.1 pts/game this season, 4.0 in last 4; easy fixture; xGI 0.45/GW"
+17,7,Start,426,B.Fernandes,MID,NFO (H) FDR 2,3.62,True,False,False,False,Start him,False,Tavernier,1.34,0.75,1.0,"5.1 pts/game this season, 5.0 in last 4; easy fixture; xGI 0.46/GW"
+17,8,Start,480,Gibbs-White,MID,MUN (A) FDR 3,2.76,True,False,False,True,,True,Tavernier,0.48,0.75,1.0,"Close call: starts over Tavernier by 0.5 xP. More xG/xA, better form (3.2 pts in last 4)."
+17,9,Start,411,Haaland,FWD,NEW (A) FDR 3,6.51,True,True,False,True,,False,Tavernier,4.23,1.0,1.0,"7.1 pts/game this season, 8.2 in last 4; average fixture; xGI 1.09/GW"
+17,10,Start,346,Calvert-Lewin,FWD,AVL (A) FDR 3,5.2,True,False,True,True,,False,Tavernier,2.92,1.0,1.0,"5.2 pts/game this season, 7.0 in last 4; average fixture; xGI 1.01/GW"
+17,11,Start,79,Evanilson,FWD,TOT (A) FDR 3,2.66,True,False,False,True,,True,Tavernier,0.38,0.84,1.0,Close call: starts over Tavernier by 0.4 xP. Slightly higher expected points.
+17,12,Bench GK,497,Dubravka,GKP,BOU (H) FDR 3,0.0,False,False,False,False,,False,Trafford,3.59,0.0,1.0,Backup keeper (only comes on if the starter doesn't play)
+17,13,Bench 1,68,Tavernier,MID,TOT (A) FDR 3,2.28,False,False,False,True,Bench him,True,Evanilson,0.38,0.71,1.0,Close call: 0.4 xP behind Evanilson. Slightly higher expected points.
+17,14,Bench 2,112,Van Hecke,DEF,BOU (H) FDR 3,1.87,False,False,False,False,,True,Evanilson,0.79,0.62,1.0,Close call: 0.8 xP behind Evanilson. Surer of minutes (76 min avg).
+17,15,Bench 3,31,Konsa,DEF,CRY (A) FDR 2,0.79,False,False,False,True,Bench him,False,Evanilson,1.87,0.25,1.0,"5.2 pts/game this season, 0.8 in last 4; easy fixture; minutes at risk"
