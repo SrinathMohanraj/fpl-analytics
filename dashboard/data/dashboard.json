@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:09:39.294490+00:00",
+  "generated_at": "2026-12-21T09:57:26.215612+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 16,
@@ -458,16 +458,6 @@
       "value_score": 0.979
     },
     {
-      "web_name": "De Cuyper",
-      "team_name": "Brighton",
-      "position": "DEF",
-      "price_m": 5.8,
-      "total_points": 105,
-      "form": 5.0,
-      "points_per_million": 18.1,
-      "value_score": 0.978
-    },
-    {
       "web_name": "Hill",
       "team_name": "Bournemouth",
       "position": "DEF",
@@ -475,6 +465,16 @@
       "total_points": 82,
       "form": 6.7,
       "points_per_million": 13.9,
+      "value_score": 0.978
+    },
+    {
+      "web_name": "De Cuyper",
+      "team_name": "Brighton",
+      "position": "DEF",
+      "price_m": 5.8,
+      "total_points": 105,
+      "form": 5.0,
+      "points_per_million": 18.1,
       "value_score": 0.978
     },
     {
@@ -866,7 +866,7 @@
       "price_m": 6.3,
       "total_points": 68,
       "form": 7.0,
-      "selected_by_percent": 3.4
+      "selected_by_percent": 3.5
     },
     {
       "web_name": "Gomez",
@@ -875,16 +875,7 @@
       "price_m": 5.0,
       "total_points": 89,
       "form": 6.3,
-      "selected_by_percent": 5.1
-    },
-    {
-      "web_name": "Hume",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 4.1,
-      "total_points": 62,
-      "form": 5.8,
-      "selected_by_percent": 2.3
+      "selected_by_percent": 5.2
     },
     {
       "web_name": "Yeremy",
@@ -896,22 +887,13 @@
       "selected_by_percent": 0.5
     },
     {
-      "web_name": "Rudoni",
-      "team_name": "Coventry City",
-      "position": "MID",
-      "price_m": 5.1,
-      "total_points": 73,
-      "form": 5.7,
-      "selected_by_percent": 4.3
-    },
-    {
-      "web_name": "Silva",
-      "team_name": "Bournemouth",
+      "web_name": "Hume",
+      "team_name": "Sunderland",
       "position": "DEF",
-      "price_m": 5.3,
-      "total_points": 74,
-      "form": 5.7,
-      "selected_by_percent": 7.5
+      "price_m": 4.1,
+      "total_points": 62,
+      "form": 5.8,
+      "selected_by_percent": 2.3
     },
     {
       "web_name": "Lewis-Potter",
@@ -923,6 +905,15 @@
       "selected_by_percent": 4.2
     },
     {
+      "web_name": "Silva",
+      "team_name": "Bournemouth",
+      "position": "DEF",
+      "price_m": 5.3,
+      "total_points": 74,
+      "form": 5.7,
+      "selected_by_percent": 7.5
+    },
+    {
       "web_name": "Osorio",
       "team_name": "Crystal Palace",
       "position": "MID",
@@ -930,6 +921,15 @@
       "total_points": 41,
       "form": 5.7,
       "selected_by_percent": 0.1
+    },
+    {
+      "web_name": "Rudoni",
+      "team_name": "Coventry City",
+      "position": "MID",
+      "price_m": 5.1,
+      "total_points": 73,
+      "form": 5.7,
+      "selected_by_percent": 4.3
     },
     {
       "web_name": "Elvedi",
