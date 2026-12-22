@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:57:34.505839+00:00",
+  "generated_at": "2026-12-22T02:10:06.405027+00:00",
   "entry_id": 1702239,
   "current_gameweek": 16,
   "available_leagues": [
@@ -7,36 +7,36 @@
       "id": 16,
       "name": "Man Utd",
       "private": false,
-      "rank": 15441,
-      "size": 1856775
+      "rank": 17181,
+      "size": 1856890
     },
     {
       "id": 120,
       "name": "India",
       "private": false,
-      "rank": 2160,
-      "size": 254140
+      "rank": 2373,
+      "size": 254139
     },
     {
       "id": 276,
       "name": "Gameweek 1",
       "private": false,
-      "rank": 77099,
-      "size": 8882443
+      "rank": 86132,
+      "size": 8882337
     },
     {
       "id": 314,
       "name": "Overall",
       "private": false,
-      "rank": 77104,
-      "size": 11391430
+      "rank": 86139,
+      "size": 11391247
     },
     {
       "id": 322,
       "name": "Top 10% 25/26 League",
       "private": false,
-      "rank": 48873,
-      "size": 1225231
+      "rank": 53828,
+      "size": 1225213
     },
     {
       "id": 26756,
@@ -49,22 +49,22 @@
       "id": 431170,
       "name": "Adobe Express Badge League",
       "private": false,
-      "rank": 25938,
-      "size": 3026157
+      "rank": 28843,
+      "size": 3028565
     },
     {
       "id": 1234984,
       "name": "Jio Star League",
       "private": false,
-      "rank": 2160,
-      "size": 254140
+      "rank": 2373,
+      "size": 254139
     },
     {
       "id": 2430021,
       "name": "Second Chance",
       "private": false,
-      "rank": 437396,
-      "size": 11391430
+      "rank": 495914,
+      "size": 11391247
     }
   ],
   "leagues": [
@@ -252,9 +252,9 @@
                 "team": "AVL",
                 "starter": false,
                 "captain": false,
-                "gw_points": 0,
+                "gw_points": 2,
                 "counted": 0,
-                "season_points": 81
+                "season_points": 83
               },
               {
                 "player_id": 8,
@@ -279,9 +279,9 @@
           "is_me": false,
           "rank": 3,
           "last_rank": 3,
-          "total": 952,
-          "gw_points": 80,
-          "gap_to_me": 102,
+          "total": 954,
+          "gw_points": 82,
+          "gap_to_me": 100,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -405,9 +405,9 @@
                 "team": "CHE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 74
+                "gw_points": 2,
+                "counted": 2,
+                "season_points": 76
               },
               {
                 "player_id": 236,
@@ -472,7 +472,7 @@
             ],
             "multiplier_diffs": [],
             "shared": 6,
-            "gw_swing": 9
+            "gw_swing": 7
           }
         },
         {
@@ -684,9 +684,9 @@
           "is_me": false,
           "rank": 5,
           "last_rank": 5,
-          "total": 938,
-          "gw_points": 83,
-          "gap_to_me": 116,
+          "total": 940,
+          "gw_points": 85,
+          "gap_to_me": 114,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -750,9 +750,9 @@
                 "team": "CHE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 74
+                "gw_points": 2,
+                "counted": 2,
+                "season_points": 76
               },
               {
                 "player_id": 1,
@@ -804,7 +804,7 @@
               }
             ],
             "shared": 10,
-            "gw_swing": 6
+            "gw_swing": 4
           }
         },
         {
@@ -1040,9 +1040,9 @@
                 "team": "CHE",
                 "starter": false,
                 "captain": false,
-                "gw_points": 0,
+                "gw_points": 2,
                 "counted": 0,
-                "season_points": 74
+                "season_points": 76
               },
               {
                 "player_id": 86,
@@ -1077,9 +1077,9 @@
           "is_me": false,
           "rank": 7,
           "last_rank": 7,
-          "total": 889,
-          "gw_points": 70,
-          "gap_to_me": 165,
+          "total": 893,
+          "gw_points": 74,
+          "gap_to_me": 161,
           "transfer_cost": 4,
           "chip": "",
           "captain": "Rogers",
@@ -1193,9 +1193,9 @@
                 "team": "CHE",
                 "starter": true,
                 "captain": true,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 74
+                "gw_points": 2,
+                "counted": 4,
+                "season_points": 76
               },
               {
                 "player_id": 1,
@@ -1257,7 +1257,7 @@
               }
             ],
             "shared": 7,
-            "gw_swing": 19
+            "gw_swing": 15
           }
         },
         {
@@ -1265,11 +1265,11 @@
           "entry_name": "Kundi Adi confirm X!",
           "manager_name": "Ashwin Saravanan",
           "is_me": false,
-          "rank": 7,
+          "rank": 8,
           "last_rank": 6,
-          "total": 889,
-          "gw_points": 55,
-          "gap_to_me": 165,
+          "total": 891,
+          "gw_points": 57,
+          "gap_to_me": 163,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Evanilson",
@@ -1393,9 +1393,9 @@
                 "team": "CHE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 74
+                "gw_points": 2,
+                "counted": 2,
+                "season_points": 76
               },
               {
                 "player_id": 8,
@@ -1479,7 +1479,7 @@
               }
             ],
             "shared": 6,
-            "gw_swing": 34
+            "gw_swing": 32
           }
         },
         {
@@ -1679,9 +1679,9 @@
           "is_me": false,
           "rank": 10,
           "last_rank": 9,
-          "total": 879,
-          "gw_points": 66,
-          "gap_to_me": 175,
+          "total": 881,
+          "gw_points": 68,
+          "gap_to_me": 173,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -1780,6 +1780,16 @@
                 "season_points": 85
               },
               {
+                "player_id": 40,
+                "name": "Rogers",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 2,
+                "season_points": 76
+              },
+              {
                 "player_id": 379,
                 "name": "Isak",
                 "team": "LIV",
@@ -1788,16 +1798,6 @@
                 "gw_points": 2,
                 "counted": 2,
                 "season_points": 76
-              },
-              {
-                "player_id": 40,
-                "name": "Rogers",
-                "team": "CHE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 74
               },
               {
                 "player_id": 362,
@@ -1852,7 +1852,7 @@
             ],
             "multiplier_diffs": [],
             "shared": 7,
-            "gw_swing": 23
+            "gw_swing": 21
           }
         },
         {
@@ -1978,9 +1978,9 @@
                 "team": "AVL",
                 "starter": false,
                 "captain": false,
-                "gw_points": 0,
+                "gw_points": 11,
                 "counted": 0,
-                "season_points": 64
+                "season_points": 75
               },
               {
                 "player_id": 88,
@@ -2274,9 +2274,9 @@
           "is_me": false,
           "rank": 13,
           "last_rank": 11,
-          "total": 855,
-          "gw_points": 60,
-          "gap_to_me": 199,
+          "total": 868,
+          "gw_points": 73,
+          "gap_to_me": 186,
           "transfer_cost": 4,
           "chip": "bboost",
           "captain": "Gro\u00df",
@@ -2390,9 +2390,19 @@
                 "team": "CHE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 74
+                "gw_points": 2,
+                "counted": 2,
+                "season_points": 76
+              },
+              {
+                "player_id": 53,
+                "name": "Manzambi",
+                "team": "AVL",
+                "starter": true,
+                "captain": false,
+                "gw_points": 11,
+                "counted": 11,
+                "season_points": 75
               },
               {
                 "player_id": 1,
@@ -2403,16 +2413,6 @@
                 "gw_points": 2,
                 "counted": 2,
                 "season_points": 72
-              },
-              {
-                "player_id": 53,
-                "name": "Manzambi",
-                "team": "AVL",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 64
               },
               {
                 "player_id": 400,
@@ -2486,7 +2486,7 @@
               }
             ],
             "shared": 6,
-            "gw_swing": 29
+            "gw_swing": 16
           }
         },
         {
@@ -2496,9 +2496,9 @@
           "is_me": false,
           "rank": 14,
           "last_rank": 14,
-          "total": 841,
-          "gw_points": 69,
-          "gap_to_me": 213,
+          "total": 843,
+          "gw_points": 71,
+          "gap_to_me": 211,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -2597,6 +2597,16 @@
                 "season_points": 95
               },
               {
+                "player_id": 40,
+                "name": "Rogers",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 2,
+                "season_points": 76
+              },
+              {
                 "player_id": 249,
                 "name": "Barry",
                 "team": "EVE",
@@ -2605,16 +2615,6 @@
                 "gw_points": 2,
                 "counted": 2,
                 "season_points": 76
-              },
-              {
-                "player_id": 40,
-                "name": "Rogers",
-                "team": "CHE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 74
               },
               {
                 "player_id": 1,
@@ -2662,14 +2662,14 @@
                 "team": "AVL",
                 "starter": false,
                 "captain": false,
-                "gw_points": 0,
+                "gw_points": 11,
                 "counted": 0,
-                "season_points": 64
+                "season_points": 75
               }
             ],
             "multiplier_diffs": [],
             "shared": 7,
-            "gw_swing": 20
+            "gw_swing": 18
           }
         },
         {
@@ -3185,7 +3185,7 @@
           8,
           8,
           6,
-          7
+          8
         ],
         "8548127": [
           4,
@@ -3261,8 +3261,8 @@
           "share": 0.533,
           "captained_by": 1,
           "i_own": false,
-          "season_points": 74,
-          "gw_points": 0
+          "season_points": 76,
+          "gw_points": 2
         },
         {
           "player_id": 1,
