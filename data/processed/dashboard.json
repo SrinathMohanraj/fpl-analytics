@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:09:58.021070+00:00",
+  "generated_at": "2026-12-22T09:44:36.868361+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 16,
@@ -8,8 +8,8 @@
     "team_name": "Suiiii FC 2.0",
     "current_gameweek": 16,
     "total_points": 1054,
-    "overall_rank": 86139,
-    "rank_climbed": 312517,
+    "overall_rank": 86140,
+    "rank_climbed": 312516,
     "team_value": 105.2,
     "bank": 0.2,
     "total_bench_points_wasted": 157,
@@ -133,7 +133,7 @@
       "gameweek": 16,
       "points": 89,
       "total_points": 1054,
-      "overall_rank": 86139,
+      "overall_rank": 86140,
       "bench_points": 25
     }
   ],
@@ -428,16 +428,6 @@
       "value_score": 0.989
     },
     {
-      "web_name": "Alysson",
-      "team_name": "Aston Villa",
-      "position": "MID",
-      "price_m": 5.0,
-      "total_points": 73,
-      "form": 8.4,
-      "points_per_million": 14.6,
-      "value_score": 0.987
-    },
-    {
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "MID",
@@ -445,6 +435,16 @@
       "total_points": 98,
       "form": 9.4,
       "points_per_million": 15.08,
+      "value_score": 0.987
+    },
+    {
+      "web_name": "Alysson",
+      "team_name": "Aston Villa",
+      "position": "MID",
+      "price_m": 5.0,
+      "total_points": 73,
+      "form": 8.4,
+      "points_per_million": 14.6,
       "value_score": 0.987
     },
     {
@@ -508,16 +508,6 @@
       "value_score": 0.97
     },
     {
-      "web_name": "Silva",
-      "team_name": "Bournemouth",
-      "position": "DEF",
-      "price_m": 5.3,
-      "total_points": 74,
-      "form": 5.2,
-      "points_per_million": 13.96,
-      "value_score": 0.968
-    },
-    {
       "web_name": "Rudoni",
       "team_name": "Coventry City",
       "position": "MID",
@@ -525,6 +515,16 @@
       "total_points": 73,
       "form": 4.8,
       "points_per_million": 14.31,
+      "value_score": 0.968
+    },
+    {
+      "web_name": "Silva",
+      "team_name": "Bournemouth",
+      "position": "DEF",
+      "price_m": 5.3,
+      "total_points": 74,
+      "form": 5.2,
+      "points_per_million": 13.96,
       "value_score": 0.968
     }
   ],
@@ -866,7 +866,7 @@
       "price_m": 5.0,
       "total_points": 73,
       "form": 8.4,
-      "selected_by_percent": 2.6
+      "selected_by_percent": 2.8
     },
     {
       "web_name": "O.Dango",
@@ -875,7 +875,7 @@
       "price_m": 6.3,
       "total_points": 68,
       "form": 7.0,
-      "selected_by_percent": 3.8
+      "selected_by_percent": 3.9
     },
     {
       "web_name": "Manzambi",
@@ -947,7 +947,7 @@
       "price_m": 5.7,
       "total_points": 73,
       "form": 5.7,
-      "selected_by_percent": 4.2
+      "selected_by_percent": 4.3
     }
   ],
   "injury_watch": [
@@ -3560,7 +3560,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 5.0,
-        "xp": 2.5,
+        "xp": 2.47,
         "fix": "LEE (H) FDR 3",
         "status": "a"
       },
@@ -3570,7 +3570,7 @@
         "team": "AVL",
         "pos": "MID",
         "price": 6.2,
-        "xp": 3.52,
+        "xp": 3.49,
         "fix": "LEE (H) FDR 3",
         "status": "a"
       },
@@ -4700,7 +4700,7 @@
         "team": "CHE",
         "pos": "MID",
         "price": 8.0,
-        "xp": 4.14,
+        "xp": 4.13,
         "fix": "COV (A) FDR 2",
         "status": "a"
       },
@@ -4720,7 +4720,7 @@
         "team": "CHE",
         "pos": "FWD",
         "price": 5.7,
-        "xp": 0.67,
+        "xp": 0.69,
         "fix": "COV (A) FDR 2",
         "status": "a"
       },
@@ -4850,7 +4850,7 @@
         "team": "CHE",
         "pos": "MID",
         "price": 9.5,
-        "xp": 3.1,
+        "xp": 3.11,
         "fix": "COV (A) FDR 2",
         "status": "a"
       },
@@ -4860,7 +4860,7 @@
         "team": "CHE",
         "pos": "MID",
         "price": 6.6,
-        "xp": 4.3,
+        "xp": 4.35,
         "fix": "COV (A) FDR 2",
         "status": "a"
       },
@@ -4870,7 +4870,7 @@
         "team": "CHE",
         "pos": "MID",
         "price": 6.3,
-        "xp": 1.07,
+        "xp": 1.08,
         "fix": "COV (A) FDR 2",
         "status": "a"
       },
@@ -5000,7 +5000,7 @@
         "team": "CHE",
         "pos": "MID",
         "price": 5.3,
-        "xp": 0.07,
+        "xp": 0.08,
         "fix": "COV (A) FDR 2",
         "status": "a"
       },
