@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:09:41.662920+00:00",
+  "generated_at": "2026-12-23T09:26:26.681174+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 16,
@@ -418,16 +418,6 @@
       "value_score": 0.989
     },
     {
-      "web_name": "Mendy",
-      "team_name": "Hull City",
-      "position": "DEF",
-      "price_m": 4.1,
-      "total_points": 64,
-      "form": 5.0,
-      "points_per_million": 15.61,
-      "value_score": 0.987
-    },
-    {
       "web_name": "Tzolakis",
       "team_name": "Hull City",
       "position": "GKP",
@@ -435,6 +425,16 @@
       "total_points": 84,
       "form": 5.0,
       "points_per_million": 17.87,
+      "value_score": 0.987
+    },
+    {
+      "web_name": "Mendy",
+      "team_name": "Hull City",
+      "position": "DEF",
+      "price_m": 4.1,
+      "total_points": 64,
+      "form": 5.0,
+      "points_per_million": 15.61,
       "value_score": 0.987
     },
     {
@@ -518,13 +518,13 @@
       "value_score": 0.97
     },
     {
-      "web_name": "Silva",
-      "team_name": "Bournemouth",
-      "position": "DEF",
-      "price_m": 5.3,
-      "total_points": 74,
-      "form": 5.2,
-      "points_per_million": 13.96,
+      "web_name": "Rudoni",
+      "team_name": "Coventry City",
+      "position": "MID",
+      "price_m": 5.1,
+      "total_points": 73,
+      "form": 4.8,
+      "points_per_million": 14.31,
       "value_score": 0.968
     }
   ],
@@ -884,7 +884,7 @@
       "price_m": 5.0,
       "total_points": 89,
       "form": 7.0,
-      "selected_by_percent": 5.7
+      "selected_by_percent": 5.8
     },
     {
       "web_name": "Manzambi",
@@ -914,15 +914,6 @@
       "selected_by_percent": 5.4
     },
     {
-      "web_name": "Hume",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 4.1,
-      "total_points": 62,
-      "form": 6.0,
-      "selected_by_percent": 2.5
-    },
-    {
       "web_name": "Enzo",
       "team_name": "Man City",
       "position": "MID",
@@ -930,6 +921,15 @@
       "total_points": 54,
       "form": 6.0,
       "selected_by_percent": 4.1
+    },
+    {
+      "web_name": "Hume",
+      "team_name": "Sunderland",
+      "position": "DEF",
+      "price_m": 4.1,
+      "total_points": 62,
+      "form": 6.0,
+      "selected_by_percent": 2.5
     },
     {
       "web_name": "Maddison",
