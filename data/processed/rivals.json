@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:44:44.448869+00:00",
+  "generated_at": "2026-12-23T02:09:50.544979+00:00",
   "entry_id": 1702239,
   "current_gameweek": 16,
   "available_leagues": [
@@ -7,36 +7,36 @@
       "id": 16,
       "name": "Man Utd",
       "private": false,
-      "rank": 17181,
-      "size": 1856890
+      "rank": 17940,
+      "size": 1856956
     },
     {
       "id": 120,
       "name": "India",
       "private": false,
-      "rank": 2373,
-      "size": 254139
+      "rank": 2475,
+      "size": 254137
     },
     {
       "id": 276,
       "name": "Gameweek 1",
       "private": false,
-      "rank": 86133,
-      "size": 8882337
+      "rank": 90333,
+      "size": 8882312
     },
     {
       "id": 314,
       "name": "Overall",
       "private": false,
-      "rank": 86140,
-      "size": 11391247
+      "rank": 90340,
+      "size": 11391203
     },
     {
       "id": 322,
       "name": "Top 10% 25/26 League",
       "private": false,
-      "rank": 53828,
-      "size": 1225213
+      "rank": 55946,
+      "size": 1225207
     },
     {
       "id": 26756,
@@ -49,22 +49,22 @@
       "id": 431170,
       "name": "Adobe Express Badge League",
       "private": false,
-      "rank": 28843,
-      "size": 3028565
+      "rank": 30107,
+      "size": 3028563
     },
     {
       "id": 1234984,
       "name": "Jio Star League",
       "private": false,
-      "rank": 2373,
-      "size": 254139
+      "rank": 2475,
+      "size": 254137
     },
     {
       "id": 2430021,
       "name": "Second Chance",
       "private": false,
-      "rank": 495915,
-      "size": 11391247
+      "rank": 523750,
+      "size": 11391203
     }
   ],
   "leagues": [
@@ -279,9 +279,9 @@
           "is_me": false,
           "rank": 3,
           "last_rank": 3,
-          "total": 954,
-          "gw_points": 82,
-          "gap_to_me": 100,
+          "total": 960,
+          "gw_points": 88,
+          "gap_to_me": 94,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -410,6 +410,16 @@
                 "season_points": 76
               },
               {
+                "player_id": 332,
+                "name": "Justin",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 74
+              },
+              {
                 "player_id": 236,
                 "name": "Dewsbury-Hall",
                 "team": "EVE",
@@ -418,16 +428,6 @@
                 "gw_points": 2,
                 "counted": 2,
                 "season_points": 73
-              },
-              {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
               },
               {
                 "player_id": 572,
@@ -440,16 +440,6 @@
                 "season_points": 84
               },
               {
-                "player_id": 332,
-                "name": "Justin",
-                "team": "LEE",
-                "starter": false,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 0,
-                "season_points": 74
-              },
-              {
                 "player_id": 183,
                 "name": "Rudoni",
                 "team": "COV",
@@ -458,6 +448,16 @@
                 "gw_points": 2,
                 "counted": 0,
                 "season_points": 73
+              },
+              {
+                "player_id": 8,
+                "name": "Calafiori",
+                "team": "ARS",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
               },
               {
                 "player_id": 305,
@@ -472,7 +472,7 @@
             ],
             "multiplier_diffs": [],
             "shared": 6,
-            "gw_swing": 7
+            "gw_swing": 1
           }
         },
         {
@@ -482,9 +482,9 @@
           "is_me": false,
           "rank": 4,
           "last_rank": 4,
-          "total": 949,
-          "gw_points": 91,
-          "gap_to_me": 105,
+          "total": 952,
+          "gw_points": 94,
+          "gap_to_me": 102,
           "transfer_cost": 0,
           "chip": "3xc",
           "captain": "De Cuyper",
@@ -583,14 +583,14 @@
                 "season_points": 95
               },
               {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
+                "player_id": 362,
+                "name": "Jacquet",
+                "team": "LIV",
                 "starter": true,
                 "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
+                "gw_points": 3,
+                "counted": 3,
+                "season_points": 70
               },
               {
                 "player_id": 57,
@@ -633,14 +633,14 @@
                 "season_points": 72
               },
               {
-                "player_id": 362,
-                "name": "Jacquet",
-                "team": "LIV",
+                "player_id": 8,
+                "name": "Calafiori",
+                "team": "ARS",
                 "starter": false,
                 "captain": false,
-                "gw_points": 3,
+                "gw_points": 0,
                 "counted": 0,
-                "season_points": 70
+                "season_points": 65
               },
               {
                 "player_id": 427,
@@ -674,7 +674,7 @@
               }
             ],
             "shared": 7,
-            "gw_swing": -2
+            "gw_swing": -5
           }
         },
         {
@@ -1267,9 +1267,9 @@
           "is_me": false,
           "rank": 8,
           "last_rank": 6,
-          "total": 891,
-          "gw_points": 57,
-          "gap_to_me": 163,
+          "total": 892,
+          "gw_points": 58,
+          "gap_to_me": 162,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Evanilson",
@@ -1398,16 +1398,6 @@
                 "season_points": 76
               },
               {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
-              },
-              {
                 "player_id": 26,
                 "name": "Havertz",
                 "team": "ARS",
@@ -1438,6 +1428,26 @@
                 "season_points": 46
               },
               {
+                "player_id": 305,
+                "name": "Davis",
+                "team": "IPS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 1,
+                "counted": 1,
+                "season_points": 42
+              },
+              {
+                "player_id": 8,
+                "name": "Calafiori",
+                "team": "ARS",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
                 "player_id": 496,
                 "name": "Kinsky",
                 "team": "TOT",
@@ -1446,16 +1456,6 @@
                 "gw_points": 2,
                 "counted": 0,
                 "season_points": 61
-              },
-              {
-                "player_id": 305,
-                "name": "Davis",
-                "team": "IPS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 0,
-                "season_points": 42
               }
             ],
             "multiplier_diffs": [
@@ -1479,7 +1479,7 @@
               }
             ],
             "shared": 6,
-            "gw_swing": 32
+            "gw_swing": 31
           }
         },
         {
@@ -2496,9 +2496,9 @@
           "is_me": false,
           "rank": 14,
           "last_rank": 14,
-          "total": 843,
-          "gw_points": 71,
-          "gap_to_me": 211,
+          "total": 850,
+          "gw_points": 78,
+          "gap_to_me": 204,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -2597,6 +2597,16 @@
                 "season_points": 95
               },
               {
+                "player_id": 330,
+                "name": "Bogle",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 7,
+                "counted": 7,
+                "season_points": 82
+              },
+              {
                 "player_id": 40,
                 "name": "Rogers",
                 "team": "CHE",
@@ -2627,16 +2637,6 @@
                 "season_points": 72
               },
               {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
-              },
-              {
                 "player_id": 572,
                 "name": "Tzolakis",
                 "team": "HUL",
@@ -2647,16 +2647,6 @@
                 "season_points": 84
               },
               {
-                "player_id": 330,
-                "name": "Bogle",
-                "team": "LEE",
-                "starter": false,
-                "captain": false,
-                "gw_points": 7,
-                "counted": 0,
-                "season_points": 82
-              },
-              {
                 "player_id": 53,
                 "name": "Manzambi",
                 "team": "AVL",
@@ -2665,11 +2655,21 @@
                 "gw_points": 11,
                 "counted": 0,
                 "season_points": 75
+              },
+              {
+                "player_id": 8,
+                "name": "Calafiori",
+                "team": "ARS",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
               }
             ],
             "multiplier_diffs": [],
             "shared": 7,
-            "gw_swing": 18
+            "gw_swing": 11
           }
         },
         {
