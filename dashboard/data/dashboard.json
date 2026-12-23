@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:26:26.681174+00:00",
+  "generated_at": "2026-12-23T20:13:15.790160+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 16,
@@ -418,6 +418,26 @@
       "value_score": 0.989
     },
     {
+      "web_name": "Barnes",
+      "team_name": "Newcastle",
+      "position": "MID",
+      "price_m": 6.6,
+      "total_points": 98,
+      "form": 9.4,
+      "points_per_million": 14.85,
+      "value_score": 0.987
+    },
+    {
+      "web_name": "De Cuyper",
+      "team_name": "Brighton",
+      "position": "DEF",
+      "price_m": 5.8,
+      "total_points": 105,
+      "form": 5.8,
+      "points_per_million": 18.1,
+      "value_score": 0.987
+    },
+    {
       "web_name": "Tzolakis",
       "team_name": "Hull City",
       "position": "GKP",
@@ -438,26 +458,6 @@
       "value_score": 0.987
     },
     {
-      "web_name": "Barnes",
-      "team_name": "Newcastle",
-      "position": "MID",
-      "price_m": 6.6,
-      "total_points": 98,
-      "form": 9.4,
-      "points_per_million": 14.85,
-      "value_score": 0.987
-    },
-    {
-      "web_name": "De Cuyper",
-      "team_name": "Brighton",
-      "position": "DEF",
-      "price_m": 5.8,
-      "total_points": 105,
-      "form": 5.8,
-      "points_per_million": 18.1,
-      "value_score": 0.986
-    },
-    {
       "web_name": "Alysson",
       "team_name": "Aston Villa",
       "position": "MID",
@@ -475,7 +475,7 @@
       "total_points": 78,
       "form": 6.2,
       "points_per_million": 15.0,
-      "value_score": 0.983
+      "value_score": 0.982
     },
     {
       "web_name": "Trafford",
@@ -505,7 +505,7 @@
       "total_points": 95,
       "form": 5.0,
       "points_per_million": 16.96,
-      "value_score": 0.974
+      "value_score": 0.976
     },
     {
       "web_name": "Elvedi",
@@ -518,13 +518,13 @@
       "value_score": 0.97
     },
     {
-      "web_name": "Rudoni",
-      "team_name": "Coventry City",
-      "position": "MID",
-      "price_m": 5.1,
-      "total_points": 73,
-      "form": 4.8,
-      "points_per_million": 14.31,
+      "web_name": "Silva",
+      "team_name": "Bournemouth",
+      "position": "DEF",
+      "price_m": 5.3,
+      "total_points": 74,
+      "form": 5.2,
+      "points_per_million": 13.96,
       "value_score": 0.968
     }
   ],
@@ -568,7 +568,7 @@
         "total_points": 54,
         "form": 4.6,
         "points_per_million": 10.8,
-        "value_score": 0.923
+        "value_score": 0.925
       },
       {
         "web_name": "Kinsky",
@@ -578,7 +578,7 @@
         "total_points": 61,
         "form": 2.8,
         "points_per_million": 13.56,
-        "value_score": 0.917
+        "value_score": 0.916
       },
       {
         "web_name": "A.Becker",
@@ -588,7 +588,7 @@
         "total_points": 66,
         "form": 3.4,
         "points_per_million": 12.0,
-        "value_score": 0.9
+        "value_score": 0.899
       },
       {
         "web_name": "Suzuki",
@@ -598,7 +598,7 @@
         "total_points": 55,
         "form": 3.6,
         "points_per_million": 10.78,
-        "value_score": 0.896
+        "value_score": 0.898
       },
       {
         "web_name": "Roefs",
@@ -608,7 +608,7 @@
         "total_points": 58,
         "form": 2.8,
         "points_per_million": 12.08,
-        "value_score": 0.896
+        "value_score": 0.895
       }
     ],
     "DEF": [
@@ -633,6 +633,16 @@
         "value_score": 0.989
       },
       {
+        "web_name": "De Cuyper",
+        "team_name": "Brighton",
+        "position": "DEF",
+        "price_m": 5.8,
+        "total_points": 105,
+        "form": 5.8,
+        "points_per_million": 18.1,
+        "value_score": 0.987
+      },
+      {
         "web_name": "Mendy",
         "team_name": "Hull City",
         "position": "DEF",
@@ -643,16 +653,6 @@
         "value_score": 0.987
       },
       {
-        "web_name": "De Cuyper",
-        "team_name": "Brighton",
-        "position": "DEF",
-        "price_m": 5.8,
-        "total_points": 105,
-        "form": 5.8,
-        "points_per_million": 18.1,
-        "value_score": 0.986
-      },
-      {
         "web_name": "Hall",
         "team_name": "Newcastle",
         "position": "DEF",
@@ -660,7 +660,17 @@
         "total_points": 78,
         "form": 6.2,
         "points_per_million": 15.0,
-        "value_score": 0.983
+        "value_score": 0.982
+      },
+      {
+        "web_name": "Vuskovic",
+        "team_name": "Brighton",
+        "position": "DEF",
+        "price_m": 5.6,
+        "total_points": 95,
+        "form": 5.0,
+        "points_per_million": 16.96,
+        "value_score": 0.976
       },
       {
         "web_name": "Muharemovi\u0107",
@@ -671,16 +681,6 @@
         "form": 5.4,
         "points_per_million": 15.45,
         "value_score": 0.976
-      },
-      {
-        "web_name": "Vuskovic",
-        "team_name": "Brighton",
-        "position": "DEF",
-        "price_m": 5.6,
-        "total_points": 95,
-        "form": 5.0,
-        "points_per_million": 16.96,
-        "value_score": 0.974
       },
       {
         "web_name": "Elvedi",
@@ -725,16 +725,6 @@
         "value_score": 0.985
       },
       {
-        "web_name": "Rudoni",
-        "team_name": "Coventry City",
-        "position": "MID",
-        "price_m": 5.1,
-        "total_points": 73,
-        "form": 4.8,
-        "points_per_million": 14.31,
-        "value_score": 0.968
-      },
-      {
         "web_name": "Gro\u00df",
         "team_name": "Brighton",
         "position": "MID",
@@ -742,17 +732,7 @@
         "total_points": 100,
         "form": 5.2,
         "points_per_million": 15.62,
-        "value_score": 0.961
-      },
-      {
-        "web_name": "Lewis-Potter",
-        "team_name": "Brentford",
-        "position": "MID",
-        "price_m": 5.7,
-        "total_points": 73,
-        "form": 5.7,
-        "points_per_million": 12.81,
-        "value_score": 0.957
+        "value_score": 0.963
       },
       {
         "web_name": "Manzambi",
@@ -773,6 +753,26 @@
         "form": 4.6,
         "points_per_million": 11.11,
         "value_score": 0.936
+      },
+      {
+        "web_name": "O.Dango",
+        "team_name": "Brentford",
+        "position": "MID",
+        "price_m": 6.4,
+        "total_points": 68,
+        "form": 7.8,
+        "points_per_million": 10.62,
+        "value_score": 0.934
+      },
+      {
+        "web_name": "Neto",
+        "team_name": "Chelsea",
+        "position": "MID",
+        "price_m": 6.6,
+        "total_points": 73,
+        "form": 6.2,
+        "points_per_million": 11.06,
+        "value_score": 0.932
       }
     ],
     "FWD": [
@@ -787,6 +787,16 @@
         "value_score": 0.959
       },
       {
+        "web_name": "Barry",
+        "team_name": "Everton",
+        "position": "FWD",
+        "price_m": 5.7,
+        "total_points": 76,
+        "form": 3.8,
+        "points_per_million": 13.33,
+        "value_score": 0.925
+      },
+      {
         "web_name": "N.Jackson",
         "team_name": "Aston Villa",
         "position": "FWD",
@@ -794,7 +804,7 @@
         "total_points": 83,
         "form": 5.4,
         "points_per_million": 11.86,
-        "value_score": 0.922
+        "value_score": 0.924
       },
       {
         "web_name": "Delap",
@@ -804,17 +814,7 @@
         "total_points": 55,
         "form": 4.8,
         "points_per_million": 10.38,
-        "value_score": 0.914
-      },
-      {
-        "web_name": "Barry",
-        "team_name": "Everton",
-        "position": "FWD",
-        "price_m": 5.7,
-        "total_points": 76,
-        "form": 3.5,
-        "points_per_million": 13.33,
-        "value_score": 0.914
+        "value_score": 0.916
       },
       {
         "web_name": "Thomas-Asante",
@@ -824,7 +824,7 @@
         "total_points": 47,
         "form": 4.0,
         "points_per_million": 9.4,
-        "value_score": 0.88
+        "value_score": 0.881
       },
       {
         "web_name": "Evanilson",
@@ -834,7 +834,7 @@
         "total_points": 82,
         "form": 3.0,
         "points_per_million": 12.24,
-        "value_score": 0.865
+        "value_score": 0.864
       },
       {
         "web_name": "Muniz",
@@ -844,7 +844,7 @@
         "total_points": 44,
         "form": 4.6,
         "points_per_million": 8.3,
-        "value_score": 0.862
+        "value_score": 0.864
       },
       {
         "web_name": "Kostoulas",
@@ -866,7 +866,7 @@
       "price_m": 5.1,
       "total_points": 73,
       "form": 8.4,
-      "selected_by_percent": 3.3
+      "selected_by_percent": 3.5
     },
     {
       "web_name": "O.Dango",
@@ -874,8 +874,8 @@
       "position": "MID",
       "price_m": 6.4,
       "total_points": 68,
-      "form": 7.0,
-      "selected_by_percent": 4.2
+      "form": 7.8,
+      "selected_by_percent": 4.4
     },
     {
       "web_name": "Gomez",
@@ -884,7 +884,7 @@
       "price_m": 5.0,
       "total_points": 89,
       "form": 7.0,
-      "selected_by_percent": 5.8
+      "selected_by_percent": 5.9
     },
     {
       "web_name": "Manzambi",
@@ -893,7 +893,7 @@
       "price_m": 6.2,
       "total_points": 75,
       "form": 6.8,
-      "selected_by_percent": 8.5
+      "selected_by_percent": 8.6
     },
     {
       "web_name": "Osorio",
@@ -914,15 +914,6 @@
       "selected_by_percent": 5.4
     },
     {
-      "web_name": "Enzo",
-      "team_name": "Man City",
-      "position": "MID",
-      "price_m": 6.8,
-      "total_points": 54,
-      "form": 6.0,
-      "selected_by_percent": 4.1
-    },
-    {
       "web_name": "Hume",
       "team_name": "Sunderland",
       "position": "DEF",
@@ -930,6 +921,15 @@
       "total_points": 62,
       "form": 6.0,
       "selected_by_percent": 2.5
+    },
+    {
+      "web_name": "Enzo",
+      "team_name": "Man City",
+      "position": "MID",
+      "price_m": 6.8,
+      "total_points": 54,
+      "form": 6.0,
+      "selected_by_percent": 4.1
     },
     {
       "web_name": "Maddison",
@@ -941,13 +941,13 @@
       "selected_by_percent": 1.4
     },
     {
-      "web_name": "Lewis-Potter",
-      "team_name": "Brentford",
+      "web_name": "Caicedo",
+      "team_name": "Chelsea",
       "position": "MID",
-      "price_m": 5.7,
-      "total_points": 73,
-      "form": 5.7,
-      "selected_by_percent": 4.3
+      "price_m": 5.3,
+      "total_points": 43,
+      "form": 5.6,
+      "selected_by_percent": 1.3
     }
   ],
   "injury_watch": [
@@ -1096,22 +1096,6 @@
       "chance_of_playing_next_round": 0.0
     },
     {
-      "web_name": "J.Araujo",
-      "team_name": "Bournemouth",
-      "position": "DEF",
-      "price_m": 4.4,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
-    },
-    {
-      "web_name": "Scott",
-      "team_name": "Bournemouth",
-      "position": "MID",
-      "price_m": 5.9,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
-    },
-    {
       "web_name": "T\u00f3th.A",
       "team_name": "Bournemouth",
       "position": "MID",
@@ -1180,8 +1164,8 @@
       "team_name": "Brentford",
       "position": "FWD",
       "price_m": 4.4,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Wilson",
@@ -1416,6 +1400,14 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Rudoni",
+      "team_name": "Coventry City",
+      "position": "MID",
+      "price_m": 5.1,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
+    },
+    {
       "web_name": "Eccles",
       "team_name": "Coventry City",
       "position": "MID",
@@ -1472,20 +1464,12 @@
       "chance_of_playing_next_round": 0.0
     },
     {
-      "web_name": "Canvot",
-      "team_name": "Crystal Palace",
-      "position": "DEF",
-      "price_m": 4.7,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
-    },
-    {
       "web_name": "Mitchell",
       "team_name": "Crystal Palace",
       "position": "DEF",
       "price_m": 4.2,
       "status": "d",
-      "chance_of_playing_next_round": 25.0
+      "chance_of_playing_next_round": 50.0
     },
     {
       "web_name": "Sosa",
@@ -1560,12 +1544,20 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Strand Larsen",
+      "team_name": "Crystal Palace",
+      "position": "FWD",
+      "price_m": 5.9,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
+    },
+    {
       "web_name": "Mateta",
       "team_name": "Crystal Palace",
       "position": "FWD",
       "price_m": 6.4,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Uche",
@@ -1588,8 +1580,8 @@
       "team_name": "Crystal Palace",
       "position": "DEF",
       "price_m": 4.3,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Timber",
@@ -1744,6 +1736,14 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Coyle",
+      "team_name": "Hull City",
+      "position": "DEF",
+      "price_m": 4.0,
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
+    },
+    {
       "web_name": "Drameh",
       "team_name": "Hull City",
       "position": "DEF",
@@ -1756,8 +1756,8 @@
       "team_name": "Hull City",
       "position": "DEF",
       "price_m": 4.0,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
+      "status": "d",
+      "chance_of_playing_next_round": 50.0
     },
     {
       "web_name": "Jacob",
@@ -1960,6 +1960,14 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Gudmundsson",
+      "team_name": "Leeds",
+      "position": "DEF",
+      "price_m": 4.5,
+      "status": "d",
+      "chance_of_playing_next_round": 50.0
+    },
+    {
       "web_name": "Bornauw",
       "team_name": "Leeds",
       "position": "DEF",
@@ -1968,12 +1976,20 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Stach",
+      "team_name": "Leeds",
+      "position": "MID",
+      "price_m": 5.9,
+      "status": "d",
+      "chance_of_playing_next_round": 50.0
+    },
+    {
       "web_name": "Okafor",
       "team_name": "Leeds",
       "position": "MID",
       "price_m": 5.6,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
+      "status": "d",
+      "chance_of_playing_next_round": 50.0
     },
     {
       "web_name": "Aaronson",
@@ -2024,6 +2040,14 @@
       "chance_of_playing_next_round": 0.0
     },
     {
+      "web_name": "Bahoya",
+      "team_name": "Leeds",
+      "position": "MID",
+      "price_m": 4.8,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
+    },
+    {
       "web_name": "Pecsi",
       "team_name": "Liverpool",
       "position": "GKP",
@@ -2060,8 +2084,8 @@
       "team_name": "Liverpool",
       "position": "DEF",
       "price_m": 3.9,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
+      "status": "d",
+      "chance_of_playing_next_round": 50.0
     },
     {
       "web_name": "Ramsay",
@@ -2280,20 +2304,12 @@
       "chance_of_playing_next_round": 0.0
     },
     {
-      "web_name": "Botman",
-      "team_name": "Newcastle",
-      "position": "DEF",
-      "price_m": 5.0,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
-    },
-    {
       "web_name": "Burn",
       "team_name": "Newcastle",
       "position": "DEF",
       "price_m": 4.8,
       "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "chance_of_playing_next_round": 50.0
     },
     {
       "web_name": "Livramento",
@@ -2404,16 +2420,16 @@
       "team_name": "Nott'm Forest",
       "position": "MID",
       "price_m": 5.5,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Dominguez",
       "team_name": "Nott'm Forest",
       "position": "MID",
       "price_m": 4.7,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Wood",
@@ -2536,14 +2552,6 @@
       "chance_of_playing_next_round": 0.0
     },
     {
-      "web_name": "Williams-Barnett",
-      "team_name": "Spurs",
-      "position": "MID",
-      "price_m": 4.4,
-      "status": "i",
-      "chance_of_playing_next_round": 0.0
-    },
-    {
       "web_name": "Patterson",
       "team_name": "Sunderland",
       "position": "GKP",
@@ -2644,8 +2652,8 @@
       "team_name": "Sunderland",
       "position": "FWD",
       "price_m": 5.6,
-      "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "status": "i",
+      "chance_of_playing_next_round": 0.0
     },
     {
       "web_name": "Isidor",
@@ -3049,7 +3057,7 @@
       115,
       31,
       366,
-      68,
+      557,
       124,
       480,
       346,
@@ -3061,7 +3069,7 @@
       449
     ],
     "base_bank_m": 0.2,
-    "bank_m": 0.2,
+    "bank_m": 0.6,
     "sell_m": {
       "385": 5.1,
       "566": 5.2,
@@ -3080,9 +3088,19 @@
       "449": 5.1
     },
     "free_transfers": 3,
-    "applied": [],
+    "applied": [
+      {
+        "out_id": 68,
+        "out_name": "Tavernier (BOU)",
+        "in_id": 557,
+        "in_name": "Tzolis (ARS)",
+        "sell_m": 6.4,
+        "buy_m": 6.0,
+        "source": "saved"
+      }
+    ],
     "notes": [],
-    "plan_file": null,
+    "plan_file": "gw17-20261223T2012.json",
     "pool": [
       {
         "id": 1,
@@ -3832,7 +3850,7 @@
         "price": 4.4,
         "xp": 0.0,
         "fix": "TOT (A) FDR 3",
-        "status": "i"
+        "status": "a"
       },
       {
         "id": 66,
@@ -3870,9 +3888,9 @@
         "team": "BOU",
         "pos": "MID",
         "price": 5.9,
-        "xp": 1.39,
+        "xp": 1.86,
         "fix": "TOT (A) FDR 3",
-        "status": "d"
+        "status": "a"
       },
       {
         "id": 70,
@@ -4262,7 +4280,7 @@
         "price": 4.4,
         "xp": 0.0,
         "fix": "IPS (A) FDR 2",
-        "status": "i"
+        "status": "d"
       },
       {
         "id": 108,
@@ -5210,9 +5228,9 @@
         "team": "COV",
         "pos": "MID",
         "price": 5.1,
-        "xp": 3.89,
+        "xp": 2.92,
         "fix": "CHE (H) FDR 3",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 184,
@@ -5480,9 +5498,9 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.7,
-        "xp": 0.66,
+        "xp": 0.88,
         "fix": "ARS (H) FDR 4",
-        "status": "d"
+        "status": "a"
       },
       {
         "id": 204,
@@ -5490,7 +5508,7 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.2,
-        "xp": 0.04,
+        "xp": 0.09,
         "fix": "ARS (H) FDR 4",
         "status": "d"
       },
@@ -5660,9 +5678,9 @@
         "team": "CRY",
         "pos": "FWD",
         "price": 5.9,
-        "xp": 0.14,
+        "xp": 0.11,
         "fix": "ARS (H) FDR 4",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 223,
@@ -5670,9 +5688,9 @@
         "team": "CRY",
         "pos": "FWD",
         "price": 6.4,
-        "xp": 3.06,
+        "xp": 0.0,
         "fix": "ARS (H) FDR 4",
-        "status": "d"
+        "status": "i"
       },
       {
         "id": 224,
@@ -5760,9 +5778,9 @@
         "team": "CRY",
         "pos": "DEF",
         "price": 4.3,
-        "xp": 0.94,
+        "xp": 0.0,
         "fix": "ARS (H) FDR 4",
-        "status": "d"
+        "status": "i"
       },
       {
         "id": 644,
@@ -6440,9 +6458,9 @@
         "team": "HUL",
         "pos": "DEF",
         "price": 4.0,
-        "xp": 1.04,
+        "xp": 0.0,
         "fix": "LIV (H) FDR 4",
-        "status": "a"
+        "status": "i"
       },
       {
         "id": 281,
@@ -6460,9 +6478,9 @@
         "team": "HUL",
         "pos": "DEF",
         "price": 4.0,
-        "xp": 0.0,
+        "xp": 0.64,
         "fix": "LIV (H) FDR 4",
-        "status": "i"
+        "status": "d"
       },
       {
         "id": 283,
@@ -7200,9 +7218,9 @@
         "team": "LEE",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 2.02,
+        "xp": 1.01,
         "fix": "AVL (A) FDR 3",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 332,
@@ -7240,9 +7258,9 @@
         "team": "LEE",
         "pos": "MID",
         "price": 5.9,
-        "xp": 0.43,
+        "xp": 0.21,
         "fix": "AVL (A) FDR 3",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 336,
@@ -7250,9 +7268,9 @@
         "team": "LEE",
         "pos": "MID",
         "price": 5.6,
-        "xp": 0.0,
+        "xp": 0.33,
         "fix": "AVL (A) FDR 3",
-        "status": "i"
+        "status": "d"
       },
       {
         "id": 337,
@@ -7452,7 +7470,7 @@
         "price": 4.8,
         "xp": 0.0,
         "fix": "AVL (A) FDR 3",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 350,
@@ -7592,7 +7610,7 @@
         "price": 3.9,
         "xp": 0.0,
         "fix": "HUL (A) FDR 3",
-        "status": "i"
+        "status": "d"
       },
       {
         "id": 364,
@@ -8590,9 +8608,9 @@
         "team": "NEW",
         "pos": "DEF",
         "price": 5.0,
-        "xp": 0.1,
+        "xp": 0.13,
         "fix": "MCI (H) FDR 4",
-        "status": "d"
+        "status": "a"
       },
       {
         "id": 448,
@@ -8600,7 +8618,7 @@
         "team": "NEW",
         "pos": "DEF",
         "price": 4.8,
-        "xp": 1.54,
+        "xp": 1.02,
         "fix": "MCI (H) FDR 4",
         "status": "d"
       },
@@ -9082,7 +9100,7 @@
         "price": 5.5,
         "xp": 0.0,
         "fix": "MUN (A) FDR 3",
-        "status": "i"
+        "status": "d"
       },
       {
         "id": 487,
@@ -9092,7 +9110,7 @@
         "price": 4.7,
         "xp": 0.0,
         "fix": "MUN (A) FDR 3",
-        "status": "i"
+        "status": "d"
       },
       {
         "id": 488,
@@ -9580,9 +9598,9 @@
         "team": "TOT",
         "pos": "MID",
         "price": 4.4,
-        "xp": 0.0,
+        "xp": 1.5,
         "fix": "BOU (H) FDR 3",
-        "status": "i"
+        "status": "a"
       },
       {
         "id": 671,
@@ -9840,9 +9858,9 @@
         "team": "SUN",
         "pos": "FWD",
         "price": 5.6,
-        "xp": 0.18,
+        "xp": 0.0,
         "fix": "EVE (A) FDR 3",
-        "status": "d"
+        "status": "i"
       },
       {
         "id": 553,
@@ -10139,23 +10157,6 @@
       {
         "gameweek": 17,
         "rank": 12,
-        "player_id": 68,
-        "web_name": "Tavernier",
-        "position": "MID",
-        "on_bench": false,
-        "fixtures": "TOT (A) FDR 3",
-        "expected_points": 2.28,
-        "form": 2.0,
-        "season_ppg": 5.25,
-        "threat": 0.68,
-        "minutes_security": 0.71,
-        "fixture_factor": 1.0,
-        "availability": 1.0,
-        "reason": "5.2 pts/game this season, 2.0 in last 4; average fixture"
-      },
-      {
-        "gameweek": 17,
-        "rank": 13,
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF",
@@ -10169,6 +10170,23 @@
         "fixture_factor": 1.05,
         "availability": 1.0,
         "reason": "5.0 pts/game this season, 1.2 in last 4; average fixture; minutes at risk"
+      },
+      {
+        "gameweek": 17,
+        "rank": 13,
+        "player_id": 557,
+        "web_name": "Tzolis",
+        "position": "MID",
+        "on_bench": false,
+        "fixtures": "CRY (A) FDR 2",
+        "expected_points": 1.67,
+        "form": 4.0,
+        "season_ppg": 3.33,
+        "threat": 1.34,
+        "minutes_security": 0.51,
+        "fixture_factor": 1.15,
+        "availability": 1.0,
+        "reason": "3.3 pts/game this season, 4.0 in last 4; easy fixture; minutes at risk"
       },
       {
         "gameweek": 17,
@@ -10505,8 +10523,8 @@
         "currently_starting": false,
         "change": "Start him",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 4.55,
+        "rival": "Van Hecke",
+        "margin": 4.96,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "5.7 pts/game this season, 8.8 in last 4; easy fixture; xGI 0.89/GW"
@@ -10526,8 +10544,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 3.53,
+        "rival": "Van Hecke",
+        "margin": 3.94,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "6.2 pts/game this season, 6.0 in last 4; easy fixture; xGI 0.63/GW"
@@ -10547,8 +10565,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 2.1,
+        "rival": "Van Hecke",
+        "margin": 2.51,
         "minutes_security": 0.98,
         "availability": 1.0,
         "reason": "5.5 pts/game this season, 5.2 in last 4; average fixture; xGI 0.59/GW"
@@ -10568,8 +10586,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 1.5,
+        "rival": "Van Hecke",
+        "margin": 1.91,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "4.6 pts/game this season, 3.8 in last 4; average fixture; xGI 0.58/GW"
@@ -10589,8 +10607,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 4.23,
+        "rival": "Van Hecke",
+        "margin": 4.64,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "7.1 pts/game this season, 8.2 in last 4; average fixture; xGI 1.09/GW"
@@ -10610,8 +10628,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Tavernier",
-        "margin": 2.92,
+        "rival": "Van Hecke",
+        "margin": 3.33,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "5.2 pts/game this season, 7.0 in last 4; average fixture; xGI 1.01/GW"
@@ -10631,11 +10649,11 @@
         "currently_starting": true,
         "change": "",
         "borderline": true,
-        "rival": "Tavernier",
-        "margin": 0.38,
+        "rival": "Van Hecke",
+        "margin": 0.79,
         "minutes_security": 0.84,
         "availability": 1.0,
-        "reason": "Close call: starts over Tavernier by 0.4 xP. Slightly higher expected points."
+        "reason": "Close call: starts over Van Hecke by 0.8 xP. Surer of minutes (76 min avg)."
       },
       {
         "gameweek": 17,
@@ -10662,27 +10680,6 @@
         "gameweek": 17,
         "slot": 13,
         "role": "Bench 1",
-        "player_id": 68,
-        "web_name": "Tavernier",
-        "position": "MID",
-        "fixtures": "TOT (A) FDR 3",
-        "expected_points": 2.28,
-        "starts": false,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "Bench him",
-        "borderline": true,
-        "rival": "Evanilson",
-        "margin": 0.38,
-        "minutes_security": 0.71,
-        "availability": 1.0,
-        "reason": "Close call: 0.4 xP behind Evanilson. Slightly higher expected points."
-      },
-      {
-        "gameweek": 17,
-        "slot": 14,
-        "role": "Bench 2",
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF",
@@ -10699,6 +10696,27 @@
         "minutes_security": 0.62,
         "availability": 1.0,
         "reason": "Close call: 0.8 xP behind Evanilson. Surer of minutes (76 min avg)."
+      },
+      {
+        "gameweek": 17,
+        "slot": 14,
+        "role": "Bench 2",
+        "player_id": 557,
+        "web_name": "Tzolis",
+        "position": "MID",
+        "fixtures": "CRY (A) FDR 2",
+        "expected_points": 1.67,
+        "starts": false,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "Bench him",
+        "borderline": true,
+        "rival": "Evanilson",
+        "margin": 0.99,
+        "minutes_security": 0.51,
+        "availability": 1.0,
+        "reason": "Close call: 1.0 xP behind Evanilson. Better season (5.1 pts/game), surer of minutes (76 min avg); Tzolis has better form (4.0 pts in last 4)."
       },
       {
         "gameweek": 17,
@@ -10947,7 +10965,7 @@
       "decider_worse_weeks": 5,
       "same_weeks": 3,
       "next_gw_xp_decider": 51.62,
-      "next_gw_xp_current": 45.26,
+      "next_gw_xp_current": 44.65,
       "next_gw_changes": 2
     }
   }
