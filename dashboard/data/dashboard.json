@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:13:15.790160+00:00",
+  "generated_at": "2026-12-24T02:09:36.321665+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 16,
@@ -391,10 +391,10 @@
       "web_name": "Gomez",
       "team_name": "Brighton",
       "position": "MID",
-      "price_m": 5.0,
+      "price_m": 5.1,
       "total_points": 89,
       "form": 7.0,
-      "points_per_million": 17.8,
+      "points_per_million": 17.45,
       "value_score": 0.996
     },
     {
@@ -568,7 +568,7 @@
         "total_points": 54,
         "form": 4.6,
         "points_per_million": 10.8,
-        "value_score": 0.925
+        "value_score": 0.924
       },
       {
         "web_name": "Kinsky",
@@ -598,7 +598,7 @@
         "total_points": 55,
         "form": 3.6,
         "points_per_million": 10.78,
-        "value_score": 0.898
+        "value_score": 0.897
       },
       {
         "web_name": "Roefs",
@@ -698,10 +698,10 @@
         "web_name": "Gomez",
         "team_name": "Brighton",
         "position": "MID",
-        "price_m": 5.0,
+        "price_m": 5.1,
         "total_points": 89,
         "form": 7.0,
-        "points_per_million": 17.8,
+        "points_per_million": 17.45,
         "value_score": 0.996
       },
       {
@@ -824,7 +824,7 @@
         "total_points": 47,
         "form": 4.0,
         "points_per_million": 9.4,
-        "value_score": 0.881
+        "value_score": 0.88
       },
       {
         "web_name": "Evanilson",
@@ -866,7 +866,7 @@
       "price_m": 5.1,
       "total_points": 73,
       "form": 8.4,
-      "selected_by_percent": 3.5
+      "selected_by_percent": 3.6
     },
     {
       "web_name": "O.Dango",
@@ -875,16 +875,16 @@
       "price_m": 6.4,
       "total_points": 68,
       "form": 7.8,
-      "selected_by_percent": 4.4
+      "selected_by_percent": 4.5
     },
     {
       "web_name": "Gomez",
       "team_name": "Brighton",
       "position": "MID",
-      "price_m": 5.0,
+      "price_m": 5.1,
       "total_points": 89,
       "form": 7.0,
-      "selected_by_percent": 5.9
+      "selected_by_percent": 6.0
     },
     {
       "web_name": "Manzambi",
@@ -920,7 +920,7 @@
       "price_m": 4.1,
       "total_points": 62,
       "form": 6.0,
-      "selected_by_percent": 2.5
+      "selected_by_percent": 2.6
     },
     {
       "web_name": "Enzo",
@@ -3022,15 +3022,19 @@
       "value_change": -0.1,
       "players_rising": 0,
       "players_falling": 1
-    }
-  ],
-  "squad_price_moves": [
+    },
     {
-      "web_name": "Evanilson",
-      "price_m": 6.7,
-      "price_change": -0.1
+      "snapshot_date": "2026-12-24",
+      "gameweek": 16,
+      "squad_value": 105.2,
+      "bank": 0.2,
+      "team_value": 105.4,
+      "value_change": 0.0,
+      "players_rising": 0,
+      "players_falling": 0
     }
   ],
+  "squad_price_moves": [],
   "next_squad": {
     "gameweek": 17,
     "current_gameweek": 16,
@@ -4507,7 +4511,7 @@
         "name": "Gomez",
         "team": "BHA",
         "pos": "MID",
-        "price": 5.0,
+        "price": 5.1,
         "xp": 5.19,
         "fix": "FUL (A) FDR 2",
         "status": "a"
@@ -4527,7 +4531,7 @@
         "name": "Ayari",
         "team": "BHA",
         "pos": "MID",
-        "price": 5.3,
+        "price": 5.2,
         "xp": 0.99,
         "fix": "FUL (A) FDR 2",
         "status": "a"
@@ -5177,7 +5181,7 @@
         "name": "Bidwell",
         "team": "COV",
         "pos": "DEF",
-        "price": 4.0,
+        "price": 3.9,
         "xp": 0.0,
         "fix": "CHE (H) FDR 3",
         "status": "a"
@@ -5557,7 +5561,7 @@
         "name": "Wharton",
         "team": "CRY",
         "pos": "MID",
-        "price": 5.3,
+        "price": 5.2,
         "xp": 1.83,
         "fix": "ARS (H) FDR 4",
         "status": "a"
@@ -9377,7 +9381,7 @@
         "name": "Davies",
         "team": "TOT",
         "pos": "DEF",
-        "price": 3.9,
+        "price": 3.8,
         "xp": 0.0,
         "fix": "BOU (H) FDR 3",
         "status": "a"
