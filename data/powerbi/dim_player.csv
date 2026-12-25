@@ -6,7 +6,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 5,J.Timber,Jurriën Timber,1,DEF,6.5,1.6,2.0,25,a
 6,Saliba,William Saliba,1,DEF,5.9,1.4,1.0,5,a
 7,Lewis-Skelly,Myles Lewis-Skelly,1,MID,5.2,0.4,0.8,18,a
-8,Calafiori,Riccardo Calafiori,1,DEF,5.5,37.9,1.4,65,a
+8,Calafiori,Riccardo Calafiori,1,DEF,5.5,37.8,1.4,65,a
 9,Hincapie,Piero Hincapié,1,DEF,5.2,0.8,2.4,17,a
 10,White,Benjamin White,1,DEF,5.2,3.7,3.6,60,a
 11,Mosquera,Cristhian Mosquera,1,DEF,5.0,1.0,0.0,12,a
@@ -40,14 +40,14 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 39,Nedeljkovic,Kosta Nedeljkovic,2,DEF,4.0,0.1,0.0,0,u
 41,Buendía,Emiliano Buendía Stati,2,MID,5.7,0.8,2.6,43,a
 44,Bailey,Leon Bailey,2,MID,5.4,0.0,0.0,0,u
-45,McGinn,John McGinn,2,MID,5.3,3.3,2.6,58,a
+45,McGinn,John McGinn,2,MID,5.3,3.2,2.6,58,a
 46,Barkley,Ross Barkley,2,MID,4.8,0.2,0.6,19,a
 47,Kamara,Boubacar Kamara,2,MID,4.9,0.3,2.4,49,a
 48,Onana,Amadou Onana,2,MID,4.9,0.0,0.0,0,i
 49,Iling Jr,Samuel Iling-Junior,2,MID,5.0,0.0,0.0,0,u
 50,Burrowes,Bradley Burrowes,2,MID,4.3,0.4,0.0,0,a
 51,George Hemmings,George Hemmings,2,MID,4.2,0.7,0.0,10,a
-52,Alysson,Alysson Edward Franco da Rocha dos Santos,2,MID,5.1,3.9,8.4,73,a
+52,Alysson,Alysson Edward Franco da Rocha dos Santos,2,MID,5.1,4.0,8.4,73,a
 53,Manzambi,Johan Manzambi,2,MID,6.2,8.7,6.8,75,a
 54,Gomes,Joao Gomes,2,MID,5.5,0.1,5.0,38,s
 55,Watkins,Ollie Watkins,2,FWD,7.8,2.1,0.0,0,u
@@ -76,7 +76,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 65,J.Araujo,Julián Araujo Zúñiga,3,DEF,4.4,0.0,0.0,0,a
 66,Soler,Julio Soler Barreto,3,DEF,4.0,0.2,0.0,1,a
 67,Rayan,Rayan Vitor Simplício Rocha,3,MID,6.3,1.8,2.0,43,a
-68,Tavernier,Marcus Tavernier,3,MID,6.8,33.7,3.6,84,a
+68,Tavernier,Marcus Tavernier,3,MID,6.8,33.6,3.6,84,a
 69,Scott,Alex Scott,3,MID,5.9,2.0,2.2,41,a
 70,Kluivert,Justin Kluivert,3,MID,5.9,1.3,2.4,52,a
 71,Cook,Lewis Cook,3,MID,4.8,0.1,0.2,21,a
@@ -87,7 +87,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 76,Tóth.A,Alex Tóth,3,MID,4.8,0.0,0.0,2,i
 77,Adli,Amine Adli,3,MID,4.8,0.0,1.6,19,a
 78,Kroupi.Jr,Junior Kroupi,3,MID,7.3,0.7,1.2,13,a
-79,Evanilson,Francisco Evanilson de Lima Barbosa,3,FWD,6.7,28.6,3.0,82,a
+79,Evanilson,Francisco Evanilson de Lima Barbosa,3,FWD,6.7,28.4,3.0,82,a
 80,Enes Ünal,Enes Ünal,3,FWD,5.5,0.0,0.0,0,u
 81,Rodríguez,Álvaro Rodríguez,3,FWD,6.0,0.2,0.4,8,a
 566,Silva,António João Pereira de Albuquerque Tavares da Silva,3,DEF,5.3,7.6,5.2,74,a
@@ -99,14 +99,14 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 84,Collins,Nathan Collins,4,DEF,5.4,0.6,0.0,11,i
 85,Van den Berg,Sepp van den Berg,4,DEF,4.9,0.5,3.8,39,a
 86,Lewis-Potter,Keane Lewis-Potter,4,MID,5.7,4.4,3.6,73,a
-87,Ajer,Kristoffer Ajer,4,DEF,4.7,6.8,4.0,68,a
+87,Ajer,Kristoffer Ajer,4,DEF,4.7,6.9,4.0,68,a
 88,Kayode,Michael Kayode,4,DEF,4.5,7.4,3.8,59,a
 89,Henry,Rico Henry,4,DEF,4.3,0.1,0.0,1,i
 90,Hickey,Aaron Hickey,4,DEF,4.4,0.0,0.0,9,i
 92,Ji-soo,Kim Ji-soo,4,DEF,4.4,0.0,0.0,0,a
 93,Schuster,Jannik Schuster,4,DEF,4.3,0.3,0.0,22,i
 94,Schade,Kevin Schade,4,MID,5.8,6.4,2.0,57,a
-95,O.Dango,Dango Ouattara,4,MID,6.4,4.9,7.8,68,a
+95,O.Dango,Dango Ouattara,4,MID,6.4,5.0,7.8,68,a
 96,Damsgaard,Mikkel Damsgaard,4,MID,5.2,0.3,2.2,33,a
 97,Jensen,Mathias Jensen,4,MID,5.4,0.1,1.0,23,a
 98,Janelt,Vitaly Janelt,4,MID,5.0,1.3,2.4,59,a
@@ -115,7 +115,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 102,Yarmoliuk,Yehor Yarmoliuk,4,MID,4.6,0.3,1.2,25,a
 103,Dasilva,Josh Dasilva,4,MID,4.8,0.0,0.0,0,a
 105,Anthony,Jaidon Anthony,4,MID,5.9,0.5,3.8,56,a
-106,Thiago,Igor Thiago Nascimento Rodrigues,4,FWD,7.9,10.4,3.2,46,a
+106,Thiago,Igor Thiago Nascimento Rodrigues,4,FWD,7.9,10.5,3.2,46,a
 107,Furo,Kaye Furo,4,FWD,4.4,0.5,0.0,0,d
 108,Wilson,Callum Wilson,4,FWD,5.3,0.2,2.4,20,i
 565,M.Sangaré,Mamadou Sangaré,4,MID,5.2,4.5,2.8,47,a
@@ -123,7 +123,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 657,Nunes,Gustavo Nunes Fernandes Gomes,4,MID,4.5,0.0,0.0,0,a
 660,Fredrick,Benjamin Fredrick,4,DEF,4.0,0.0,0.0,0,a
 661,Balcombe,Ellery Balcombe,4,GKP,4.0,0.1,0.0,0,a
-109,Verbruggen,Bart Verbruggen,5,GKP,5.0,28.7,6.2,90,a
+109,Verbruggen,Bart Verbruggen,5,GKP,5.0,28.8,6.2,90,a
 111,Steele,Jason Steele,5,GKP,3.8,3.0,0.0,0,a
 113,F.Kadıoğlu,Ferdi Kadıoğlu,5,DEF,4.3,1.3,5.2,55,a
 114,Boscagli,Olivier Boscagli,5,DEF,4.5,0.7,2.2,62,a
@@ -174,17 +174,17 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 148,Hato,Jorrel Hato,6,DEF,4.4,0.4,0.0,25,i
 149,Colwill,Levi Samuels Colwill,6,DEF,4.8,0.9,3.6,38,s
 150,M.Sarr,Mamadou Sarr,6,DEF,4.5,0.0,0.0,0,u
-151,Acheampong,Josh Acheampong,6,DEF,4.5,0.6,3.0,40,a
+151,Acheampong,Josh Acheampong,6,DEF,4.5,0.7,3.0,40,a
 152,Palestra,Marco Palestra,6,DEF,5.2,0.5,1.6,18,a
 154,Palmer,Cole Palmer,6,MID,9.5,16.8,3.4,66,a
-156,Neto,Pedro Lomba Neto,6,MID,6.6,5.5,6.2,73,a
+156,Neto,Pedro Lomba Neto,6,MID,6.6,5.6,6.2,73,a
 157,Estêvão,Estêvão Almeida de Oliveira Gonçalves,6,MID,6.3,1.0,4.0,32,a
 158,Gittens,Jamie Bynoe-Gittens,6,MID,5.8,0.0,0.0,0,d
 159,Caicedo,Moisés Caicedo Corozo,6,MID,5.3,1.3,5.6,43,a
 161,Lavia,Roméo Lavia,6,MID,5.0,0.2,3.0,39,a
 163,D.Essugo,Dário Luís Essugo,6,MID,4.5,0.1,0.0,0,u
 164,Quenda,Geovany Quenda,6,MID,5.2,0.0,0.2,10,a
-165,João Pedro,João Pedro Junqueira de Jesus,6,FWD,7.5,25.7,0.2,48,a
+165,João Pedro,João Pedro Junqueira de Jesus,6,FWD,7.5,25.9,0.2,48,a
 168,Marc Guiu,Marc Guiu Paz,6,FWD,5.0,0.1,0.0,0,u
 169,Mheuka,Shumaira Mheuka,6,FWD,4.5,0.4,0.0,0,a
 170,Emegha,Emmanuel Emegha,6,FWD,4.9,0.6,3.8,28,i
@@ -257,7 +257,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 220,Cardines,Rio Cardines,8,DEF,4.5,0.0,0.0,0,u
 221,Drakes-Thomas,Joél Drakes-Thomas,8,MID,4.3,0.1,0.0,0,a
 222,Strand Larsen,Jørgen Strand Larsen,8,FWD,5.9,0.4,1.4,40,d
-223,Mateta,Jean-Philippe Mateta,8,FWD,6.4,3.0,7.0,38,i
+223,Mateta,Jean-Philippe Mateta,8,FWD,6.4,2.9,7.0,38,i
 224,Nketiah,Eddie Nketiah,8,FWD,5.3,0.3,0.4,20,a
 225,Uche,Christantus Uche,8,FWD,5.0,0.0,0.0,0,u
 241,McNeil,Dwight McNeil,8,MID,5.2,0.1,1.6,18,a
@@ -364,7 +364,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 586,Mendy,Nobel Mendy,11,DEF,4.1,4.4,5.0,64,a
 589,Gourna-Douath,Lucas Gourna-Douath,11,MID,4.9,0.0,3.6,26,a
 617,Cho,Mohamed-Ali Cho,11,MID,5.0,0.0,1.2,19,a
-632,Ansah,Ilyas Ansah,11,FWD,4.9,0.0,2.0,10,a
+632,Ansah,Ilyas Ansah,11,FWD,4.9,0.1,2.0,10,a
 637,Vaz,Robinio Vaz,11,FWD,5.0,0.1,0.0,5,a
 638,Norton-Cuffy,Brooke Norton-Cuffy,11,DEF,3.9,0.4,1.6,14,a
 642,Thomas,Sorba Thomas,11,MID,5.5,0.0,3.0,29,a
@@ -415,7 +415,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 333,Bornauw,Sebastiaan Bornauw,13,DEF,4.5,0.0,0.0,0,u
 334,Muharemović,Tarik Muharemović,13,DEF,5.5,15.5,5.4,85,a
 335,Stach,Anton Stach,13,MID,5.9,1.3,0.8,38,d
-336,Okafor,Noah Okafor,13,MID,5.6,0.7,1.2,49,d
+336,Okafor,Noah Okafor,13,MID,5.6,0.6,1.2,49,d
 337,Aaronson,Brenden Aaronson,13,MID,5.1,0.3,0.6,22,i
 338,Ampadu,Ethan Ampadu,13,MID,5.3,0.7,3.8,57,s
 339,Longstaff,Sean Longstaff,13,MID,4.8,0.3,5.4,35,a
@@ -465,7 +465,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 376,Bajcetic,Stefan Bajčetić Maquieira,14,MID,5.0,0.0,0.0,0,u
 377,Munoz,Victor Munoz,14,MID,6.4,0.6,2.2,44,a
 378,McConnell,James McConnell,14,MID,4.3,0.2,0.4,2,a
-379,Isak,Alexander Isak,14,FWD,9.2,22.4,2.0,76,a
+379,Isak,Alexander Isak,14,FWD,9.2,22.3,2.0,76,a
 380,Ekitiké,Hugo Ekitiké,14,FWD,7.4,0.1,0.0,0,i
 381,Koumas,Lewis Koumas,14,MID,4.9,0.0,0.8,14,a
 382,Danns,Jayden Danns,14,FWD,4.5,0.2,0.0,0,a
@@ -526,7 +526,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 424,Amass,Harry Amass,16,DEF,3.9,0.2,0.0,0,a
 425,Fredricson,Tyler Fredricson,16,DEF,4.0,0.0,0.0,0,u
 426,B.Fernandes,Bruno Borges Fernandes,16,MID,11.7,20.7,7.8,86,a
-427,Mbeumo,Bryan Mbeumo,16,MID,7.5,11.2,3.0,62,a
+427,Mbeumo,Bryan Mbeumo,16,MID,7.5,11.1,3.0,62,a
 428,Cunha,Matheus Santos Carneiro da Cunha,16,MID,7.7,5.2,3.4,63,a
 429,Rashford,Marcus Rashford,16,MID,6.8,1.0,1.6,19,a
 430,Mount,Mason Mount,16,MID,5.4,0.1,1.4,14,a
@@ -547,14 +547,14 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 442,Pope,Nick Pope,17,GKP,4.8,0.8,0.0,0,a
 443,Gillespie,Mark Gillespie,17,GKP,4.4,0.0,0.0,0,a
 444,Jaouen,Ewen Jaouen,17,GKP,4.4,0.0,0.0,0,i
-445,Thiaw,Malick Thiaw,17,DEF,4.9,2.2,5.0,50,a
+445,Thiaw,Malick Thiaw,17,DEF,4.9,2.1,5.0,50,a
 446,Schär,Fabian Schär,17,DEF,4.8,0.2,0.0,12,a
 447,Botman,Sven Botman,17,DEF,5.0,0.6,0.4,29,a
 448,Burn,Dan Burn,17,DEF,4.8,0.8,4.2,36,d
 449,Hall,Lewis Hall,17,DEF,5.2,17.7,6.2,78,a
 450,Livramento,Tino Livramento,17,DEF,4.8,0.0,1.8,14,i
 451,A.Murphy,Alex Murphy,17,DEF,4.0,0.0,0.0,0,u
-453,Barnes,Harvey Barnes,17,MID,6.6,24.8,9.4,98,a
+453,Barnes,Harvey Barnes,17,MID,6.6,24.9,9.4,98,a
 454,Elanga,Anthony Elanga,17,MID,6.0,2.1,2.4,35,a
 456,J.Ramsey,Jacob Ramsey,17,MID,4.8,0.2,3.4,24,a
 457,J.Murphy,Jacob Murphy,17,MID,5.9,0.2,3.8,41,a
@@ -593,7 +593,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 477,Abbott,Zach Abbott,18,DEF,4.0,0.1,0.0,0,u
 478,Netz,Luca Netz,18,DEF,4.4,0.0,0.6,8,a
 479,Bindon,Tyler Bindon,18,DEF,4.0,0.1,0.0,0,u
-480,Gibbs-White,Morgan Gibbs-White,18,MID,8.0,14.8,5.6,69,a
+480,Gibbs-White,Morgan Gibbs-White,18,MID,8.0,14.7,5.6,69,a
 482,Hudson-Odoi,Callum Hudson-Odoi,18,MID,5.7,0.1,0.4,6,a
 483,Ndoye,Dan Ndoye,18,MID,5.4,0.4,4.4,52,a
 484,Hutchinson,Omari Hutchinson,18,MID,5.4,0.1,0.0,0,u
@@ -656,7 +656,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 531,Ellborg,Melker Ellborg,20,GKP,4.4,0.1,0.0,0,a
 532,Ballard,Daniel Ballard,20,DEF,4.7,0.7,0.0,14,i
 533,Mukiele,Nordi Mukiele,20,DEF,5.3,1.6,4.6,60,a
-534,Hume,Trai Hume,20,DEF,4.1,2.7,6.0,62,a
+534,Hume,Trai Hume,20,DEF,4.1,2.8,6.0,62,a
 535,Alderete,Omar Alderete,20,DEF,4.8,0.1,0.0,1,d
 536,Reinildo,Reinildo Mandava,20,DEF,4.4,0.2,2.8,42,a
 537,Seelt,Jenson Seelt,20,DEF,4.5,0.0,0.0,0,u
@@ -677,7 +677,7 @@ player_id,web_name,full_name,team_id,position,price_m,selected_by_percent,form,t
 552,Brobbey,Brian Brobbey,20,FWD,5.6,3.2,0.2,33,i
 553,Isidor,Wilson Isidor,20,FWD,5.3,0.7,4.2,42,d
 612,Methalie,Dayann Méthalie,20,DEF,4.5,0.0,0.2,1,a
-613,Ahoka,Jules Ahoka,20,MID,4.4,0.3,3.6,28,a
+613,Ahoka,Jules Ahoka,20,MID,4.4,0.4,3.6,28,a
 646,Fofana,Malick Fofana,20,MID,5.3,0.0,0.4,7,a
 651,J.Angulo,Juan Angulo,20,FWD,4.4,0.6,0.2,2,a
 668,Tutierov,Tymur Tutierov,20,MID,4.6,0.0,0.6,5,a
