@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:44:32.014202+00:00",
+  "generated_at": "2026-12-26T02:09:46.125039+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 16,
@@ -418,16 +418,6 @@
       "value_score": 0.989
     },
     {
-      "web_name": "De Cuyper",
-      "team_name": "Brighton",
-      "position": "DEF",
-      "price_m": 5.8,
-      "total_points": 105,
-      "form": 5.8,
-      "points_per_million": 18.1,
-      "value_score": 0.987
-    },
-    {
       "web_name": "Mendy",
       "team_name": "Hull City",
       "position": "DEF",
@@ -438,16 +428,6 @@
       "value_score": 0.987
     },
     {
-      "web_name": "Tzolakis",
-      "team_name": "Hull City",
-      "position": "GKP",
-      "price_m": 4.7,
-      "total_points": 84,
-      "form": 5.0,
-      "points_per_million": 17.87,
-      "value_score": 0.987
-    },
-    {
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "MID",
@@ -455,6 +435,26 @@
       "total_points": 98,
       "form": 9.4,
       "points_per_million": 14.85,
+      "value_score": 0.987
+    },
+    {
+      "web_name": "De Cuyper",
+      "team_name": "Brighton",
+      "position": "DEF",
+      "price_m": 5.8,
+      "total_points": 105,
+      "form": 5.8,
+      "points_per_million": 18.1,
+      "value_score": 0.987
+    },
+    {
+      "web_name": "Tzolakis",
+      "team_name": "Hull City",
+      "position": "GKP",
+      "price_m": 4.7,
+      "total_points": 84,
+      "form": 5.0,
+      "points_per_million": 17.87,
       "value_score": 0.987
     },
     {
@@ -488,16 +488,6 @@
       "value_score": 0.981
     },
     {
-      "web_name": "Vuskovic",
-      "team_name": "Brighton",
-      "position": "DEF",
-      "price_m": 5.6,
-      "total_points": 95,
-      "form": 5.0,
-      "points_per_million": 16.96,
-      "value_score": 0.976
-    },
-    {
       "web_name": "Muharemovi\u0107",
       "team_name": "Leeds",
       "position": "DEF",
@@ -505,6 +495,16 @@
       "total_points": 85,
       "form": 5.4,
       "points_per_million": 15.45,
+      "value_score": 0.976
+    },
+    {
+      "web_name": "Vuskovic",
+      "team_name": "Brighton",
+      "position": "DEF",
+      "price_m": 5.6,
+      "total_points": 95,
+      "form": 5.0,
+      "points_per_million": 16.96,
       "value_score": 0.976
     },
     {
@@ -866,7 +866,7 @@
       "price_m": 5.1,
       "total_points": 73,
       "form": 8.4,
-      "selected_by_percent": 4.0
+      "selected_by_percent": 4.5
     },
     {
       "web_name": "O.Dango",
@@ -875,7 +875,7 @@
       "price_m": 6.4,
       "total_points": 68,
       "form": 7.8,
-      "selected_by_percent": 5.0
+      "selected_by_percent": 5.8
     },
     {
       "web_name": "Gomez",
@@ -884,7 +884,7 @@
       "price_m": 5.1,
       "total_points": 89,
       "form": 7.0,
-      "selected_by_percent": 6.2
+      "selected_by_percent": 6.6
     },
     {
       "web_name": "Manzambi",
@@ -893,7 +893,7 @@
       "price_m": 6.2,
       "total_points": 75,
       "form": 6.8,
-      "selected_by_percent": 8.7
+      "selected_by_percent": 8.9
     },
     {
       "web_name": "Osorio",
@@ -911,7 +911,7 @@
       "price_m": 6.6,
       "total_points": 73,
       "form": 6.2,
-      "selected_by_percent": 5.6
+      "selected_by_percent": 5.7
     },
     {
       "web_name": "Enzo",
@@ -929,7 +929,7 @@
       "price_m": 4.1,
       "total_points": 62,
       "form": 6.0,
-      "selected_by_percent": 2.8
+      "selected_by_percent": 3.1
     },
     {
       "web_name": "Maddison",
@@ -1459,7 +1459,7 @@
       "web_name": "Awoniyi",
       "team_name": "Coventry City",
       "position": "FWD",
-      "price_m": 5.4,
+      "price_m": 5.3,
       "status": "i",
       "chance_of_playing_next_round": 0.0
     },
@@ -3010,15 +3010,19 @@
       "value_change": -0.1,
       "players_rising": 0,
       "players_falling": 1
-    }
-  ],
-  "squad_price_moves": [
+    },
     {
-      "web_name": "Konsa",
-      "price_m": 4.5,
-      "price_change": -0.1
+      "snapshot_date": "2026-12-26",
+      "gameweek": 16,
+      "squad_value": 105.1,
+      "bank": 0.2,
+      "team_value": 105.3,
+      "value_change": 0.0,
+      "players_rising": 0,
+      "players_falling": 0
     }
   ],
+  "squad_price_moves": [],
   "next_squad": {
     "gameweek": 17,
     "current_gameweek": 16,
@@ -3485,7 +3489,7 @@
         "name": "Buend\u00eda",
         "team": "AVL",
         "pos": "MID",
-        "price": 5.7,
+        "price": 5.6,
         "xp": 1.36,
         "fix": "LEE (H) FDR 3",
         "status": "a"
@@ -4155,7 +4159,7 @@
         "name": "Schade",
         "team": "BRE",
         "pos": "MID",
-        "price": 5.8,
+        "price": 5.7,
         "xp": 1.21,
         "fix": "IPS (A) FDR 2",
         "status": "a"
@@ -5365,7 +5369,7 @@
         "name": "Awoniyi",
         "team": "COV",
         "pos": "FWD",
-        "price": 5.4,
+        "price": 5.3,
         "xp": 0.0,
         "fix": "CHE (H) FDR 3",
         "status": "i"
@@ -7895,7 +7899,7 @@
         "name": "Gu\u00e9hi",
         "team": "MCI",
         "pos": "DEF",
-        "price": 5.9,
+        "price": 5.8,
         "xp": 2.54,
         "fix": "NEW (A) FDR 3",
         "status": "a"
@@ -8655,7 +8659,7 @@
         "name": "Elanga",
         "team": "NEW",
         "pos": "MID",
-        "price": 6.0,
+        "price": 5.9,
         "xp": 1.02,
         "fix": "MCI (H) FDR 4",
         "status": "a"
