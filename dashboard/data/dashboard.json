@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:09:46.125039+00:00",
+  "generated_at": "2026-12-26T09:18:02.892500+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 16,
@@ -418,26 +418,6 @@
       "value_score": 0.989
     },
     {
-      "web_name": "Mendy",
-      "team_name": "Hull City",
-      "position": "DEF",
-      "price_m": 4.1,
-      "total_points": 64,
-      "form": 5.0,
-      "points_per_million": 15.61,
-      "value_score": 0.987
-    },
-    {
-      "web_name": "Barnes",
-      "team_name": "Newcastle",
-      "position": "MID",
-      "price_m": 6.6,
-      "total_points": 98,
-      "form": 9.4,
-      "points_per_million": 14.85,
-      "value_score": 0.987
-    },
-    {
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "DEF",
@@ -448,6 +428,16 @@
       "value_score": 0.987
     },
     {
+      "web_name": "Mendy",
+      "team_name": "Hull City",
+      "position": "DEF",
+      "price_m": 4.1,
+      "total_points": 64,
+      "form": 5.0,
+      "points_per_million": 15.61,
+      "value_score": 0.987
+    },
+    {
       "web_name": "Tzolakis",
       "team_name": "Hull City",
       "position": "GKP",
@@ -455,6 +445,16 @@
       "total_points": 84,
       "form": 5.0,
       "points_per_million": 17.87,
+      "value_score": 0.987
+    },
+    {
+      "web_name": "Barnes",
+      "team_name": "Newcastle",
+      "position": "MID",
+      "price_m": 6.6,
+      "total_points": 98,
+      "form": 9.4,
+      "points_per_million": 14.85,
       "value_score": 0.987
     },
     {
@@ -488,16 +488,6 @@
       "value_score": 0.981
     },
     {
-      "web_name": "Muharemovi\u0107",
-      "team_name": "Leeds",
-      "position": "DEF",
-      "price_m": 5.5,
-      "total_points": 85,
-      "form": 5.4,
-      "points_per_million": 15.45,
-      "value_score": 0.976
-    },
-    {
       "web_name": "Vuskovic",
       "team_name": "Brighton",
       "position": "DEF",
@@ -505,6 +495,16 @@
       "total_points": 95,
       "form": 5.0,
       "points_per_million": 16.96,
+      "value_score": 0.976
+    },
+    {
+      "web_name": "Muharemovi\u0107",
+      "team_name": "Leeds",
+      "position": "DEF",
+      "price_m": 5.5,
+      "total_points": 85,
+      "form": 5.4,
+      "points_per_million": 15.45,
       "value_score": 0.976
     },
     {
@@ -866,7 +866,7 @@
       "price_m": 5.1,
       "total_points": 73,
       "form": 8.4,
-      "selected_by_percent": 4.5
+      "selected_by_percent": 4.7
     },
     {
       "web_name": "O.Dango",
@@ -875,7 +875,7 @@
       "price_m": 6.4,
       "total_points": 68,
       "form": 7.8,
-      "selected_by_percent": 5.8
+      "selected_by_percent": 6.3
     },
     {
       "web_name": "Gomez",
@@ -884,7 +884,7 @@
       "price_m": 5.1,
       "total_points": 89,
       "form": 7.0,
-      "selected_by_percent": 6.6
+      "selected_by_percent": 6.8
     },
     {
       "web_name": "Manzambi",
@@ -893,7 +893,7 @@
       "price_m": 6.2,
       "total_points": 75,
       "form": 6.8,
-      "selected_by_percent": 8.9
+      "selected_by_percent": 9.0
     },
     {
       "web_name": "Osorio",
@@ -911,7 +911,7 @@
       "price_m": 6.6,
       "total_points": 73,
       "form": 6.2,
-      "selected_by_percent": 5.7
+      "selected_by_percent": 5.8
     },
     {
       "web_name": "Enzo",
@@ -920,7 +920,7 @@
       "price_m": 6.8,
       "total_points": 54,
       "form": 6.0,
-      "selected_by_percent": 4.1
+      "selected_by_percent": 4.0
     },
     {
       "web_name": "Hume",
@@ -929,7 +929,7 @@
       "price_m": 4.1,
       "total_points": 62,
       "form": 6.0,
-      "selected_by_percent": 3.1
+      "selected_by_percent": 3.2
     },
     {
       "web_name": "Maddison",
@@ -938,7 +938,7 @@
       "price_m": 6.2,
       "total_points": 45,
       "form": 5.8,
-      "selected_by_percent": 1.4
+      "selected_by_percent": 1.5
     },
     {
       "web_name": "Elvedi",
