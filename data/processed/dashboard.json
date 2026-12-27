@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:09:31.766968+00:00",
+  "generated_at": "2026-12-27T09:42:24.493469+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 17,
@@ -8,8 +8,8 @@
     "team_name": "Suiiii FC 2.0",
     "current_gameweek": 17,
     "total_points": 1085,
-    "overall_rank": 227737,
-    "rank_climbed": 170919,
+    "overall_rank": 227736,
+    "rank_climbed": 170920,
     "team_value": 104.9,
     "bank": 0.6,
     "total_bench_points_wasted": 169,
@@ -140,7 +140,7 @@
       "gameweek": 17,
       "points": 31,
       "total_points": 1085,
-      "overall_rank": 227737,
+      "overall_rank": 227736,
       "bench_points": 12
     }
   ],
@@ -878,7 +878,7 @@
       "price_m": 6.3,
       "total_points": 83,
       "form": 7.0,
-      "selected_by_percent": 9.7
+      "selected_by_percent": 9.8
     },
     {
       "web_name": "O.Dango",
@@ -917,15 +917,6 @@
       "selected_by_percent": 3.2
     },
     {
-      "web_name": "O'Nien",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 3.9,
-      "total_points": 59,
-      "form": 5.5,
-      "selected_by_percent": 3.1
-    },
-    {
       "web_name": "Osorio",
       "team_name": "Crystal Palace",
       "position": "MID",
@@ -933,6 +924,15 @@
       "total_points": 41,
       "form": 5.5,
       "selected_by_percent": 0.1
+    },
+    {
+      "web_name": "O'Nien",
+      "team_name": "Sunderland",
+      "position": "DEF",
+      "price_m": 3.9,
+      "total_points": 59,
+      "form": 5.5,
+      "selected_by_percent": 3.1
     },
     {
       "web_name": "F.Kad\u0131o\u011flu",
@@ -2225,7 +2225,7 @@
       "position": "DEF",
       "price_m": 4.9,
       "status": "d",
-      "chance_of_playing_next_round": 75.0
+      "chance_of_playing_next_round": 25.0
     },
     {
       "web_name": "Martinez",
@@ -2290,6 +2290,14 @@
       "price_m": 4.4,
       "status": "i",
       "chance_of_playing_next_round": 0.0
+    },
+    {
+      "web_name": "Thiaw",
+      "team_name": "Newcastle",
+      "position": "DEF",
+      "price_m": 4.9,
+      "status": "d",
+      "chance_of_playing_next_round": 75.0
     },
     {
       "web_name": "Livramento",
@@ -8017,7 +8025,7 @@
         "team": "MCI",
         "pos": "MID",
         "price": 8.1,
-        "xp": 1.33,
+        "xp": 1.34,
         "fix": "EVE (A) FDR 3",
         "status": "a"
       },
@@ -8037,7 +8045,7 @@
         "team": "MCI",
         "pos": "MID",
         "price": 7.4,
-        "xp": 0.82,
+        "xp": 0.83,
         "fix": "EVE (A) FDR 3",
         "status": "a"
       },
@@ -8047,7 +8055,7 @@
         "team": "MCI",
         "pos": "MID",
         "price": 7.4,
-        "xp": 2.4,
+        "xp": 2.41,
         "fix": "EVE (A) FDR 3",
         "status": "a"
       },
@@ -8287,7 +8295,7 @@
         "team": "MUN",
         "pos": "DEF",
         "price": 4.9,
-        "xp": 0.28,
+        "xp": 0.09,
         "fix": "SUN (H) FDR 2",
         "status": "d"
       },
@@ -8607,9 +8615,9 @@
         "team": "NEW",
         "pos": "DEF",
         "price": 4.9,
-        "xp": 2.7,
+        "xp": 2.02,
         "fix": "NFO (H) FDR 2",
-        "status": "a"
+        "status": "d"
       },
       {
         "id": 446,
@@ -10007,7 +10015,7 @@
         "expected_points": 6.95,
         "form": 9.25,
         "season_ppg": 7.41,
-        "threat": 4.66,
+        "threat": 4.63,
         "minutes_security": 1.0,
         "fixture_factor": 1.0,
         "availability": 1.0,
