@@ -8,9 +8,9 @@ gameweek,slot,role,player_id,web_name,position,fixtures,expected_points,starts,i
 18,7,Start,480,Gibbs-White,MID,NEW (A) FDR 3,3.47,True,False,False,True,,False,Van Hecke,1.16,1.0,1.0,"4.4 pts/game this season, 2.2 in last 4; average fixture; xGI 0.63/GW"
 18,8,Start,366,Wirtz,MID,AVL (A) FDR 3,2.98,True,False,False,True,,True,Van Hecke,0.67,0.78,1.0,Close call: starts over Van Hecke by 0.7 xP. More xG/xA.
 18,9,Start,411,Haaland,FWD,EVE (A) FDR 3,6.95,True,False,True,True,,False,Van Hecke,4.64,1.0,1.0,"7.4 pts/game this season, 9.2 in last 4; average fixture; xGI 1.18/GW"
-18,10,Start,346,Calvert-Lewin,FWD,HUL (A) FDR 3,5.13,True,False,False,False,Start him,False,Van Hecke,2.82,1.0,1.0,"5.0 pts/game this season, 7.0 in last 4; average fixture; xGI 1.02/GW"
+18,10,Start,346,Calvert-Lewin,FWD,HUL (A) FDR 3,5.13,True,False,False,True,,False,Van Hecke,2.82,1.0,1.0,"5.0 pts/game this season, 7.0 in last 4; average fixture; xGI 1.02/GW"
 18,11,Start,79,Evanilson,FWD,CRY (A) FDR 2,2.42,True,False,False,False,Start him,True,Van Hecke,0.11,0.7,1.0,Close call: starts over Van Hecke by 0.1 xP. Easier fixture (CRY (A) FDR 2); Van Hecke has better form (3.5 pts in last 4).
 18,12,Bench GK,497,Dubravka,GKP,BHA (H) FDR 4,0.0,False,False,False,False,,False,Trafford,3.55,0.0,1.0,Backup keeper (only comes on if the starter doesn't play)
 18,13,Bench 1,112,Van Hecke,DEF,BHA (H) FDR 4,2.31,False,False,False,False,,True,Evanilson,0.11,0.75,1.0,Close call: 0.1 xP behind Evanilson. Easier fixture (CRY (A) FDR 2); Van Hecke has better form (3.5 pts in last 4).
 18,14,Bench 2,557,Tzolis,MID,FUL (A) FDR 2,2.29,False,False,False,True,Bench him,True,Evanilson,0.13,0.67,1.0,Close call: 0.1 xP behind Evanilson. Better season (4.9 pts/game); Tzolis has better form (4.5 pts in last 4).
-18,15,Bench 3,31,Konsa,DEF,FUL (A) FDR 2,1.51,False,False,False,True,Bench him,True,Evanilson,0.91,0.5,1.0,"Close call: 0.9 xP behind Evanilson. Surer of minutes (63 min avg), more xG/xA."
+18,15,Bench 3,31,Konsa,DEF,FUL (A) FDR 2,1.51,False,False,False,False,,True,Evanilson,0.91,0.5,1.0,"Close call: 0.9 xP behind Evanilson. Surer of minutes (63 min avg), more xG/xA."
