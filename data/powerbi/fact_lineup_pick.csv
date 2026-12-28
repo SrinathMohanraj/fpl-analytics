@@ -1,16 +1,16 @@
 gameweek,slot,role,player_id,web_name,position,fixtures,expected_points,starts,is_captain,is_vice_captain,currently_starting,change,borderline,rival,margin,minutes_security,availability,reason
 18,1,Start,385,Trafford,GKP,HUL (A) FDR 3,3.55,True,False,False,True,,False,Dubravka,3.55,1.0,1.0,"5.0 pts/game this season, 5.2 in last 4; average fixture"
-18,2,Start,115,De Cuyper,DEF,TOT (A) FDR 3,5.26,True,False,True,True,,False,Van Hecke,2.95,0.9,1.0,"6.8 pts/game this season, 8.0 in last 4; average fixture; xGI 0.62/GW"
+18,2,Start,115,De Cuyper,DEF,TOT (A) FDR 3,5.26,True,False,False,True,,False,Van Hecke,2.95,0.9,1.0,"6.8 pts/game this season, 8.0 in last 4; average fixture; xGI 0.62/GW"
 18,3,Start,566,Silva,DEF,CRY (A) FDR 2,4.16,True,False,False,True,,False,Van Hecke,1.85,1.0,1.0,"4.5 pts/game this season, 3.8 in last 4; easy fixture"
 18,4,Start,449,Hall,DEF,NFO (H) FDR 2,4.14,True,False,False,True,,False,Van Hecke,1.83,1.0,1.0,"4.6 pts/game this season, 4.8 in last 4; easy fixture"
-18,5,Start,124,Groß,MID,TOT (A) FDR 3,5.09,True,False,False,True,,False,Van Hecke,2.78,1.0,1.0,"6.1 pts/game this season, 6.0 in last 4; average fixture; xGI 0.70/GW"
-18,6,Start,426,B.Fernandes,MID,SUN (H) FDR 2,5.04,True,False,False,True,,False,Van Hecke,2.73,0.75,1.0,"5.7 pts/game this season, 8.5 in last 4; easy fixture; xGI 0.86/GW"
-18,7,Start,366,Wirtz,MID,AVL (A) FDR 3,2.98,True,False,False,True,,True,Van Hecke,0.67,0.78,1.0,Close call: starts over Van Hecke by 0.7 xP. More xG/xA.
-18,8,Start,480,Gibbs-White,MID,NEW (A) FDR 3,2.34,True,False,False,True,,True,Van Hecke,0.03,0.75,1.0,Close call: starts over Van Hecke by 0.0 xP. More xG/xA; Van Hecke has better form (3.5 pts in last 4).
-18,9,Start,411,Haaland,FWD,EVE (A) FDR 3,6.95,True,True,False,True,,False,Van Hecke,4.64,1.0,1.0,"7.4 pts/game this season, 9.2 in last 4; average fixture; xGI 1.18/GW"
+18,5,Start,426,B.Fernandes,MID,SUN (H) FDR 2,7.24,True,True,False,True,,False,Van Hecke,4.93,1.0,1.0,"5.8 pts/game this season, 10.0 in last 4; easy fixture; xGI 0.97/GW"
+18,6,Start,124,Groß,MID,TOT (A) FDR 3,5.09,True,False,False,True,,False,Van Hecke,2.78,1.0,1.0,"6.1 pts/game this season, 6.0 in last 4; average fixture; xGI 0.70/GW"
+18,7,Start,480,Gibbs-White,MID,NEW (A) FDR 3,3.47,True,False,False,True,,False,Van Hecke,1.16,1.0,1.0,"4.4 pts/game this season, 2.2 in last 4; average fixture; xGI 0.63/GW"
+18,8,Start,366,Wirtz,MID,AVL (A) FDR 3,2.98,True,False,False,True,,True,Van Hecke,0.67,0.78,1.0,Close call: starts over Van Hecke by 0.7 xP. More xG/xA.
+18,9,Start,411,Haaland,FWD,EVE (A) FDR 3,6.95,True,False,True,True,,False,Van Hecke,4.64,1.0,1.0,"7.4 pts/game this season, 9.2 in last 4; average fixture; xGI 1.18/GW"
 18,10,Start,346,Calvert-Lewin,FWD,HUL (A) FDR 3,5.13,True,False,False,False,Start him,False,Van Hecke,2.82,1.0,1.0,"5.0 pts/game this season, 7.0 in last 4; average fixture; xGI 1.02/GW"
 18,11,Start,79,Evanilson,FWD,CRY (A) FDR 2,2.42,True,False,False,False,Start him,True,Van Hecke,0.11,0.7,1.0,Close call: starts over Van Hecke by 0.1 xP. Easier fixture (CRY (A) FDR 2); Van Hecke has better form (3.5 pts in last 4).
 18,12,Bench GK,497,Dubravka,GKP,BHA (H) FDR 4,0.0,False,False,False,False,,False,Trafford,3.55,0.0,1.0,Backup keeper (only comes on if the starter doesn't play)
-18,13,Bench 1,112,Van Hecke,DEF,BHA (H) FDR 4,2.31,False,False,False,False,,True,Gibbs-White,0.03,0.75,1.0,Close call: 0.0 xP behind Gibbs-White. More xG/xA; Van Hecke has better form (3.5 pts in last 4).
-18,14,Bench 2,557,Tzolis,MID,FUL (A) FDR 2,1.54,False,False,False,True,Bench him,True,Gibbs-White,0.8,0.48,1.0,"Close call: 0.8 xP behind Gibbs-White. Better season (4.6 pts/game), surer of minutes (68 min avg); Tzolis has better form (3.8 pts in last 4)."
-18,15,Bench 3,31,Konsa,DEF,FUL (A) FDR 2,1.51,False,False,False,True,Bench him,True,Gibbs-White,0.83,0.5,1.0,"Close call: 0.8 xP behind Gibbs-White. More xG/xA, surer of minutes (68 min avg); Konsa has easier fixture (FUL (A) FDR 2)."
+18,13,Bench 1,112,Van Hecke,DEF,BHA (H) FDR 4,2.31,False,False,False,False,,True,Evanilson,0.11,0.75,1.0,Close call: 0.1 xP behind Evanilson. Easier fixture (CRY (A) FDR 2); Van Hecke has better form (3.5 pts in last 4).
+18,14,Bench 2,557,Tzolis,MID,FUL (A) FDR 2,2.29,False,False,False,True,Bench him,True,Evanilson,0.13,0.67,1.0,Close call: 0.1 xP behind Evanilson. Better season (4.9 pts/game); Tzolis has better form (4.5 pts in last 4).
+18,15,Bench 3,31,Konsa,DEF,FUL (A) FDR 2,1.51,False,False,False,True,Bench him,True,Evanilson,0.91,0.5,1.0,"Close call: 0.9 xP behind Evanilson. Surer of minutes (63 min avg), more xG/xA."
