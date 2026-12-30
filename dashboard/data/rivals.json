@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-29T10:19:04.092590+00:00",
+  "generated_at": "2026-12-30T02:09:38.184771+00:00",
   "entry_id": 1702239,
-  "current_gameweek": 17,
+  "current_gameweek": 18,
   "available_leagues": [
     {
       "id": 16,
       "name": "Man Utd",
       "private": false,
-      "rank": 42307,
-      "size": 1860549
+      "rank": 51023,
+      "size": 1863170
     },
     {
       "id": 120,
       "name": "India",
       "private": false,
-      "rank": 5735,
-      "size": 254513
+      "rank": 6998,
+      "size": 254795
     },
     {
       "id": 276,
       "name": "Gameweek 1",
       "private": false,
-      "rank": 218516,
-      "size": 8881799
+      "rank": 266770,
+      "size": 8881616
     },
     {
       "id": 314,
       "name": "Overall",
       "private": false,
-      "rank": 218550,
-      "size": 11422332
+      "rank": 266824,
+      "size": 11443250
     },
     {
       "id": 322,
       "name": "Top 10% 25/26 League",
       "private": false,
-      "rank": 124969,
-      "size": 1225219
+      "rank": 149984,
+      "size": 1225241
     },
     {
       "id": 26756,
@@ -49,22 +49,22 @@
       "id": 431170,
       "name": "Adobe Express Badge League",
       "private": false,
-      "rank": 71621,
-      "size": 3045755
+      "rank": 87739,
+      "size": 3054909
     },
     {
       "id": 1234984,
       "name": "Jio Star League",
       "private": false,
-      "rank": 5735,
-      "size": 254513
+      "rank": 6998,
+      "size": 254795
     },
     {
       "id": 2430021,
       "name": "Second Chance",
       "private": false,
-      "rank": 1101076,
-      "size": 11422332
+      "rank": 1248174,
+      "size": 11443250
     }
   ],
   "leagues": [
@@ -81,12 +81,12 @@
           "is_me": true,
           "rank": 1,
           "last_rank": 1,
-          "total": 1100,
-          "gw_points": 46,
+          "total": 1113,
+          "gw_points": 17,
           "gap_to_me": 0,
-          "transfer_cost": 0,
+          "transfer_cost": 4,
           "chip": "",
-          "captain": "Gibbs-White",
+          "captain": "Haaland",
           "head_to_head": null
         },
         {
@@ -96,9 +96,9 @@
           "is_me": false,
           "rank": 2,
           "last_rank": 2,
-          "total": 1090,
-          "gw_points": 60,
-          "gap_to_me": 10,
+          "total": 1107,
+          "gw_points": 17,
+          "gap_to_me": 6,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -110,8 +110,8 @@
                 "team": "MUN",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 92
               },
               {
@@ -120,9 +120,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 346,
@@ -130,19 +130,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 566,
@@ -150,8 +140,18 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
                 "season_points": 76
               },
               {
@@ -159,10 +159,30 @@
                 "name": "Gibbs-White",
                 "team": "NFO",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
               },
               {
                 "player_id": 557,
@@ -170,19 +190,9 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 43
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
                 "gw_points": 0,
                 "counted": 0,
-                "season_points": 63
+                "season_points": 43
               },
               {
                 "player_id": 497,
@@ -202,19 +212,9 @@
                 "team": "NEW",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 100
-              },
-              {
-                "player_id": 60,
-                "name": "Hill",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 4,
-                "counted": 4,
-                "season_points": 86
               },
               {
                 "player_id": 334,
@@ -222,8 +222,28 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 1,
-                "counted": 1,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 92
+              },
+              {
+                "player_id": 166,
+                "name": "N.Jackson",
+                "team": "AVL",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 92
+              },
+              {
+                "player_id": 60,
+                "name": "Hill",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 86
               },
               {
@@ -232,8 +252,8 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 86
               },
               {
@@ -242,8 +262,8 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 74
               },
               {
@@ -252,8 +272,8 @@
                 "team": "LIV",
                 "starter": true,
                 "captain": false,
-                "gw_points": 10,
-                "counted": 10,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 67
               },
               {
@@ -262,19 +282,19 @@
                 "team": "BHA",
                 "starter": false,
                 "captain": false,
-                "gw_points": 7,
+                "gw_points": 2,
                 "counted": 0,
-                "season_points": 97
+                "season_points": 99
               },
               {
-                "player_id": 166,
-                "name": "N.Jackson",
-                "team": "AVL",
+                "player_id": 79,
+                "name": "Evanilson",
+                "team": "BOU",
                 "starter": false,
                 "captain": false,
-                "gw_points": 9,
+                "gw_points": 0,
                 "counted": 0,
-                "season_points": 92
+                "season_points": 83
               },
               {
                 "player_id": 8,
@@ -289,20 +309,230 @@
             ],
             "multiplier_diffs": [
               {
-                "name": "Evanilson",
+                "name": "Wirtz",
                 "my_multiplier": 0,
                 "their_multiplier": 1,
-                "swing": -1
+                "swing": 0
               },
               {
-                "name": "Haaland",
-                "my_multiplier": 1,
-                "their_multiplier": 2,
-                "swing": -12
+                "name": "Gro\u00df",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": -5
+              }
+            ],
+            "shared": 5,
+            "gw_swing": 0
+          }
+        },
+        {
+          "entry_id": 1729610,
+          "entry_name": "RedDeadRedemption",
+          "manager_name": "Shrish gogul S",
+          "is_me": false,
+          "rank": 3,
+          "last_rank": 4,
+          "total": 1038,
+          "gw_points": 25,
+          "gap_to_me": 75,
+          "transfer_cost": 0,
+          "chip": "",
+          "captain": "Haaland",
+          "head_to_head": {
+            "mine_only": [
+              {
+                "player_id": 426,
+                "name": "B.Fernandes",
+                "team": "MUN",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 92
+              },
+              {
+                "player_id": 385,
+                "name": "Trafford",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
+              },
+              {
+                "player_id": 566,
+                "name": "Silva",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 480,
+                "name": "Gibbs-White",
+                "team": "NFO",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
+              },
+              {
+                "player_id": 557,
+                "name": "Tzolis",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 43
+              },
+              {
+                "player_id": 112,
+                "name": "Van Hecke",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 0,
+                "season_points": 86
+              },
+              {
+                "player_id": 497,
+                "name": "Dubravka",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 0
+              }
+            ],
+            "theirs_only": [
+              {
+                "player_id": 453,
+                "name": "Barnes",
+                "team": "NEW",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 100
+              },
+              {
+                "player_id": 109,
+                "name": "Verbruggen",
+                "team": "BHA",
+                "starter": true,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 2,
+                "season_points": 99
+              },
+              {
+                "player_id": 4,
+                "name": "Gabriel",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 87
+              },
+              {
+                "player_id": 332,
+                "name": "Justin",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 12,
+                "counted": 12,
+                "season_points": 87
+              },
+              {
+                "player_id": 40,
+                "name": "Rogers",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 81
+              },
+              {
+                "player_id": 95,
+                "name": "O.Dango",
+                "team": "BRE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 69
+              },
+              {
+                "player_id": 572,
+                "name": "Tzolakis",
+                "team": "HUL",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 88
+              },
+              {
+                "player_id": 79,
+                "name": "Evanilson",
+                "team": "BOU",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
+              },
+              {
+                "player_id": 305,
+                "name": "Davis",
+                "team": "IPS",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 47
+              }
+            ],
+            "multiplier_diffs": [
+              {
+                "name": "Wirtz",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": 0
               }
             ],
             "shared": 6,
-            "gw_swing": -14
+            "gw_swing": -8
           }
         },
         {
@@ -310,12 +540,12 @@
           "entry_name": "Bardarjisadii",
           "manager_name": "Abhishek Jambunathan",
           "is_me": false,
-          "rank": 3,
-          "last_rank": 4,
-          "total": 1019,
-          "gw_points": 75,
-          "gap_to_me": 81,
-          "transfer_cost": 8,
+          "rank": 4,
+          "last_rank": 3,
+          "total": 1023,
+          "gw_points": 8,
+          "gap_to_me": 90,
+          "transfer_cost": 4,
           "chip": "",
           "captain": "Jo\u00e3o Pedro",
           "head_to_head": {
@@ -326,8 +556,8 @@
                 "team": "MUN",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 92
               },
               {
@@ -336,9 +566,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 346,
@@ -346,9 +576,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 566,
@@ -356,8 +586,18 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
                 "season_points": 76
               },
               {
@@ -365,10 +605,20 @@
                 "name": "Gibbs-White",
                 "team": "NFO",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 71
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
               },
               {
                 "player_id": 557,
@@ -376,8 +626,8 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 43
               },
               {
@@ -386,19 +636,9 @@
                 "team": "TOT",
                 "starter": false,
                 "captain": false,
-                "gw_points": 9,
+                "gw_points": 2,
                 "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 63
+                "season_points": 86
               },
               {
                 "player_id": 497,
@@ -418,9 +658,39 @@
                 "team": "BHA",
                 "starter": true,
                 "captain": false,
-                "gw_points": 8,
-                "counted": 8,
-                "season_points": 103
+                "gw_points": 4,
+                "counted": 4,
+                "season_points": 107
+              },
+              {
+                "player_id": 453,
+                "name": "Barnes",
+                "team": "NEW",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 100
+              },
+              {
+                "player_id": 166,
+                "name": "N.Jackson",
+                "team": "AVL",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 92
+              },
+              {
+                "player_id": 449,
+                "name": "Hall",
+                "team": "NEW",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 79
               },
               {
                 "player_id": 1,
@@ -428,19 +698,9 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 74
-              },
-              {
-                "player_id": 362,
-                "name": "Jacquet",
-                "team": "LIV",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 72
               },
               {
                 "player_id": 95,
@@ -448,8 +708,8 @@
                 "team": "BRE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 1,
-                "counted": 1,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 69
               },
               {
@@ -458,39 +718,29 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 69
               },
               {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
+                "player_id": 534,
+                "name": "Hume",
+                "team": "SUN",
                 "starter": true,
                 "captain": false,
                 "gw_points": 0,
                 "counted": 0,
-                "season_points": 65
+                "season_points": 67
               },
               {
-                "player_id": 165,
-                "name": "Jo\u00e3o Pedro",
-                "team": "CHE",
-                "starter": true,
-                "captain": true,
-                "gw_points": 17,
-                "counted": 34,
-                "season_points": 65
-              },
-              {
-                "player_id": 453,
-                "name": "Barnes",
-                "team": "NEW",
+                "player_id": 362,
+                "name": "Jacquet",
+                "team": "LIV",
                 "starter": false,
                 "captain": false,
-                "gw_points": 2,
+                "gw_points": 0,
                 "counted": 0,
-                "season_points": 100
+                "season_points": 72
               },
               {
                 "player_id": 57,
@@ -498,231 +748,27 @@
                 "team": "BOU",
                 "starter": false,
                 "captain": false,
-                "gw_points": 3,
+                "gw_points": 0,
                 "counted": 0,
                 "season_points": 52
               }
             ],
             "multiplier_diffs": [
               {
-                "name": "Hall",
-                "my_multiplier": 1,
-                "their_multiplier": 0,
-                "swing": 1
-              }
-            ],
-            "shared": 6,
-            "gw_swing": -29
-          }
-        },
-        {
-          "entry_id": 1729610,
-          "entry_name": "RedDeadRedemption",
-          "manager_name": "Shrish gogul S",
-          "is_me": false,
-          "rank": 4,
-          "last_rank": 3,
-          "total": 1013,
-          "gw_points": 57,
-          "gap_to_me": 87,
-          "transfer_cost": 4,
-          "chip": "",
-          "captain": "Haaland",
-          "head_to_head": {
-            "mine_only": [
-              {
-                "player_id": 426,
-                "name": "B.Fernandes",
-                "team": "MUN",
-                "starter": true,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 6,
-                "season_points": 92
-              },
-              {
-                "player_id": 385,
-                "name": "Trafford",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
-              },
-              {
-                "player_id": 566,
-                "name": "Silva",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 76
-              },
-              {
-                "player_id": 480,
-                "name": "Gibbs-White",
-                "team": "NFO",
-                "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
-                "season_points": 71
-              },
-              {
-                "player_id": 557,
-                "name": "Tzolis",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 43
-              },
-              {
-                "player_id": 112,
-                "name": "Van Hecke",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 9,
-                "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 63
-              },
-              {
-                "player_id": 497,
-                "name": "Dubravka",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 0
-              }
-            ],
-            "theirs_only": [
-              {
-                "player_id": 453,
-                "name": "Barnes",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 100
-              },
-              {
-                "player_id": 109,
-                "name": "Verbruggen",
-                "team": "BHA",
-                "starter": true,
-                "captain": false,
-                "gw_points": 7,
-                "counted": 7,
-                "season_points": 97
-              },
-              {
-                "player_id": 4,
-                "name": "Gabriel",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 87
-              },
-              {
-                "player_id": 40,
-                "name": "Rogers",
-                "team": "CHE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 5,
-                "counted": 5,
-                "season_points": 81
-              },
-              {
-                "player_id": 95,
-                "name": "O.Dango",
-                "team": "BRE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 69
-              },
-              {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
-              },
-              {
-                "player_id": 572,
-                "name": "Tzolakis",
-                "team": "HUL",
-                "starter": false,
-                "captain": false,
-                "gw_points": 4,
-                "counted": 0,
-                "season_points": 88
-              },
-              {
-                "player_id": 332,
-                "name": "Justin",
-                "team": "LEE",
-                "starter": false,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 0,
-                "season_points": 75
-              },
-              {
-                "player_id": 305,
-                "name": "Davis",
-                "team": "IPS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 5,
-                "counted": 0,
-                "season_points": 47
-              }
-            ],
-            "multiplier_diffs": [
-              {
-                "name": "Haaland",
+                "name": "Jo\u00e3o Pedro",
                 "my_multiplier": 1,
                 "their_multiplier": 2,
-                "swing": -12
+                "swing": 0
+              },
+              {
+                "name": "Haaland",
+                "my_multiplier": 2,
+                "their_multiplier": 1,
+                "swing": 2
               }
             ],
-            "shared": 6,
-            "gw_swing": -11
+            "shared": 5,
+            "gw_swing": 9
           }
         },
         {
@@ -732,9 +778,9 @@
           "is_me": false,
           "rank": 5,
           "last_rank": 5,
-          "total": 999,
-          "gw_points": 59,
-          "gap_to_me": 101,
+          "total": 1011,
+          "gw_points": 12,
+          "gap_to_me": 102,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -746,9 +792,39 @@
                 "team": "MUN",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 92
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
+                "season_points": 76
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
               },
               {
                 "player_id": 557,
@@ -756,8 +832,8 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 43
               },
               {
@@ -766,19 +842,9 @@
                 "team": "TOT",
                 "starter": false,
                 "captain": false,
-                "gw_points": 9,
+                "gw_points": 2,
                 "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 63
+                "season_points": 86
               },
               {
                 "player_id": 497,
@@ -793,13 +859,23 @@
             ],
             "theirs_only": [
               {
+                "player_id": 79,
+                "name": "Evanilson",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
+              },
+              {
                 "player_id": 40,
                 "name": "Rogers",
                 "team": "CHE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 5,
-                "counted": 5,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 81
               },
               {
@@ -808,8 +884,8 @@
                 "team": "BRE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 7,
-                "counted": 7,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 75
               },
               {
@@ -818,8 +894,8 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 74
               },
               {
@@ -828,9 +904,19 @@
                 "team": "BRE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 1,
-                "counted": 1,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 69
+              },
+              {
+                "player_id": 449,
+                "name": "Hall",
+                "team": "NEW",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 79
               },
               {
                 "player_id": 282,
@@ -845,32 +931,230 @@
             ],
             "multiplier_diffs": [
               {
-                "name": "Gibbs-White",
-                "my_multiplier": 2,
-                "their_multiplier": 1,
-                "swing": 2
-              },
-              {
                 "name": "Trafford",
                 "my_multiplier": 1,
                 "their_multiplier": 0,
-                "swing": 2
+                "swing": 6
               },
               {
-                "name": "Hall",
-                "my_multiplier": 1,
-                "their_multiplier": 0,
-                "swing": 1
-              },
-              {
-                "name": "Haaland",
-                "my_multiplier": 1,
-                "their_multiplier": 2,
-                "swing": -12
+                "name": "Wirtz",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": 0
               }
             ],
-            "shared": 10,
-            "gw_swing": -13
+            "shared": 8,
+            "gw_swing": 5
+          }
+        },
+        {
+          "entry_id": 6004632,
+          "entry_name": "Soldier boy",
+          "manager_name": "Ashraff Arshath",
+          "is_me": false,
+          "rank": 6,
+          "last_rank": 8,
+          "total": 976,
+          "gw_points": 26,
+          "gap_to_me": 137,
+          "transfer_cost": 0,
+          "chip": "freehit",
+          "captain": "Haaland",
+          "head_to_head": {
+            "mine_only": [
+              {
+                "player_id": 566,
+                "name": "Silva",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
+                "season_points": 76
+              },
+              {
+                "player_id": 480,
+                "name": "Gibbs-White",
+                "team": "NFO",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
+              },
+              {
+                "player_id": 557,
+                "name": "Tzolis",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 43
+              },
+              {
+                "player_id": 366,
+                "name": "Wirtz",
+                "team": "LIV",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 89
+              },
+              {
+                "player_id": 112,
+                "name": "Van Hecke",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 0,
+                "season_points": 86
+              },
+              {
+                "player_id": 497,
+                "name": "Dubravka",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 0
+              }
+            ],
+            "theirs_only": [
+              {
+                "player_id": 453,
+                "name": "Barnes",
+                "team": "NEW",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 100
+              },
+              {
+                "player_id": 127,
+                "name": "Gomez",
+                "team": "BHA",
+                "starter": true,
+                "captain": false,
+                "gw_points": 3,
+                "counted": 3,
+                "season_points": 94
+              },
+              {
+                "player_id": 4,
+                "name": "Gabriel",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 87
+              },
+              {
+                "player_id": 87,
+                "name": "Ajer",
+                "team": "BRE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 75
+              },
+              {
+                "player_id": 26,
+                "name": "Havertz",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 74
+              },
+              {
+                "player_id": 539,
+                "name": "O'Nien",
+                "team": "SUN",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 59
+              },
+              {
+                "player_id": 51,
+                "name": "George Hemmings",
+                "team": "AVL",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 11
+              },
+              {
+                "player_id": 306,
+                "name": "Greaves",
+                "team": "IPS",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 9
+              },
+              {
+                "player_id": 58,
+                "name": "Forster",
+                "team": "BOU",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 0
+              }
+            ],
+            "multiplier_diffs": [
+              {
+                "name": "Gro\u00df",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": -5
+              }
+            ],
+            "shared": 6,
+            "gw_swing": -9
           }
         },
         {
@@ -878,12 +1162,12 @@
           "entry_name": "Vetri Nichiyam CF",
           "manager_name": "Abishek Schumacher",
           "is_me": false,
-          "rank": 6,
+          "rank": 7,
           "last_rank": 6,
-          "total": 959,
-          "gw_points": 62,
-          "gap_to_me": 141,
-          "transfer_cost": 4,
+          "total": 968,
+          "gw_points": 9,
+          "gap_to_me": 145,
+          "transfer_cost": 0,
           "chip": "",
           "captain": "Thiago",
           "head_to_head": {
@@ -893,10 +1177,10 @@
                 "name": "Haaland",
                 "team": "MCI",
                 "starter": true,
-                "captain": false,
-                "gw_points": 12,
-                "counted": 12,
-                "season_points": 126
+                "captain": true,
+                "gw_points": 2,
+                "counted": 4,
+                "season_points": 128
               },
               {
                 "player_id": 115,
@@ -904,9 +1188,9 @@
                 "team": "BHA",
                 "starter": true,
                 "captain": false,
-                "gw_points": 10,
-                "counted": 10,
-                "season_points": 115
+                "gw_points": 2,
+                "counted": 2,
+                "season_points": 117
               },
               {
                 "player_id": 426,
@@ -914,8 +1198,8 @@
                 "team": "MUN",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 92
               },
               {
@@ -924,9 +1208,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 346,
@@ -934,29 +1218,39 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
                 "starter": true,
                 "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
+                "gw_points": -1,
+                "counted": -1,
+                "season_points": 76
               },
               {
                 "player_id": 480,
                 "name": "Gibbs-White",
                 "team": "NFO",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 71
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
               },
               {
                 "player_id": 557,
@@ -964,9 +1258,19 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 43
+              },
+              {
+                "player_id": 124,
+                "name": "Gro\u00df",
+                "team": "BHA",
+                "starter": false,
+                "captain": false,
+                "gw_points": 5,
+                "counted": 0,
+                "season_points": 108
               },
               {
                 "player_id": 112,
@@ -974,29 +1278,9 @@
                 "team": "TOT",
                 "starter": false,
                 "captain": false,
-                "gw_points": 9,
+                "gw_points": 2,
                 "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 79,
-                "name": "Evanilson",
-                "team": "BOU",
-                "starter": false,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 0,
-                "season_points": 83
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 63
+                "season_points": 86
               },
               {
                 "player_id": 497,
@@ -1011,14 +1295,14 @@
             ],
             "theirs_only": [
               {
-                "player_id": 504,
-                "name": "Vuskovic",
-                "team": "BHA",
+                "player_id": 330,
+                "name": "Bogle",
+                "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 8,
-                "counted": 8,
-                "season_points": 103
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 4,
@@ -1026,8 +1310,8 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 87
               },
               {
@@ -1036,8 +1320,8 @@
                 "team": "AVL",
                 "starter": true,
                 "captain": false,
-                "gw_points": 8,
-                "counted": 8,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 83
               },
               {
@@ -1046,8 +1330,8 @@
                 "team": "CHE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 5,
-                "counted": 5,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 81
               },
               {
@@ -1056,19 +1340,9 @@
                 "team": "LIV",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 78
-              },
-              {
-                "player_id": 362,
-                "name": "Jacquet",
-                "team": "LIV",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 72
               },
               {
                 "player_id": 496,
@@ -1076,19 +1350,19 @@
                 "team": "TOT",
                 "starter": true,
                 "captain": false,
-                "gw_points": 10,
-                "counted": 10,
-                "season_points": 71
+                "gw_points": 3,
+                "counted": 3,
+                "season_points": 74
               },
               {
-                "player_id": 165,
-                "name": "Jo\u00e3o Pedro",
-                "team": "CHE",
+                "player_id": 515,
+                "name": "Maddison",
+                "team": "TOT",
                 "starter": true,
                 "captain": false,
-                "gw_points": 17,
-                "counted": 17,
-                "season_points": 65
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 55
               },
               {
                 "player_id": 106,
@@ -1096,19 +1370,39 @@
                 "team": "BRE",
                 "starter": true,
                 "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 48
               },
               {
-                "player_id": 330,
-                "name": "Bogle",
-                "team": "LEE",
+                "player_id": 429,
+                "name": "Rashford",
+                "team": "MUN",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 30
+              },
+              {
+                "player_id": 504,
+                "name": "Vuskovic",
+                "team": "BHA",
                 "starter": false,
                 "captain": false,
-                "gw_points": 3,
+                "gw_points": 4,
                 "counted": 0,
-                "season_points": 85
+                "season_points": 107
+              },
+              {
+                "player_id": 362,
+                "name": "Jacquet",
+                "team": "LIV",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 72
               },
               {
                 "player_id": 597,
@@ -1116,31 +1410,14 @@
                 "team": "AVL",
                 "starter": false,
                 "captain": false,
-                "gw_points": 8,
+                "gw_points": 0,
                 "counted": 0,
                 "season_points": 63
-              },
-              {
-                "player_id": 515,
-                "name": "Maddison",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 10,
-                "counted": 0,
-                "season_points": 55
               }
             ],
-            "multiplier_diffs": [
-              {
-                "name": "Silva",
-                "my_multiplier": 1,
-                "their_multiplier": 0,
-                "swing": 2
-              }
-            ],
+            "multiplier_diffs": [],
             "shared": 3,
-            "gw_swing": -16
+            "gw_swing": 8
           }
         },
         {
@@ -1148,45 +1425,35 @@
           "entry_name": "Badman",
           "manager_name": "Better call Badman",
           "is_me": false,
-          "rank": 7,
+          "rank": 8,
           "last_rank": 7,
-          "total": 951,
-          "gw_points": 58,
-          "gap_to_me": 149,
+          "total": 966,
+          "gw_points": 15,
+          "gap_to_me": 147,
           "transfer_cost": 0,
-          "chip": "",
-          "captain": "Barnes",
+          "chip": "freehit",
+          "captain": "Palmer",
           "head_to_head": {
             "mine_only": [
               {
-                "player_id": 426,
-                "name": "B.Fernandes",
-                "team": "MUN",
+                "player_id": 411,
+                "name": "Haaland",
+                "team": "MCI",
+                "starter": true,
+                "captain": true,
+                "gw_points": 2,
+                "counted": 4,
+                "season_points": 128
+              },
+              {
+                "player_id": 346,
+                "name": "Calvert-Lewin",
+                "team": "LEE",
                 "starter": true,
                 "captain": false,
                 "gw_points": 6,
                 "counted": 6,
-                "season_points": 92
-              },
-              {
-                "player_id": 385,
-                "name": "Trafford",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
+                "season_points": 91
               },
               {
                 "player_id": 566,
@@ -1194,8 +1461,18 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
                 "season_points": 76
               },
               {
@@ -1203,10 +1480,20 @@
                 "name": "Gibbs-White",
                 "team": "NFO",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 71
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
               },
               {
                 "player_id": 557,
@@ -1214,9 +1501,19 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 43
+              },
+              {
+                "player_id": 366,
+                "name": "Wirtz",
+                "team": "LIV",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 89
               },
               {
                 "player_id": 112,
@@ -1224,19 +1521,9 @@
                 "team": "TOT",
                 "starter": false,
                 "captain": false,
-                "gw_points": 9,
+                "gw_points": 2,
                 "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 63
+                "season_points": 86
               },
               {
                 "player_id": 497,
@@ -1255,9 +1542,9 @@
                 "name": "Barnes",
                 "team": "NEW",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 100
               },
               {
@@ -1266,9 +1553,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 86
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 92
               },
               {
                 "player_id": 60,
@@ -1276,29 +1563,9 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 4,
-                "counted": 4,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 86
-              },
-              {
-                "player_id": 68,
-                "name": "Tavernier",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 86
-              },
-              {
-                "player_id": 40,
-                "name": "Rogers",
-                "team": "CHE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 5,
-                "counted": 5,
-                "season_points": 81
               },
               {
                 "player_id": 87,
@@ -1306,19 +1573,29 @@
                 "team": "BRE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 7,
-                "counted": 7,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 75
               },
               {
-                "player_id": 1,
-                "name": "Raya",
-                "team": "ARS",
+                "player_id": 154,
+                "name": "Palmer",
+                "team": "CHE",
+                "starter": true,
+                "captain": true,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 72
+              },
+              {
+                "player_id": 95,
+                "name": "O.Dango",
+                "team": "BRE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 74
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 69
               },
               {
                 "player_id": 277,
@@ -1326,185 +1603,19 @@
                 "team": "HUL",
                 "starter": true,
                 "captain": false,
-                "gw_points": 8,
-                "counted": 8,
-                "season_points": 61
-              },
-              {
-                "player_id": 623,
-                "name": "Bentley",
-                "team": "COV",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 0
-              }
-            ],
-            "multiplier_diffs": [
-              {
-                "name": "Wirtz",
-                "my_multiplier": 1,
-                "their_multiplier": 0,
-                "swing": 1
-              },
-              {
-                "name": "Calvert-Lewin",
-                "my_multiplier": 1,
-                "their_multiplier": 0,
-                "swing": 2
-              }
-            ],
-            "shared": 6,
-            "gw_swing": -12
-          }
-        },
-        {
-          "entry_id": 6004632,
-          "entry_name": "Soldier boy",
-          "manager_name": "Ashraff Arshath",
-          "is_me": false,
-          "rank": 8,
-          "last_rank": 9,
-          "total": 950,
-          "gw_points": 65,
-          "gap_to_me": 150,
-          "transfer_cost": 0,
-          "chip": "",
-          "captain": "Haaland",
-          "head_to_head": {
-            "mine_only": [
-              {
-                "player_id": 426,
-                "name": "B.Fernandes",
-                "team": "MUN",
-                "starter": true,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 6,
-                "season_points": 92
-              },
-              {
-                "player_id": 385,
-                "name": "Trafford",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
                 "gw_points": 1,
                 "counted": 1,
-                "season_points": 79
+                "season_points": 62
               },
               {
-                "player_id": 566,
-                "name": "Silva",
-                "team": "BOU",
+                "player_id": 106,
+                "name": "Thiago",
+                "team": "BRE",
                 "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 76
-              },
-              {
-                "player_id": 557,
-                "name": "Tzolis",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 43
-              },
-              {
-                "player_id": 112,
-                "name": "Van Hecke",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 9,
-                "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 79,
-                "name": "Evanilson",
-                "team": "BOU",
-                "starter": false,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 0,
-                "season_points": 83
-              },
-              {
-                "player_id": 497,
-                "name": "Dubravka",
-                "team": "TOT",
-                "starter": false,
                 "captain": false,
                 "gw_points": 0,
                 "counted": 0,
-                "season_points": 0
-              }
-            ],
-            "theirs_only": [
-              {
-                "player_id": 453,
-                "name": "Barnes",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 100
-              },
-              {
-                "player_id": 109,
-                "name": "Verbruggen",
-                "team": "BHA",
-                "starter": true,
-                "captain": false,
-                "gw_points": 7,
-                "counted": 7,
-                "season_points": 97
-              },
-              {
-                "player_id": 60,
-                "name": "Hill",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 4,
-                "counted": 4,
-                "season_points": 86
-              },
-              {
-                "player_id": 86,
-                "name": "Lewis-Potter",
-                "team": "BRE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 76
-              },
-              {
-                "player_id": 87,
-                "name": "Ajer",
-                "team": "BRE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 7,
-                "counted": 7,
-                "season_points": 75
+                "season_points": 48
               },
               {
                 "player_id": 572,
@@ -1512,47 +1623,31 @@
                 "team": "HUL",
                 "starter": false,
                 "captain": false,
-                "gw_points": 4,
+                "gw_points": 0,
                 "counted": 0,
                 "season_points": 88
               },
               {
-                "player_id": 249,
-                "name": "Barry",
-                "team": "EVE",
+                "player_id": 26,
+                "name": "Havertz",
+                "team": "ARS",
                 "starter": false,
                 "captain": false,
-                "gw_points": 2,
+                "gw_points": 0,
                 "counted": 0,
-                "season_points": 78
-              },
-              {
-                "player_id": 279,
-                "name": "Ajayi",
-                "team": "HUL",
-                "starter": false,
-                "captain": false,
-                "gw_points": 4,
-                "counted": 0,
-                "season_points": 77
+                "season_points": 74
               }
             ],
             "multiplier_diffs": [
               {
-                "name": "Gibbs-White",
-                "my_multiplier": 2,
-                "their_multiplier": 1,
-                "swing": 2
-              },
-              {
-                "name": "Haaland",
+                "name": "Jo\u00e3o Pedro",
                 "my_multiplier": 1,
-                "their_multiplier": 2,
-                "swing": -12
+                "their_multiplier": 0,
+                "swing": 0
               }
             ],
-            "shared": 7,
-            "gw_swing": -19
+            "shared": 5,
+            "gw_swing": 2
           }
         },
         {
@@ -1561,10 +1656,10 @@
           "manager_name": "mohamed asif",
           "is_me": false,
           "rank": 9,
-          "last_rank": 10,
-          "total": 934,
-          "gw_points": 53,
-          "gap_to_me": 166,
+          "last_rank": 9,
+          "total": 951,
+          "gw_points": 17,
+          "gap_to_me": 162,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Haaland",
@@ -1576,8 +1671,8 @@
                 "team": "MUN",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 92
               },
               {
@@ -1586,9 +1681,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 346,
@@ -1596,19 +1691,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 566,
@@ -1616,8 +1701,8 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 76
               },
               {
@@ -1625,10 +1710,30 @@
                 "name": "Gibbs-White",
                 "team": "NFO",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
               },
               {
                 "player_id": 557,
@@ -1636,19 +1741,9 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 43
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
                 "gw_points": 0,
                 "counted": 0,
-                "season_points": 63
+                "season_points": 43
               },
               {
                 "player_id": 497,
@@ -1668,9 +1763,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 86
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 92
               },
               {
                 "player_id": 68,
@@ -1678,9 +1773,19 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 86
+              },
+              {
+                "player_id": 79,
+                "name": "Evanilson",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
               },
               {
                 "player_id": 40,
@@ -1688,8 +1793,8 @@
                 "team": "CHE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 5,
-                "counted": 5,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 81
               },
               {
@@ -1698,8 +1803,8 @@
                 "team": "LIV",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 78
               },
               {
@@ -1708,37 +1813,7 @@
                 "team": "LIV",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 72
-              },
-              {
-                "player_id": 226,
-                "name": "Pickford",
-                "team": "EVE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 50
-              },
-              {
-                "player_id": 279,
-                "name": "Ajayi",
-                "team": "HUL",
-                "starter": false,
-                "captain": false,
-                "gw_points": 4,
-                "counted": 0,
-                "season_points": 77
-              },
-              {
-                "player_id": 286,
-                "name": "Belloumi",
-                "team": "HUL",
-                "starter": false,
-                "captain": false,
-                "gw_points": 2,
+                "gw_points": 0,
                 "counted": 0,
                 "season_points": 72
               },
@@ -1746,266 +1821,69 @@
                 "player_id": 82,
                 "name": "Kelleher",
                 "team": "BRE",
-                "starter": false,
+                "starter": true,
                 "captain": false,
                 "gw_points": 0,
                 "counted": 0,
                 "season_points": 63
-              }
-            ],
-            "multiplier_diffs": [
-              {
-                "name": "Evanilson",
-                "my_multiplier": 0,
-                "their_multiplier": 1,
-                "swing": -1
-              },
-              {
-                "name": "Haaland",
-                "my_multiplier": 1,
-                "their_multiplier": 2,
-                "swing": -12
-              }
-            ],
-            "shared": 6,
-            "gw_swing": -7
-          }
-        },
-        {
-          "entry_id": 143123,
-          "entry_name": "Mad Max",
-          "manager_name": "Sriram M",
-          "is_me": false,
-          "rank": 10,
-          "last_rank": 12,
-          "total": 928,
-          "gw_points": 60,
-          "gap_to_me": 172,
-          "transfer_cost": 4,
-          "chip": "",
-          "captain": "Rogers",
-          "head_to_head": {
-            "mine_only": [
-              {
-                "player_id": 426,
-                "name": "B.Fernandes",
-                "team": "MUN",
-                "starter": true,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 6,
-                "season_points": 92
-              },
-              {
-                "player_id": 366,
-                "name": "Wirtz",
-                "team": "LIV",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 89
-              },
-              {
-                "player_id": 385,
-                "name": "Trafford",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 346,
-                "name": "Calvert-Lewin",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
-              },
-              {
-                "player_id": 566,
-                "name": "Silva",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 76
-              },
-              {
-                "player_id": 480,
-                "name": "Gibbs-White",
-                "team": "NFO",
-                "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
-                "season_points": 71
-              },
-              {
-                "player_id": 557,
-                "name": "Tzolis",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 43
-              },
-              {
-                "player_id": 112,
-                "name": "Van Hecke",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 9,
-                "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 497,
-                "name": "Dubravka",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 0
-              }
-            ],
-            "theirs_only": [
-              {
-                "player_id": 166,
-                "name": "N.Jackson",
-                "team": "AVL",
-                "starter": true,
-                "captain": false,
-                "gw_points": 9,
-                "counted": 9,
-                "season_points": 92
-              },
-              {
-                "player_id": 40,
-                "name": "Rogers",
-                "team": "CHE",
-                "starter": true,
-                "captain": true,
-                "gw_points": 5,
-                "counted": 10,
-                "season_points": 81
-              },
-              {
-                "player_id": 332,
-                "name": "Justin",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 75
-              },
-              {
-                "player_id": 1,
-                "name": "Raya",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 74
               },
               {
                 "player_id": 286,
                 "name": "Belloumi",
                 "team": "HUL",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 72
-              },
-              {
-                "player_id": 95,
-                "name": "O.Dango",
-                "team": "BRE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 69
-              },
-              {
-                "player_id": 368,
-                "name": "Szoboszlai",
-                "team": "LIV",
-                "starter": true,
-                "captain": false,
-                "gw_points": 10,
-                "counted": 10,
-                "season_points": 67
-              },
-              {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
-              },
-              {
-                "player_id": 496,
-                "name": "Kinsky",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 10,
-                "counted": 0,
-                "season_points": 71
-              },
-              {
-                "player_id": 173,
-                "name": "Thomas",
-                "team": "COV",
                 "starter": false,
                 "captain": false,
                 "gw_points": 1,
                 "counted": 0,
-                "season_points": 51
+                "season_points": 73
+              },
+              {
+                "player_id": 226,
+                "name": "Pickford",
+                "team": "EVE",
+                "starter": false,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 0,
+                "season_points": 56
               }
             ],
-            "multiplier_diffs": [],
-            "shared": 5,
-            "gw_swing": -14
+            "multiplier_diffs": [
+              {
+                "name": "Wirtz",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": 0
+              },
+              {
+                "name": "Ajayi",
+                "my_multiplier": 1,
+                "their_multiplier": 0,
+                "swing": -1
+              },
+              {
+                "name": "Gro\u00df",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": -5
+              }
+            ],
+            "shared": 6,
+            "gw_swing": 0
           }
         },
         {
-          "entry_id": 8548127,
-          "entry_name": "Sanda Seirom",
-          "manager_name": "Sri Sudarsan",
+          "entry_id": 8326959,
+          "entry_name": "Kundi Adi confirm X!",
+          "manager_name": "Ashwin Saravanan",
           "is_me": false,
-          "rank": 11,
-          "last_rank": 14,
-          "total": 927,
-          "gw_points": 77,
-          "gap_to_me": 173,
+          "rank": 10,
+          "last_rank": 12,
+          "total": 948,
+          "gw_points": 21,
+          "gap_to_me": 165,
           "transfer_cost": 0,
-          "chip": "3xc",
+          "chip": "wildcard",
           "captain": "Haaland",
           "head_to_head": {
             "mine_only": [
@@ -2015,8 +1893,8 @@
                 "team": "MUN",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 92
               },
               {
@@ -2025,258 +1903,18 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
-                "player_id": 346,
-                "name": "Calvert-Lewin",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
-              },
-              {
-                "player_id": 566,
-                "name": "Silva",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 76
-              },
-              {
-                "player_id": 480,
-                "name": "Gibbs-White",
-                "team": "NFO",
-                "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
-                "season_points": 71
-              },
-              {
-                "player_id": 557,
-                "name": "Tzolis",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 43
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 63
-              },
-              {
-                "player_id": 497,
-                "name": "Dubravka",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 0
-              }
-            ],
-            "theirs_only": [
-              {
-                "player_id": 504,
-                "name": "Vuskovic",
-                "team": "BHA",
-                "starter": true,
-                "captain": false,
-                "gw_points": 8,
-                "counted": 8,
-                "season_points": 103
-              },
-              {
-                "player_id": 68,
-                "name": "Tavernier",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 86
-              },
-              {
-                "player_id": 53,
-                "name": "Manzambi",
-                "team": "AVL",
-                "starter": true,
-                "captain": false,
-                "gw_points": 8,
-                "counted": 8,
-                "season_points": 83
-              },
-              {
-                "player_id": 40,
-                "name": "Rogers",
-                "team": "CHE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 5,
-                "counted": 5,
-                "season_points": 81
-              },
-              {
-                "player_id": 249,
-                "name": "Barry",
-                "team": "EVE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 78
-              },
-              {
-                "player_id": 1,
-                "name": "Raya",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 74
-              },
-              {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
-              },
-              {
-                "player_id": 572,
-                "name": "Tzolakis",
+                "player_id": 279,
+                "name": "Ajayi",
                 "team": "HUL",
-                "starter": false,
-                "captain": false,
-                "gw_points": 4,
-                "counted": 0,
-                "season_points": 88
-              },
-              {
-                "player_id": 330,
-                "name": "Bogle",
-                "team": "LEE",
-                "starter": false,
-                "captain": false,
-                "gw_points": 3,
-                "counted": 0,
-                "season_points": 85
-              }
-            ],
-            "multiplier_diffs": [
-              {
-                "name": "Haaland",
-                "my_multiplier": 1,
-                "their_multiplier": 3,
-                "swing": -24
-              }
-            ],
-            "shared": 6,
-            "gw_swing": -31
-          }
-        },
-        {
-          "entry_id": 8326959,
-          "entry_name": "Kundi Adi confirm X!",
-          "manager_name": "Ashwin Saravanan",
-          "is_me": false,
-          "rank": 12,
-          "last_rank": 8,
-          "total": 927,
-          "gw_points": 35,
-          "gap_to_me": 173,
-          "transfer_cost": 0,
-          "chip": "",
-          "captain": "O.Dango",
-          "head_to_head": {
-            "mine_only": [
-              {
-                "player_id": 115,
-                "name": "De Cuyper",
-                "team": "BHA",
                 "starter": true,
                 "captain": false,
-                "gw_points": 10,
-                "counted": 10,
-                "season_points": 115
-              },
-              {
-                "player_id": 426,
-                "name": "B.Fernandes",
-                "team": "MUN",
-                "starter": true,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 6,
-                "season_points": 92
-              },
-              {
-                "player_id": 385,
-                "name": "Trafford",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 346,
-                "name": "Calvert-Lewin",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
-              },
-              {
-                "player_id": 566,
-                "name": "Silva",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": -1,
+                "counted": -1,
                 "season_points": 76
               },
               {
@@ -2284,10 +1922,30 @@
                 "name": "Gibbs-White",
                 "team": "NFO",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
               },
               {
                 "player_id": 557,
@@ -2295,19 +1953,29 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 43
               },
               {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
+                "player_id": 124,
+                "name": "Gro\u00df",
+                "team": "BHA",
+                "starter": false,
+                "captain": false,
+                "gw_points": 5,
+                "counted": 0,
+                "season_points": 108
+              },
+              {
+                "player_id": 366,
+                "name": "Wirtz",
+                "team": "LIV",
                 "starter": false,
                 "captain": false,
                 "gw_points": 0,
                 "counted": 0,
-                "season_points": 63
+                "season_points": 89
               },
               {
                 "player_id": 497,
@@ -2318,222 +1986,6 @@
                 "gw_points": 0,
                 "counted": 0,
                 "season_points": 0
-              }
-            ],
-            "theirs_only": [
-              {
-                "player_id": 109,
-                "name": "Verbruggen",
-                "team": "BHA",
-                "starter": true,
-                "captain": false,
-                "gw_points": 7,
-                "counted": 7,
-                "season_points": 97
-              },
-              {
-                "player_id": 334,
-                "name": "Muharemovi\u0107",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 86
-              },
-              {
-                "player_id": 15,
-                "name": "\u00d8degaard",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 6,
-                "season_points": 83
-              },
-              {
-                "player_id": 40,
-                "name": "Rogers",
-                "team": "CHE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 5,
-                "counted": 5,
-                "season_points": 81
-              },
-              {
-                "player_id": 26,
-                "name": "Havertz",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 9,
-                "counted": 9,
-                "season_points": 74
-              },
-              {
-                "player_id": 95,
-                "name": "O.Dango",
-                "team": "BRE",
-                "starter": true,
-                "captain": true,
-                "gw_points": 1,
-                "counted": 2,
-                "season_points": 69
-              },
-              {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
-              },
-              {
-                "player_id": 469,
-                "name": "N.Williams",
-                "team": "NFO",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 46
-              },
-              {
-                "player_id": 496,
-                "name": "Kinsky",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 10,
-                "counted": 0,
-                "season_points": 71
-              },
-              {
-                "player_id": 305,
-                "name": "Davis",
-                "team": "IPS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 5,
-                "counted": 0,
-                "season_points": 47
-              }
-            ],
-            "multiplier_diffs": [
-              {
-                "name": "Evanilson",
-                "my_multiplier": 0,
-                "their_multiplier": 1,
-                "swing": -1
-              },
-              {
-                "name": "Haaland",
-                "my_multiplier": 1,
-                "their_multiplier": 0,
-                "swing": 12
-              }
-            ],
-            "shared": 5,
-            "gw_swing": 11
-          }
-        },
-        {
-          "entry_id": 227520,
-          "entry_name": "AbcdeFC",
-          "manager_name": "Naresh Babu",
-          "is_me": false,
-          "rank": 13,
-          "last_rank": 11,
-          "total": 922,
-          "gw_points": 49,
-          "gap_to_me": 178,
-          "transfer_cost": 0,
-          "chip": "",
-          "captain": "Wirtz",
-          "head_to_head": {
-            "mine_only": [
-              {
-                "player_id": 426,
-                "name": "B.Fernandes",
-                "team": "MUN",
-                "starter": true,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 6,
-                "season_points": 92
-              },
-              {
-                "player_id": 385,
-                "name": "Trafford",
-                "team": "LEE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 566,
-                "name": "Silva",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 76
-              },
-              {
-                "player_id": 480,
-                "name": "Gibbs-White",
-                "team": "NFO",
-                "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
-                "season_points": 71
-              },
-              {
-                "player_id": 557,
-                "name": "Tzolis",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 43
-              },
-              {
-                "player_id": 112,
-                "name": "Van Hecke",
-                "team": "TOT",
-                "starter": false,
-                "captain": false,
-                "gw_points": 9,
-                "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 79,
-                "name": "Evanilson",
-                "team": "BOU",
-                "starter": false,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 0,
-                "season_points": 83
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 63
               }
             ],
             "theirs_only": [
@@ -2543,97 +1995,104 @@
                 "team": "NEW",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 100
+              },
+              {
+                "player_id": 334,
+                "name": "Muharemovi\u0107",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 92
+              },
+              {
+                "player_id": 40,
+                "name": "Rogers",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 81
+              },
+              {
+                "player_id": 496,
+                "name": "Kinsky",
+                "team": "TOT",
+                "starter": true,
+                "captain": false,
+                "gw_points": 3,
+                "counted": 3,
+                "season_points": 74
+              },
+              {
+                "player_id": 95,
+                "name": "O.Dango",
+                "team": "BRE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 69
+              },
+              {
+                "player_id": 106,
+                "name": "Thiago",
+                "team": "BRE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 48
+              },
+              {
+                "player_id": 429,
+                "name": "Rashford",
+                "team": "MUN",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 30
+              },
+              {
+                "player_id": 109,
+                "name": "Verbruggen",
+                "team": "BHA",
+                "starter": false,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 0,
+                "season_points": 99
               },
               {
                 "player_id": 53,
                 "name": "Manzambi",
                 "team": "AVL",
-                "starter": true,
-                "captain": false,
-                "gw_points": 8,
-                "counted": 8,
-                "season_points": 83
-              },
-              {
-                "player_id": 379,
-                "name": "Isak",
-                "team": "LIV",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 78
-              },
-              {
-                "player_id": 1,
-                "name": "Raya",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 74
-              },
-              {
-                "player_id": 88,
-                "name": "Kayode",
-                "team": "BRE",
-                "starter": true,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 6,
-                "season_points": 65
-              },
-              {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
+                "starter": false,
                 "captain": false,
                 "gw_points": 0,
                 "counted": 0,
-                "season_points": 65
+                "season_points": 83
               },
               {
-                "player_id": 68,
-                "name": "Tavernier",
-                "team": "BOU",
+                "player_id": 277,
+                "name": "Egan",
+                "team": "HUL",
                 "starter": false,
                 "captain": false,
-                "gw_points": 2,
+                "gw_points": 1,
                 "counted": 0,
-                "season_points": 86
-              },
-              {
-                "player_id": 330,
-                "name": "Bogle",
-                "team": "LEE",
-                "starter": false,
-                "captain": false,
-                "gw_points": 3,
-                "counted": 0,
-                "season_points": 85
+                "season_points": 62
               }
             ],
-            "multiplier_diffs": [
-              {
-                "name": "Hall",
-                "my_multiplier": 1,
-                "their_multiplier": 0,
-                "swing": 1
-              },
-              {
-                "name": "Wirtz",
-                "my_multiplier": 1,
-                "their_multiplier": 2,
-                "swing": -1
-              }
-            ],
-            "shared": 7,
-            "gw_swing": -3
+            "multiplier_diffs": [],
+            "shared": 5,
+            "gw_swing": -4
           }
         },
         {
@@ -2641,11 +2100,11 @@
           "entry_name": "Thanda Funda 11",
           "manager_name": "Anas Mohammed",
           "is_me": false,
-          "rank": 14,
-          "last_rank": 13,
-          "total": 918,
-          "gw_points": 50,
-          "gap_to_me": 182,
+          "rank": 11,
+          "last_rank": 14,
+          "total": 947,
+          "gw_points": 29,
+          "gap_to_me": 166,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Rogers",
@@ -2656,10 +2115,10 @@
                 "name": "Haaland",
                 "team": "MCI",
                 "starter": true,
-                "captain": false,
-                "gw_points": 12,
-                "counted": 12,
-                "season_points": 126
+                "captain": true,
+                "gw_points": 2,
+                "counted": 4,
+                "season_points": 128
               },
               {
                 "player_id": 426,
@@ -2667,19 +2126,9 @@
                 "team": "MUN",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 92
-              },
-              {
-                "player_id": 366,
-                "name": "Wirtz",
-                "team": "LIV",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 89
               },
               {
                 "player_id": 385,
@@ -2687,9 +2136,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 346,
@@ -2697,9 +2146,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 566,
@@ -2707,8 +2156,18 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
                 "season_points": 76
               },
               {
@@ -2716,10 +2175,30 @@
                 "name": "Gibbs-White",
                 "team": "NFO",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
               },
               {
                 "player_id": 557,
@@ -2727,19 +2206,19 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 43
               },
               {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
+                "player_id": 366,
+                "name": "Wirtz",
+                "team": "LIV",
                 "starter": false,
                 "captain": false,
                 "gw_points": 0,
                 "counted": 0,
-                "season_points": 63
+                "season_points": 89
               },
               {
                 "player_id": 497,
@@ -2759,9 +2238,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 53,
@@ -2769,8 +2248,18 @@
                 "team": "AVL",
                 "starter": true,
                 "captain": false,
-                "gw_points": 8,
-                "counted": 8,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
+              },
+              {
+                "player_id": 79,
+                "name": "Evanilson",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 83
               },
               {
@@ -2779,19 +2268,9 @@
                 "team": "CHE",
                 "starter": true,
                 "captain": true,
-                "gw_points": 5,
-                "counted": 10,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 81
-              },
-              {
-                "player_id": 1,
-                "name": "Raya",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 74
               },
               {
                 "player_id": 138,
@@ -2799,9 +2278,29 @@
                 "team": "BHA",
                 "starter": true,
                 "captain": false,
-                "gw_points": 11,
-                "counted": 11,
-                "season_points": 72
+                "gw_points": 8,
+                "counted": 8,
+                "season_points": 80
+              },
+              {
+                "player_id": 449,
+                "name": "Hall",
+                "team": "NEW",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 79
+              },
+              {
+                "player_id": 1,
+                "name": "Raya",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 74
               },
               {
                 "player_id": 95,
@@ -2809,8 +2308,8 @@
                 "team": "BRE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 1,
-                "counted": 1,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 69
               },
               {
@@ -2819,9 +2318,9 @@
                 "team": "EVE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 58
+                "gw_points": 8,
+                "counted": 8,
+                "season_points": 66
               },
               {
                 "player_id": 68,
@@ -2829,7 +2328,7 @@
                 "team": "BOU",
                 "starter": false,
                 "captain": false,
-                "gw_points": 2,
+                "gw_points": 0,
                 "counted": 0,
                 "season_points": 86
               },
@@ -2856,60 +2355,40 @@
             ],
             "multiplier_diffs": [
               {
-                "name": "Evanilson",
+                "name": "Gro\u00df",
                 "my_multiplier": 0,
                 "their_multiplier": 1,
-                "swing": -1
+                "swing": -5
               }
             ],
-            "shared": 5,
-            "gw_swing": -4
+            "shared": 3,
+            "gw_swing": -12
           }
         },
         {
-          "entry_id": 5161173,
-          "entry_name": "Red devil",
-          "manager_name": "Gokula Rajan M",
+          "entry_id": 143123,
+          "entry_name": "Mad Max",
+          "manager_name": "Sriram M",
           "is_me": false,
-          "rank": 15,
-          "last_rank": 15,
-          "total": 765,
-          "gw_points": 53,
-          "gap_to_me": 335,
+          "rank": 12,
+          "last_rank": 10,
+          "total": 945,
+          "gw_points": 17,
+          "gap_to_me": 168,
           "transfer_cost": 0,
-          "chip": "",
-          "captain": "Haaland",
+          "chip": "3xc",
+          "captain": "O.Dango",
           "head_to_head": {
             "mine_only": [
-              {
-                "player_id": 115,
-                "name": "De Cuyper",
-                "team": "BHA",
-                "starter": true,
-                "captain": false,
-                "gw_points": 10,
-                "counted": 10,
-                "season_points": 115
-              },
               {
                 "player_id": 426,
                 "name": "B.Fernandes",
                 "team": "MUN",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 92
-              },
-              {
-                "player_id": 366,
-                "name": "Wirtz",
-                "team": "LIV",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 89
               },
               {
                 "player_id": 385,
@@ -2917,9 +2396,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 346,
@@ -2927,19 +2406,9 @@
                 "team": "LEE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 85
-              },
-              {
-                "player_id": 449,
-                "name": "Hall",
-                "team": "NEW",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 79
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
               },
               {
                 "player_id": 566,
@@ -2947,8 +2416,18 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
                 "season_points": 76
               },
               {
@@ -2956,10 +2435,20 @@
                 "name": "Gibbs-White",
                 "team": "NFO",
                 "starter": true,
-                "captain": true,
-                "gw_points": 2,
-                "counted": 4,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
               },
               {
                 "player_id": 557,
@@ -2967,9 +2456,29 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 3,
-                "counted": 3,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 43
+              },
+              {
+                "player_id": 124,
+                "name": "Gro\u00df",
+                "team": "BHA",
+                "starter": false,
+                "captain": false,
+                "gw_points": 5,
+                "counted": 0,
+                "season_points": 108
+              },
+              {
+                "player_id": 366,
+                "name": "Wirtz",
+                "team": "LIV",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 89
               },
               {
                 "player_id": 112,
@@ -2977,19 +2486,9 @@
                 "team": "TOT",
                 "starter": false,
                 "captain": false,
-                "gw_points": 9,
+                "gw_points": 2,
                 "counted": 0,
-                "season_points": 84
-              },
-              {
-                "player_id": 31,
-                "name": "Konsa",
-                "team": "ARS",
-                "starter": false,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 63
+                "season_points": 86
               },
               {
                 "player_id": 497,
@@ -3004,24 +2503,284 @@
             ],
             "theirs_only": [
               {
-                "player_id": 109,
-                "name": "Verbruggen",
-                "team": "BHA",
+                "player_id": 166,
+                "name": "N.Jackson",
+                "team": "AVL",
                 "starter": true,
                 "captain": false,
-                "gw_points": 7,
-                "counted": 7,
-                "season_points": 97
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 92
               },
               {
-                "player_id": 334,
-                "name": "Muharemovi\u0107",
+                "player_id": 332,
+                "name": "Justin",
                 "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 12,
+                "counted": 12,
+                "season_points": 87
+              },
+              {
+                "player_id": 40,
+                "name": "Rogers",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 81
+              },
+              {
+                "player_id": 86,
+                "name": "Lewis-Potter",
+                "team": "BRE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 1,
+                "name": "Raya",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 74
+              },
+              {
+                "player_id": 286,
+                "name": "Belloumi",
+                "team": "HUL",
                 "starter": true,
                 "captain": false,
                 "gw_points": 1,
                 "counted": 1,
-                "season_points": 86
+                "season_points": 73
+              },
+              {
+                "player_id": 95,
+                "name": "O.Dango",
+                "team": "BRE",
+                "starter": true,
+                "captain": true,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 69
+              },
+              {
+                "player_id": 368,
+                "name": "Szoboszlai",
+                "team": "LIV",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 67
+              },
+              {
+                "player_id": 79,
+                "name": "Evanilson",
+                "team": "BOU",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
+              },
+              {
+                "player_id": 496,
+                "name": "Kinsky",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 3,
+                "counted": 0,
+                "season_points": 74
+              },
+              {
+                "player_id": 8,
+                "name": "Calafiori",
+                "team": "ARS",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 173,
+                "name": "Thomas",
+                "team": "COV",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 51
+              }
+            ],
+            "multiplier_diffs": [
+              {
+                "name": "Haaland",
+                "my_multiplier": 2,
+                "their_multiplier": 1,
+                "swing": 2
+              }
+            ],
+            "shared": 3,
+            "gw_swing": 0
+          }
+        },
+        {
+          "entry_id": 8548127,
+          "entry_name": "Sanda Seirom",
+          "manager_name": "Sri Sudarsan",
+          "is_me": false,
+          "rank": 13,
+          "last_rank": 11,
+          "total": 938,
+          "gw_points": 15,
+          "gap_to_me": 175,
+          "transfer_cost": 4,
+          "chip": "",
+          "captain": "N.Jackson",
+          "head_to_head": {
+            "mine_only": [
+              {
+                "player_id": 426,
+                "name": "B.Fernandes",
+                "team": "MUN",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 92
+              },
+              {
+                "player_id": 385,
+                "name": "Trafford",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
+              },
+              {
+                "player_id": 346,
+                "name": "Calvert-Lewin",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
+              },
+              {
+                "player_id": 566,
+                "name": "Silva",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
+                "season_points": 76
+              },
+              {
+                "player_id": 480,
+                "name": "Gibbs-White",
+                "team": "NFO",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
+              },
+              {
+                "player_id": 557,
+                "name": "Tzolis",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 43
+              },
+              {
+                "player_id": 497,
+                "name": "Dubravka",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 0
+              }
+            ],
+            "theirs_only": [
+              {
+                "player_id": 166,
+                "name": "N.Jackson",
+                "team": "AVL",
+                "starter": true,
+                "captain": true,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 92
+              },
+              {
+                "player_id": 330,
+                "name": "Bogle",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
+              },
+              {
+                "player_id": 572,
+                "name": "Tzolakis",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 88
               },
               {
                 "player_id": 68,
@@ -3029,8 +2788,492 @@
                 "team": "BOU",
                 "starter": true,
                 "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 86
+              },
+              {
+                "player_id": 53,
+                "name": "Manzambi",
+                "team": "AVL",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
+              },
+              {
+                "player_id": 40,
+                "name": "Rogers",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 81
+              },
+              {
+                "player_id": 87,
+                "name": "Ajer",
+                "team": "BRE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 75
+              },
+              {
+                "player_id": 504,
+                "name": "Vuskovic",
+                "team": "BHA",
+                "starter": false,
+                "captain": false,
+                "gw_points": 4,
+                "counted": 0,
+                "season_points": 107
+              },
+              {
+                "player_id": 79,
+                "name": "Evanilson",
+                "team": "BOU",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
+              },
+              {
+                "player_id": 496,
+                "name": "Kinsky",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 3,
+                "counted": 0,
+                "season_points": 74
+              }
+            ],
+            "multiplier_diffs": [
+              {
+                "name": "Wirtz",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": 0
+              },
+              {
+                "name": "Haaland",
+                "my_multiplier": 2,
+                "their_multiplier": 1,
+                "swing": 2
+              },
+              {
+                "name": "Gro\u00df",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": -5
+              }
+            ],
+            "shared": 5,
+            "gw_swing": 2
+          }
+        },
+        {
+          "entry_id": 227520,
+          "entry_name": "AbcdeFC",
+          "manager_name": "Naresh Babu",
+          "is_me": false,
+          "rank": 14,
+          "last_rank": 13,
+          "total": 937,
+          "gw_points": 15,
+          "gap_to_me": 176,
+          "transfer_cost": 0,
+          "chip": "",
+          "captain": "Wirtz",
+          "head_to_head": {
+            "mine_only": [
+              {
+                "player_id": 426,
+                "name": "B.Fernandes",
+                "team": "MUN",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 92
+              },
+              {
+                "player_id": 385,
+                "name": "Trafford",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
+              },
+              {
+                "player_id": 566,
+                "name": "Silva",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
+                "season_points": 76
+              },
+              {
+                "player_id": 480,
+                "name": "Gibbs-White",
+                "team": "NFO",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
+              },
+              {
+                "player_id": 557,
+                "name": "Tzolis",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 43
+              },
+              {
+                "player_id": 112,
+                "name": "Van Hecke",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 0,
+                "season_points": 86
+              }
+            ],
+            "theirs_only": [
+              {
+                "player_id": 453,
+                "name": "Barnes",
+                "team": "NEW",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 100
+              },
+              {
+                "player_id": 53,
+                "name": "Manzambi",
+                "team": "AVL",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
+              },
+              {
+                "player_id": 379,
+                "name": "Isak",
+                "team": "LIV",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 78
+              },
+              {
+                "player_id": 1,
+                "name": "Raya",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 74
+              },
+              {
+                "player_id": 88,
+                "name": "Kayode",
+                "team": "BRE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 8,
+                "name": "Calafiori",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 330,
+                "name": "Bogle",
+                "team": "LEE",
+                "starter": false,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 0,
+                "season_points": 91
+              },
+              {
+                "player_id": 68,
+                "name": "Tavernier",
+                "team": "BOU",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 86
+              },
+              {
+                "player_id": 449,
+                "name": "Hall",
+                "team": "NEW",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 79
+              }
+            ],
+            "multiplier_diffs": [
+              {
+                "name": "Wirtz",
+                "my_multiplier": 0,
+                "their_multiplier": 2,
+                "swing": 0
+              },
+              {
+                "name": "Haaland",
+                "my_multiplier": 2,
+                "their_multiplier": 1,
+                "swing": 2
+              },
+              {
+                "name": "Gro\u00df",
+                "my_multiplier": 0,
+                "their_multiplier": 1,
+                "swing": -5
+              }
+            ],
+            "shared": 6,
+            "gw_swing": 2
+          }
+        },
+        {
+          "entry_id": 5161173,
+          "entry_name": "Red devil",
+          "manager_name": "Gokula Rajan M",
+          "is_me": false,
+          "rank": 15,
+          "last_rank": 15,
+          "total": 785,
+          "gw_points": 20,
+          "gap_to_me": 328,
+          "transfer_cost": 0,
+          "chip": "3xc",
+          "captain": "Haaland",
+          "head_to_head": {
+            "mine_only": [
+              {
+                "player_id": 115,
+                "name": "De Cuyper",
+                "team": "BHA",
+                "starter": true,
+                "captain": false,
                 "gw_points": 2,
                 "counted": 2,
+                "season_points": 117
+              },
+              {
+                "player_id": 426,
+                "name": "B.Fernandes",
+                "team": "MUN",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 92
+              },
+              {
+                "player_id": 385,
+                "name": "Trafford",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
+              },
+              {
+                "player_id": 346,
+                "name": "Calvert-Lewin",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
+              },
+              {
+                "player_id": 566,
+                "name": "Silva",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 76
+              },
+              {
+                "player_id": 279,
+                "name": "Ajayi",
+                "team": "HUL",
+                "starter": true,
+                "captain": false,
+                "gw_points": -1,
+                "counted": -1,
+                "season_points": 76
+              },
+              {
+                "player_id": 480,
+                "name": "Gibbs-White",
+                "team": "NFO",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 71
+              },
+              {
+                "player_id": 165,
+                "name": "Jo\u00e3o Pedro",
+                "team": "CHE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
+              },
+              {
+                "player_id": 31,
+                "name": "Konsa",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 63
+              },
+              {
+                "player_id": 557,
+                "name": "Tzolis",
+                "team": "ARS",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 43
+              },
+              {
+                "player_id": 366,
+                "name": "Wirtz",
+                "team": "LIV",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 89
+              },
+              {
+                "player_id": 112,
+                "name": "Van Hecke",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 0,
+                "season_points": 86
+              },
+              {
+                "player_id": 497,
+                "name": "Dubravka",
+                "team": "TOT",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 0
+              }
+            ],
+            "theirs_only": [
+              {
+                "player_id": 453,
+                "name": "Barnes",
+                "team": "NEW",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 100
+              },
+              {
+                "player_id": 334,
+                "name": "Muharemovi\u0107",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 92
+              },
+              {
+                "player_id": 68,
+                "name": "Tavernier",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 86
               },
               {
@@ -3039,9 +3282,29 @@
                 "team": "ARS",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
+                "gw_points": 0,
+                "counted": 0,
                 "season_points": 83
+              },
+              {
+                "player_id": 79,
+                "name": "Evanilson",
+                "team": "BOU",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 83
+              },
+              {
+                "player_id": 88,
+                "name": "Kayode",
+                "team": "BRE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
               },
               {
                 "player_id": 113,
@@ -3049,29 +3312,9 @@
                 "team": "BHA",
                 "starter": true,
                 "captain": false,
-                "gw_points": 6,
-                "counted": 6,
-                "season_points": 61
-              },
-              {
-                "player_id": 399,
-                "name": "Cherki",
-                "team": "MCI",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 60
-              },
-              {
-                "player_id": 61,
-                "name": "Truffert",
-                "team": "BOU",
-                "starter": true,
-                "captain": false,
-                "gw_points": 1,
-                "counted": 1,
-                "season_points": 49
+                "gw_points": 3,
+                "counted": 3,
+                "season_points": 64
               },
               {
                 "player_id": 106,
@@ -3079,29 +3322,29 @@
                 "team": "BRE",
                 "starter": true,
                 "captain": false,
-                "gw_points": 2,
-                "counted": 2,
-                "season_points": 48
-              },
-              {
-                "player_id": 88,
-                "name": "Kayode",
-                "team": "BRE",
-                "starter": false,
-                "captain": false,
-                "gw_points": 6,
+                "gw_points": 0,
                 "counted": 0,
-                "season_points": 65
+                "season_points": 48
               },
               {
                 "player_id": 412,
                 "name": "Lammens",
                 "team": "MUN",
-                "starter": false,
+                "starter": true,
                 "captain": false,
-                "gw_points": 7,
+                "gw_points": 0,
                 "counted": 0,
                 "season_points": 38
+              },
+              {
+                "player_id": 109,
+                "name": "Verbruggen",
+                "team": "BHA",
+                "starter": false,
+                "captain": false,
+                "gw_points": 2,
+                "counted": 0,
+                "season_points": 99
               },
               {
                 "player_id": 335,
@@ -3109,9 +3352,19 @@
                 "team": "LEE",
                 "starter": false,
                 "captain": false,
+                "gw_points": 14,
+                "counted": 0,
+                "season_points": 52
+              },
+              {
+                "player_id": 61,
+                "name": "Truffert",
+                "team": "BOU",
+                "starter": false,
+                "captain": false,
                 "gw_points": 0,
                 "counted": 0,
-                "season_points": 38
+                "season_points": 49
               },
               {
                 "player_id": 256,
@@ -3127,19 +3380,19 @@
             "multiplier_diffs": [
               {
                 "name": "Haaland",
-                "my_multiplier": 1,
-                "their_multiplier": 2,
-                "swing": -12
+                "my_multiplier": 2,
+                "their_multiplier": 3,
+                "swing": -2
               },
               {
-                "name": "Evanilson",
+                "name": "Gro\u00df",
                 "my_multiplier": 0,
                 "their_multiplier": 1,
-                "swing": -1
+                "swing": -5
               }
             ],
-            "shared": 3,
-            "gw_swing": -7
+            "shared": 2,
+            "gw_swing": -3
           }
         }
       ],
@@ -3160,7 +3413,8 @@
         14,
         15,
         16,
-        17
+        17,
+        18
       ],
       "rank_trend": {
         "130491": [
@@ -3180,7 +3434,8 @@
           6,
           8,
           6,
-          6
+          6,
+          7
         ],
         "143123": [
           7,
@@ -3199,7 +3454,8 @@
           10,
           10,
           12,
-          10
+          10,
+          12
         ],
         "224075": [
           2,
@@ -3207,6 +3463,7 @@
           2,
           3,
           4,
+          2,
           2,
           2,
           2,
@@ -3237,7 +3494,8 @@
           12,
           13,
           11,
-          13
+          13,
+          14
         ],
         "368954": [
           5,
@@ -3254,6 +3512,7 @@
           6,
           5,
           4,
+          5,
           5,
           5,
           5
@@ -3275,7 +3534,8 @@
           7,
           7,
           7,
-          7
+          7,
+          8
         ],
         "947867": [
           12,
@@ -3294,11 +3554,13 @@
           5,
           4,
           4,
-          3
+          3,
+          4
         ],
         "1702239": [
           3,
           4,
+          1,
           1,
           1,
           1,
@@ -3332,7 +3594,8 @@
           3,
           3,
           3,
-          4
+          4,
+          3
         ],
         "2178600": [
           13,
@@ -3351,7 +3614,8 @@
           13,
           11,
           13,
-          14
+          14,
+          11
         ],
         "3796696": [
           15,
@@ -3370,6 +3634,7 @@
           9,
           9,
           10,
+          9,
           9
         ],
         "5161173": [
@@ -3380,6 +3645,7 @@
           13,
           13,
           14,
+          15,
           15,
           15,
           15,
@@ -3408,7 +3674,8 @@
           11,
           12,
           9,
-          8
+          8,
+          6
         ],
         "8326959": [
           7,
@@ -3427,7 +3694,8 @@
           8,
           6,
           8,
-          11
+          11,
+          10
         ],
         "8548127": [
           4,
@@ -3446,20 +3714,32 @@
           14,
           14,
           14,
-          11
+          11,
+          13
         ]
       },
       "my_unique_players": [
         {
-          "player_id": 385,
-          "name": "Trafford",
-          "team": "LEE",
+          "player_id": 480,
+          "name": "Gibbs-White",
+          "team": "NFO",
           "owners": 2,
           "share": 0.133,
           "captained_by": 0,
           "i_own": true,
-          "season_points": 85,
-          "gw_points": 2
+          "season_points": 71,
+          "gw_points": 0
+        },
+        {
+          "player_id": 31,
+          "name": "Konsa",
+          "team": "ARS",
+          "owners": 2,
+          "share": 0.133,
+          "captained_by": 0,
+          "i_own": true,
+          "season_points": 63,
+          "gw_points": 0
         },
         {
           "player_id": 497,
@@ -3473,17 +3753,6 @@
           "gw_points": 0
         },
         {
-          "player_id": 426,
-          "name": "B.Fernandes",
-          "team": "MUN",
-          "owners": 1,
-          "share": 0.067,
-          "captained_by": 0,
-          "i_own": true,
-          "season_points": 92,
-          "gw_points": 6
-        },
-        {
           "player_id": 557,
           "name": "Tzolis",
           "team": "ARS",
@@ -3492,48 +3761,55 @@
           "captained_by": 0,
           "i_own": true,
           "season_points": 43,
-          "gw_points": 3
+          "gw_points": 0
         }
       ],
       "template_players_i_miss": [
         {
-          "player_id": 40,
-          "name": "Rogers",
-          "team": "CHE",
-          "owners": 9,
-          "share": 0.6,
-          "captained_by": 2,
-          "i_own": false,
-          "season_points": 81,
-          "gw_points": 5
-        },
-        {
-          "player_id": 1,
-          "name": "Raya",
-          "team": "ARS",
+          "player_id": 453,
+          "name": "Barnes",
+          "team": "NEW",
           "owners": 8,
           "share": 0.533,
           "captained_by": 0,
           "i_own": false,
-          "season_points": 74,
-          "gw_points": 2
+          "season_points": 100,
+          "gw_points": 0
+        },
+        {
+          "player_id": 79,
+          "name": "Evanilson",
+          "team": "BOU",
+          "owners": 8,
+          "share": 0.533,
+          "captained_by": 0,
+          "i_own": false,
+          "season_points": 83,
+          "gw_points": 0
+        },
+        {
+          "player_id": 40,
+          "name": "Rogers",
+          "team": "CHE",
+          "owners": 8,
+          "share": 0.533,
+          "captained_by": 1,
+          "i_own": false,
+          "season_points": 81,
+          "gw_points": 0
         }
       ],
       "league_captains": [
         {
           "name": "Haaland",
-          "count": 7
-        },
-        {
-          "name": "Rogers",
-          "count": 2
+          "count": 8
         },
         {
           "name": "Wirtz",
           "count": 1
         },
         {
-          "name": "Barnes",
+          "name": "Rogers",
           "count": 1
         },
         {
@@ -3541,7 +3817,7 @@
           "count": 1
         },
         {
-          "name": "Gibbs-White",
+          "name": "N.Jackson",
           "count": 1
         },
         {
@@ -3550,6 +3826,10 @@
         },
         {
           "name": "Thiago",
+          "count": 1
+        },
+        {
+          "name": "Palmer",
           "count": 1
         }
       ]
