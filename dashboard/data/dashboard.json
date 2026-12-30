@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:09:31.998512+00:00",
+  "generated_at": "2026-12-30T10:10:53.023976+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 18,
@@ -442,16 +442,6 @@
       "value_score": 0.992
     },
     {
-      "web_name": "Justin",
-      "team_name": "Leeds",
-      "position": "DEF",
-      "price_m": 4.6,
-      "total_points": 87,
-      "form": 4.3,
-      "points_per_million": 18.91,
-      "value_score": 0.989
-    },
-    {
       "web_name": "Elvedi",
       "team_name": "Leeds",
       "position": "DEF",
@@ -459,6 +449,16 @@
       "total_points": 75,
       "form": 6.2,
       "points_per_million": 16.67,
+      "value_score": 0.989
+    },
+    {
+      "web_name": "Justin",
+      "team_name": "Leeds",
+      "position": "DEF",
+      "price_m": 4.6,
+      "total_points": 87,
+      "form": 4.3,
+      "points_per_million": 18.91,
       "value_score": 0.989
     },
     {
@@ -502,13 +502,13 @@
       "value_score": 0.982
     },
     {
-      "web_name": "Trafford",
-      "team_name": "Leeds",
-      "position": "GKP",
-      "price_m": 5.2,
-      "total_points": 91,
-      "form": 4.7,
-      "points_per_million": 17.5,
+      "web_name": "Egan",
+      "team_name": "Hull City",
+      "position": "DEF",
+      "price_m": 3.9,
+      "total_points": 62,
+      "form": 4.0,
+      "points_per_million": 15.9,
       "value_score": 0.981
     },
     {
@@ -522,13 +522,13 @@
       "value_score": 0.981
     },
     {
-      "web_name": "Egan",
-      "team_name": "Hull City",
-      "position": "DEF",
-      "price_m": 3.9,
-      "total_points": 62,
-      "form": 4.0,
-      "points_per_million": 15.9,
+      "web_name": "Trafford",
+      "team_name": "Leeds",
+      "position": "GKP",
+      "price_m": 5.2,
+      "total_points": 91,
+      "form": 4.7,
+      "points_per_million": 17.5,
       "value_score": 0.981
     },
     {
@@ -929,6 +929,15 @@
       "selected_by_percent": 5.5
     },
     {
+      "web_name": "O'Nien",
+      "team_name": "Sunderland",
+      "position": "DEF",
+      "price_m": 3.9,
+      "total_points": 59,
+      "form": 5.0,
+      "selected_by_percent": 3.4
+    },
+    {
       "web_name": "Osorio",
       "team_name": "Crystal Palace",
       "position": "MID",
@@ -936,15 +945,6 @@
       "total_points": 42,
       "form": 5.0,
       "selected_by_percent": 0.2
-    },
-    {
-      "web_name": "O'Nien",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 3.9,
-      "total_points": 59,
-      "form": 5.0,
-      "selected_by_percent": 3.3
     },
     {
       "web_name": "Struijk",
@@ -4451,7 +4451,7 @@
         "team": "BHA",
         "pos": "DEF",
         "price": 4.3,
-        "xp": 3.49,
+        "xp": 3.5,
         "fix": "MUN (H) FDR 2",
         "status": "a"
       },
@@ -4561,7 +4561,7 @@
         "team": "BHA",
         "pos": "MID",
         "price": 6.4,
-        "xp": 6.2,
+        "xp": 6.31,
         "fix": "MUN (H) FDR 2",
         "status": "a"
       },
@@ -4591,7 +4591,7 @@
         "team": "BHA",
         "pos": "MID",
         "price": 5.1,
-        "xp": 5.02,
+        "xp": 5.01,
         "fix": "MUN (H) FDR 2",
         "status": "a"
       },
@@ -4621,7 +4621,7 @@
         "team": "BHA",
         "pos": "DEF",
         "price": 4.8,
-        "xp": 0.38,
+        "xp": 0.37,
         "fix": "MUN (H) FDR 2",
         "status": "a"
       },
@@ -4681,7 +4681,7 @@
         "team": "BHA",
         "pos": "FWD",
         "price": 5.4,
-        "xp": 4.25,
+        "xp": 4.24,
         "fix": "MUN (H) FDR 2",
         "status": "a"
       },
@@ -4711,7 +4711,7 @@
         "team": "BHA",
         "pos": "DEF",
         "price": 5.7,
-        "xp": 5.0,
+        "xp": 5.01,
         "fix": "MUN (H) FDR 2",
         "status": "a"
       },
@@ -4751,7 +4751,7 @@
         "team": "BHA",
         "pos": "DEF",
         "price": 4.5,
-        "xp": 0.65,
+        "xp": 0.56,
         "fix": "MUN (H) FDR 2",
         "status": "a"
       },
@@ -9441,7 +9441,7 @@
         "team": "TOT",
         "pos": "DEF",
         "price": 5.3,
-        "xp": 1.64,
+        "xp": 1.67,
         "fix": "MCI (A) FDR 5",
         "status": "a"
       },
@@ -9571,7 +9571,7 @@
         "team": "TOT",
         "pos": "MID",
         "price": 5.6,
-        "xp": 0.63,
+        "xp": 0.66,
         "fix": "MCI (A) FDR 5",
         "status": "a"
       },
@@ -9591,7 +9591,7 @@
         "team": "TOT",
         "pos": "MID",
         "price": 5.4,
-        "xp": 0.31,
+        "xp": 0.3,
         "fix": "MCI (A) FDR 5",
         "status": "a"
       },
@@ -9631,7 +9631,7 @@
         "team": "TOT",
         "pos": "MID",
         "price": 5.3,
-        "xp": 0.2,
+        "xp": 0.22,
         "fix": "MCI (A) FDR 5",
         "status": "a"
       },
@@ -9651,7 +9651,7 @@
         "team": "TOT",
         "pos": "MID",
         "price": 4.8,
-        "xp": 0.54,
+        "xp": 0.55,
         "fix": "MCI (A) FDR 5",
         "status": "a"
       },
@@ -9731,7 +9731,7 @@
         "team": "TOT",
         "pos": "MID",
         "price": 4.4,
-        "xp": 0.67,
+        "xp": 0.65,
         "fix": "MCI (A) FDR 5",
         "status": "a"
       },
@@ -10135,14 +10135,14 @@
         "position": "MID",
         "on_bench": true,
         "fixtures": "MUN (H) FDR 2",
-        "expected_points": 6.2,
+        "expected_points": 6.31,
         "form": 6.5,
         "season_ppg": 6.0,
-        "threat": 2.9,
+        "threat": 3.2,
         "minutes_security": 1.0,
         "fixture_factor": 1.2,
         "availability": 1.0,
-        "reason": "6.0 pts/game this season, 6.5 in last 4; easy fixture; xGI 0.68/GW"
+        "reason": "6.0 pts/game this season, 6.5 in last 4; easy fixture; xGI 0.76/GW"
       },
       {
         "gameweek": 19,
@@ -10685,7 +10685,7 @@
         "web_name": "Gro\u00df",
         "position": "MID",
         "fixtures": "MUN (H) FDR 2",
-        "expected_points": 6.2,
+        "expected_points": 6.31,
         "starts": true,
         "is_captain": false,
         "is_vice_captain": true,
@@ -10693,10 +10693,10 @@
         "change": "Start him",
         "borderline": false,
         "rival": "Van Hecke",
-        "margin": 4.45,
+        "margin": 4.56,
         "minutes_security": 1.0,
         "availability": 1.0,
-        "reason": "6.0 pts/game this season, 6.5 in last 4; easy fixture; xGI 0.68/GW"
+        "reason": "6.0 pts/game this season, 6.5 in last 4; easy fixture; xGI 0.76/GW"
       },
       {
         "gameweek": 19,
@@ -11148,7 +11148,7 @@
       "decider_better_weeks": 6,
       "decider_worse_weeks": 6,
       "same_weeks": 3,
-      "next_gw_xp_decider": 43.38,
+      "next_gw_xp_decider": 43.49,
       "next_gw_xp_current": 36.59,
       "next_gw_changes": 2
     }
