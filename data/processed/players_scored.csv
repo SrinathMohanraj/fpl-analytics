@@ -1,693 +1,696 @@
 id,full_name,web_name,team_name,position,price_m,total_points,form,points_per_game,minutes,goals_scored,assists,clean_sheets,bonus,selected_by_percent,ict_index,status,chance_of_playing_next_round,points_per_million,form_per_million,value_score
-1,David Raya Martín,Raya,Arsenal,GKP,6.2,74,1.8,4.4,1509,0,0,7,6,42.7,33.2,a,100.0,11.94,0.29,0.816
-2,Kepa Arrizabalaga Revuelta,Arrizabalaga,Arsenal,GKP,4.9,1,0.0,1.0,20,0,0,0,0,0.1,0.3,a,,0.2,0.0,0.279
-3,Illan Meslier,Meslier,Arsenal,GKP,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-4,Gabriel dos Santos Magalhães,Gabriel,Arsenal,DEF,8.4,87,3.2,5.1,1530,2,1,7,7,31.3,74.8,a,,10.36,0.38,0.815
-5,Jurriën Timber,J.Timber,Arsenal,DEF,6.5,26,0.8,2.2,683,1,0,2,0,1.5,37.5,a,100.0,4.0,0.12,0.559
-6,William Saliba,Saliba,Arsenal,DEF,6.0,9,1.5,3.0,270,0,0,0,0,1.9,8.1,a,100.0,1.5,0.25,0.519
-7,Myles Lewis-Skelly,Lewis-Skelly,Arsenal,MID,5.2,18,0.5,1.5,501,0,0,3,0,0.4,16.1,a,,3.46,0.1,0.533
-8,Riccardo Calafiori,Calafiori,Arsenal,DEF,5.5,65,1.2,4.3,1088,1,3,6,3,34.2,52.1,a,100.0,11.82,0.22,0.794
-9,Piero Hincapié,Hincapie,Arsenal,DEF,5.2,18,2.0,1.6,374,1,0,0,0,0.8,24.5,a,100.0,3.46,0.38,0.614
-10,Benjamin White,White,Arsenal,DEF,5.2,60,3.0,5.5,811,0,5,5,7,4.0,47.6,a,100.0,11.54,0.58,0.892
-11,Cristhian Mosquera,Mosquera,Arsenal,DEF,5.0,12,0.0,6.0,168,0,0,2,0,1.0,2.7,a,100.0,2.4,0.0,0.381
-12,Bukayo Saka,Saka,Arsenal,MID,9.4,37,0.0,5.3,596,3,0,4,4,4.5,63.0,i,0.0,3.94,0.0,0.425
-13,Declan Rice,Rice,Arsenal,MID,7.4,69,2.7,4.3,1301,0,6,7,9,11.2,82.3,a,100.0,9.32,0.36,0.78
-14,Eberechi Eze,Eze,Arsenal,MID,6.2,36,2.2,2.6,554,2,1,1,4,1.0,34.2,a,,5.81,0.35,0.675
-15,Martin Ødegaard,Ødegaard,Arsenal,MID,6.9,83,4.5,4.9,1383,5,2,7,13,22.2,127.8,a,,12.03,0.65,0.914
-16,Noni Madueke,Madueke,Arsenal,MID,6.2,42,1.7,3.0,922,2,1,4,4,0.7,82.4,a,100.0,6.77,0.27,0.685
-17,Mikel Merino Zazón,Merino,Arsenal,MID,5.6,22,1.2,1.4,463,0,1,2,0,0.3,26.7,a,,3.93,0.21,0.585
-18,Gabriel Martinelli Silva,Martinelli,Arsenal,MID,6.3,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-19,Martín Zubimendi Ibáñez,Zubimendi,Arsenal,MID,5.2,8,0.2,1.0,107,0,0,0,0,0.4,5.3,a,100.0,1.54,0.04,0.442
-20,Max Dowman,Dowman,Arsenal,MID,5.2,5,0.3,0.8,123,0,0,0,0,0.1,7.2,a,100.0,0.96,0.06,0.443
-22,Ethan Nwaneri,Nwaneri,Arsenal,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-23,Fábio Ferreira Vieira,Fábio Vieira,Arsenal,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-24,Reiss Nelson,Nelson,Arsenal,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-25,Viktor Gyökeres,Gyökeres,Arsenal,FWD,6.9,17,0.8,1.3,338,0,1,2,0,2.7,33.6,a,,2.46,0.12,0.514
-26,Kai Havertz,Havertz,Arsenal,FWD,7.6,74,4.3,4.4,1232,7,1,6,12,8.6,87.1,a,100.0,9.74,0.57,0.85
-27,Gabriel Fernando de Jesus,G.Jesus,Arsenal,FWD,5.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-31,Ezri Konsa Ngoyo,Konsa,Arsenal,DEF,4.5,63,0.7,4.8,1091,1,0,5,7,14.8,37.8,a,100.0,14.0,0.16,0.803
-452,Bruno Guimarães Rodriguez Moura,Bruno G.,Arsenal,MID,6.7,48,2.5,3.4,856,3,0,4,6,1.7,48.9,a,100.0,7.16,0.37,0.723
-557,Christos Tzolis,Tzolis,Arsenal,MID,6.0,43,3.2,3.3,841,1,4,5,2,3.8,62.7,a,100.0,7.17,0.53,0.775
-29,Marco Bizot,M.Bizot,Aston Villa,GKP,4.4,1,0.0,1.0,90,0,0,0,0,0.1,2.8,a,100.0,0.23,0.0,0.289
-30,Lucas Digne,Digne,Aston Villa,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-32,Matty Cash,Cash,Aston Villa,DEF,4.3,35,2.8,2.5,988,0,1,4,0,2.9,33.0,a,100.0,8.14,0.65,0.824
-33,Tyrone Mings,Mings,Aston Villa,DEF,4.4,31,2.2,3.4,617,0,0,4,1,0.3,18.4,a,100.0,7.05,0.5,0.758
-34,Pau Torres,Pau,Aston Villa,DEF,4.4,32,1.8,2.5,935,0,1,2,1,0.4,30.1,a,100.0,7.27,0.41,0.74
-35,Lamare Bogarde,Bogarde,Aston Villa,MID,4.8,1,0.0,1.0,16,0,0,0,0,0.0,0.3,a,,0.21,0.0,0.282
-36,Ian Maatsen,Maatsen,Aston Villa,DEF,4.4,43,4.0,3.1,1235,0,0,5,1,0.7,56.7,a,100.0,9.77,0.91,0.894
-37,Victor Lindelöf,Lindelöf,Aston Villa,DEF,4.5,32,0.5,2.3,1226,0,0,2,1,0.4,40.9,d,50.0,7.11,0.11,0.647
-38,Andrés García,A.García,Aston Villa,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.8,0.0,u,0.0,0.0,0.0,0.18
-39,Kosta Nedeljkovic,Nedeljkovic,Aston Villa,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-41,Emiliano Buendía Stati,Buendía,Aston Villa,MID,5.6,46,2.7,3.1,888,1,4,3,3,0.7,63.6,a,,8.21,0.48,0.784
-44,Leon Bailey,Bailey,Aston Villa,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-45,John McGinn,McGinn,Aston Villa,MID,5.3,61,2.5,3.6,1331,2,5,5,5,2.9,102.1,a,,11.51,0.47,0.861
-46,Ross Barkley,Barkley,Aston Villa,MID,4.8,21,0.7,1.4,517,0,0,2,0,0.2,30.5,a,100.0,4.38,0.15,0.582
-47,Boubacar Kamara,Kamara,Aston Villa,MID,4.9,51,1.8,3.2,1376,0,1,7,0,0.3,41.8,a,100.0,10.41,0.37,0.813
-48,Amadou Onana,Onana,Aston Villa,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-49,Samuel Iling-Junior,Iling Jr,Aston Villa,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-50,Bradley Burrowes,Burrowes,Aston Villa,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.4,0.0,a,,0.0,0.0,0.18
-51,George Hemmings,George Hemmings,Aston Villa,MID,4.2,11,0.2,1.6,317,0,0,1,0,0.7,9.2,a,100.0,2.62,0.05,0.49
-52,Alysson Edward Franco da Rocha dos Santos,Alysson,Aston Villa,MID,5.1,73,5.8,4.9,663,8,2,2,9,4.2,72.3,d,75.0,14.31,1.14,0.972
-53,Johan Manzambi,Manzambi,Aston Villa,MID,6.3,83,5.5,5.9,961,3,8,4,14,12.0,97.6,a,100.0,13.17,0.87,0.953
-54,Joao Gomes,Gomes,Aston Villa,MID,5.5,38,2.3,3.2,748,2,2,2,6,0.1,31.9,s,0.0,6.91,0.42,0.729
-55,Ollie Watkins,Watkins,Aston Villa,FWD,7.8,0,0.0,0.0,0,0,0,0,0,2.1,0.0,u,0.0,0.0,0.0,0.18
-56,Tammy Abraham,Abraham,Aston Villa,FWD,5.5,4,0.0,1.0,71,0,0,0,0,0.2,1.1,a,100.0,0.73,0.0,0.323
-160,Alejandro Garnacho Ferreyra,Garnacho,Aston Villa,MID,5.6,4,0.0,1.0,34,0,0,0,0,0.2,2.9,a,100.0,0.71,0.0,0.322
-166,Nicolas Jackson,N.Jackson,Aston Villa,FWD,7.0,92,5.7,5.8,1261,10,2,6,18,30.1,113.5,a,,13.14,0.81,0.949
-582,Brian Madjo,Madjo,Aston Villa,FWD,5.3,16,2.2,2.3,95,2,0,0,2,0.2,17.8,a,100.0,3.02,0.42,0.614
-596,Matteo Ruggeri,Ruggeri,Aston Villa,DEF,4.3,7,0.2,1.4,159,0,0,0,0,0.0,6.3,a,100.0,1.63,0.05,0.455
-597,Zion Suzuki,Suzuki,Aston Villa,GKP,5.1,63,4.0,3.9,1440,0,0,6,7,3.7,40.5,a,,12.35,0.78,0.937
-606,Triston Rowe,Rowe,Aston Villa,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-607,Luka Lynch,Lynch,Aston Villa,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-611,Aaron Wan-Bissaka,Wan-Bissaka,Aston Villa,DEF,4.5,23,0.3,2.6,389,0,0,2,2,0.2,16.2,a,100.0,5.11,0.07,0.578
-618,Leon Goretzka,Goretzka,Aston Villa,MID,5.9,17,0.5,1.9,304,1,0,1,0,0.0,15.9,i,0.0,2.88,0.08,0.511
-630,Taylor Harwood-Bellis,Harwood-Bellis,Aston Villa,DEF,4.5,28,3.3,3.5,652,0,0,4,1,0.1,23.9,a,,6.22,0.73,0.785
-631,Ibrahim Mbaye,Mbaye,Aston Villa,MID,6.0,28,2.7,2.0,361,1,2,1,1,0.1,39.4,a,,4.67,0.45,0.679
-667,James Wright,Wright,Aston Villa,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.3,0.0,a,,0.0,0.0,0.18
-672,Modou Kéba Cissé,Cissé,Aston Villa,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-57,Đorđe Petrović,Petrović,Bournemouth,GKP,4.5,52,2.3,3.1,1530,0,0,5,0,3.9,27.9,a,,11.56,0.51,0.873
-58,Fraser Forster,Forster,Bournemouth,GKP,3.9,0,0.0,0.0,0,0,0,0,0,2.8,0.0,a,,0.0,0.0,0.18
-59,Will Dennis,Dennis,Bournemouth,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-60,James Hill,Hill,Bournemouth,DEF,6.0,86,4.3,5.1,1530,1,2,5,7,13.7,71.8,a,,14.33,0.72,0.949
-61,Adrien Truffert,Truffert,Bournemouth,DEF,5.4,49,1.5,2.9,1513,0,1,5,3,2.6,61.7,s,0.0,9.07,0.28,0.755
-62,Bafodé Diakité,Diakité,Bournemouth,DEF,4.9,7,0.2,1.0,57,0,0,0,0,0.1,2.5,a,,1.43,0.04,0.435
-63,Veljko Milosavljevic,Milosavljević,Bournemouth,DEF,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.18
-64,Adam Smith,Smith,Bournemouth,DEF,4.5,47,2.7,2.8,1382,0,0,6,0,0.3,33.4,a,,10.44,0.6,0.885
-65,Julián Araujo Zúñiga,J.Araujo,Bournemouth,DEF,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.18
-66,Julio Soler Barreto,Soler,Bournemouth,DEF,4.0,2,0.2,1.0,15,0,0,0,0,0.2,1.1,a,100.0,0.5,0.05,0.413
-67,Rayan Vitor Simplício Rocha,Rayan,Bournemouth,MID,6.3,45,1.7,2.6,1375,1,0,5,0,1.6,77.1,a,,7.14,0.27,0.697
-68,Marcus Tavernier,Tavernier,Bournemouth,MID,6.7,86,1.7,5.1,1364,6,1,5,17,28.0,128.6,a,,12.84,0.25,0.818
-69,Alex Scott,Scott,Bournemouth,MID,5.9,43,1.5,3.6,852,1,3,2,5,2.0,58.2,a,100.0,7.29,0.25,0.698
-70,Justin Kluivert,Kluivert,Bournemouth,MID,5.9,54,1.8,3.9,920,3,3,6,2,1.2,89.6,a,100.0,9.15,0.31,0.762
-71,Lewis Cook,Cook,Bournemouth,MID,4.8,21,0.2,1.6,458,0,1,4,0,0.1,15.3,a,,4.38,0.04,0.533
-72,Ben Gannon-Doak,Gannon-Doak,Bournemouth,MID,4.7,10,0.3,1.0,105,0,0,0,0,0.0,10.1,a,100.0,2.13,0.06,0.487
-73,Tyler Adams,Adams,Bournemouth,MID,5.0,51,3.5,3.0,1307,0,0,5,2,0.3,34.8,a,100.0,10.2,0.7,0.892
-74,David Brooks,Brooks,Bournemouth,MID,4.9,9,0.7,0.9,171,0,0,0,0,0.0,11.8,a,100.0,1.84,0.14,0.497
-75,Ryan Christie,Christie,Bournemouth,MID,5.0,29,0.5,1.9,623,0,1,4,1,0.0,31.4,a,100.0,5.8,0.1,0.606
-76,Alex Tóth,Tóth.A,Bournemouth,MID,4.8,2,0.0,1.0,17,0,0,0,0,0.0,0.3,i,0.0,0.42,0.0,0.303
-77,Amine Adli,Adli,Bournemouth,MID,4.8,19,1.3,2.1,212,1,0,2,2,0.0,29.3,a,100.0,3.96,0.27,0.604
-78,Junior Kroupi,Kroupi.Jr,Bournemouth,MID,7.3,15,1.3,1.5,328,0,1,1,0,0.6,20.8,a,100.0,2.05,0.18,0.52
-79,Francisco Evanilson de Lima Barbosa,Evanilson,Bournemouth,FWD,6.5,83,1.5,4.9,1341,6,5,8,12,20.4,109.3,a,,12.77,0.23,0.811
-80,Enes Ünal,Enes Ünal,Bournemouth,FWD,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-81,Álvaro Rodríguez,Rodríguez,Bournemouth,FWD,6.0,9,0.3,1.0,78,0,0,0,0,0.2,7.2,a,100.0,1.5,0.05,0.451
-566,António João Pereira de Albuquerque Tavares da Silva,Silva,Bournemouth,DEF,5.3,76,4.0,4.5,1530,1,0,5,6,7.9,81.1,a,,14.34,0.75,0.956
-573,Juanlu Sánchez,Sanchez,Bournemouth,DEF,4.3,1,0.0,1.0,18,0,0,0,0,0.1,0.5,i,0.0,0.23,0.0,0.289
-608,Daniel Jebbison,Jebbison,Bournemouth,FWD,4.9,3,0.0,1.0,31,0,0,0,0,0.1,2.6,a,,0.61,0.0,0.315
-615,Michele Di Gregorio,Di Gregorio,Bournemouth,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-82,Caoimhín Kelleher,Kelleher,Brentford,GKP,5.0,63,2.5,3.9,1380,0,0,6,5,5.8,42.4,a,100.0,12.6,0.5,0.886
-83,Hákon Rafn Valdimarsson,Valdimarsson,Brentford,GKP,4.4,0,0.0,0.0,57,0,0,0,0,0.2,3.1,a,,0.0,0.0,0.18
-84,Nathan Collins,Collins,Brentford,DEF,5.4,11,0.0,2.8,241,0,0,1,0,0.6,12.8,i,0.0,2.04,0.0,0.365
-85,Sepp van den Berg,Van den Berg,Brentford,DEF,4.9,49,3.7,4.5,948,0,0,5,5,0.9,33.0,a,100.0,10.0,0.76,0.895
-86,Keane Lewis-Potter,Lewis-Potter,Brentford,MID,5.7,76,3.0,4.5,1288,5,1,7,9,5.0,96.4,a,,13.33,0.53,0.907
-87,Kristoffer Ajer,Ajer,Brentford,DEF,4.8,75,2.2,4.7,1440,2,0,6,2,8.5,64.6,a,100.0,15.62,0.46,0.902
-88,Michael Kayode,Kayode,Brentford,DEF,4.6,65,2.7,3.8,1371,1,1,7,1,8.0,53.9,a,,14.13,0.59,0.928
-89,Rico Henry,Henry,Brentford,DEF,4.3,1,0.0,1.0,2,0,0,0,0,0.1,0.0,i,0.0,0.23,0.0,0.289
-90,Aaron Hickey,Hickey,Brentford,DEF,4.4,9,0.0,0.9,350,0,0,0,0,0.0,9.8,i,0.0,2.05,0.0,0.367
-92,Kim Ji-soo,Ji-soo,Brentford,DEF,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-93,Jannik Schuster,Schuster,Brentford,DEF,4.3,22,0.0,5.5,298,0,1,1,3,0.2,13.6,i,0.0,5.12,0.0,0.46
-94,Kevin Schade,Schade,Brentford,MID,5.7,58,0.8,3.4,1038,4,2,3,6,5.9,58.9,a,100.0,10.18,0.14,0.741
-95,Dango Ouattara,O.Dango,Brentford,MID,6.4,69,4.3,4.1,951,3,5,5,8,6.6,73.1,a,,10.78,0.67,0.899
-96,Mikkel Damsgaard,Damsgaard,Brentford,MID,5.2,38,2.2,2.5,874,0,1,6,3,0.4,64.4,a,100.0,7.31,0.42,0.747
-97,Mathias Jensen,Jensen,Brentford,MID,5.4,24,0.8,1.8,445,0,2,2,0,0.1,25.3,i,0.0,4.44,0.15,0.587
-98,Vitaly Janelt,Janelt,Brentford,MID,5.0,62,2.0,3.9,1420,3,0,7,5,1.3,66.0,a,100.0,12.4,0.4,0.855
-99,Antoni Milambo,Milambo,Brentford,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.18
-100,Fábio Freitas Gouveia Carvalho,Carvalho,Brentford,MID,5.0,17,0.8,2.8,25,2,1,0,0,0.0,18.6,a,100.0,3.4,0.16,0.55
-102,Yehor Yarmoliuk,Yarmoliuk,Brentford,MID,4.6,26,1.2,1.9,630,1,2,2,1,0.3,31.3,a,100.0,5.65,0.26,0.647
-103,Josh Dasilva,Dasilva,Brentford,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.18
-105,Jaidon Anthony,Anthony,Brentford,MID,5.9,59,3.2,3.7,1051,2,4,6,5,0.7,84.9,a,,10.0,0.54,0.857
-106,Igor Thiago Nascimento Rodrigues,Thiago,Brentford,FWD,8.0,48,3.0,3.4,1174,3,4,5,6,13.0,71.8,a,100.0,6.0,0.38,0.697
-107,Kaye Furo,Furo,Brentford,FWD,4.4,0,0.0,0.0,0,0,0,0,0,0.4,0.0,d,75.0,0.0,0.0,0.18
-108,Callum Wilson,Wilson,Brentford,FWD,5.3,20,0.0,2.2,199,2,0,1,3,0.2,23.6,i,0.0,3.77,0.0,0.418
-565,Mamadou Sangaré,M.Sangaré,Brentford,MID,5.2,48,2.0,2.8,1024,0,2,4,3,4.3,41.8,a,,9.23,0.38,0.785
-620,El Hadji Malick Diouf,Diouf,Brentford,DEF,4.4,13,0.8,1.0,297,0,0,0,0,0.1,13.7,a,,2.95,0.18,0.545
-657,Gustavo Nunes Fernandes Gomes,Nunes,Brentford,MID,4.5,1,0.2,1.0,1,0,0,0,0,0.0,2.1,a,,0.22,0.04,0.378
-660,Benjamin Fredrick,Fredrick,Brentford,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-661,Ellery Balcombe,Balcombe,Brentford,GKP,4.0,6,1.0,6.0,90,0,0,1,0,0.2,0.7,a,,1.5,0.25,0.519
-109,Bart Verbruggen,Verbruggen,Brighton,GKP,5.0,99,6.3,5.5,1620,0,0,11,12,29.5,42.5,a,,19.8,1.26,0.997
-111,Jason Steele,Steele,Brighton,GKP,3.8,0,0.0,0.0,0,0,0,0,0,2.9,0.0,a,,0.0,0.0,0.18
-113,Ferdi Kadıoğlu,F.Kadıoğlu,Brighton,DEF,4.3,64,5.5,4.3,1081,0,0,8,3,1.4,48.3,a,100.0,14.88,1.28,0.979
-114,Olivier Boscagli,Boscagli,Brighton,DEF,4.5,71,3.3,4.7,1125,0,3,10,2,0.7,61.0,d,75.0,15.78,0.73,0.96
-115,Maxim De Cuyper,De Cuyper,Brighton,DEF,5.9,117,6.5,6.5,1461,2,7,11,12,56.8,120.7,a,,19.83,1.1,0.996
-116,Lewis Dunk,Dunk,Brighton,DEF,4.4,42,0.0,4.2,839,1,0,5,1,0.8,30.9,i,0.0,9.55,0.0,0.585
-117,Diego Coppola,Coppola,Brighton,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-118,Igor Julio dos Santos de Paulo,Igor,Brighton,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-119,João Pedro Loureiro da Costa,Costinha,Brighton,DEF,4.5,33,2.7,2.1,667,0,0,4,0,0.1,23.5,a,100.0,7.33,0.6,0.8
-120,Michael Svoboda,Svoboda,Brighton,DEF,5.0,5,0.2,1.2,96,0,0,0,0,0.1,2.6,a,,1.0,0.04,0.424
-121,Mitoma Kaoru,Mitoma,Brighton,MID,5.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-122,Yankuba Minteh,Minteh,Brighton,MID,5.8,12,1.5,1.7,108,1,0,0,0,0.1,12.3,a,100.0,2.07,0.26,0.544
-123,Jack Hinshelwood,Hinshelwood,Brighton,MID,5.8,52,4.3,4.3,571,5,0,4,6,0.9,55.9,a,100.0,8.97,0.74,0.863
-124,Pascal Groß,Groß,Brighton,MID,6.4,108,5.3,6.0,1600,6,7,11,14,49.8,156.2,a,,16.88,0.83,0.977
-125,Georginio Rutter,Georginio,Brighton,FWD,5.1,24,1.0,1.7,450,0,2,3,0,0.3,36.5,a,100.0,4.71,0.2,0.609
-126,Matt O'Riley,O'Riley,Brighton,MID,5.4,2,0.0,1.0,10,0,0,0,0,0.1,3.8,a,100.0,0.37,0.0,0.299
-127,Diego Gómez Amarilla,Gomez,Brighton,MID,5.1,94,6.3,5.2,1490,4,5,12,5,7.5,130.6,a,,18.43,1.24,0.993
-128,Facundo Buonanotte,Buonanotte,Brighton,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-129,Yasin Ayari,Ayari,Brighton,MID,5.2,64,2.2,3.8,1072,4,1,9,4,1.4,66.6,a,100.0,12.31,0.42,0.859
-130,Mats Wieffer,Wieffer,Brighton,DEF,4.8,12,0.5,1.5,380,0,0,1,1,0.1,13.5,a,100.0,2.5,0.1,0.51
-132,Harry Howell,Howell,Brighton,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-133,Tom Watson,Watson,Brighton,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-134,Nehemiah Oriola,Oriola,Brighton,MID,4.2,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.18
-135,Zadok Yohanna,Yohanna,Brighton,MID,4.7,1,0.0,1.0,12,0,0,0,0,0.0,0.2,i,0.0,0.21,0.0,0.282
-137,Stefanos Tzimas,Tzimas,Brighton,FWD,5.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,d,50.0,0.0,0.0,0.18
-138,Charalampos Kostoulas,Kostoulas,Brighton,FWD,5.4,80,5.3,4.4,1145,6,5,8,13,5.5,94.4,a,,14.81,0.98,0.972
-139,Evan Ferguson,Ferguson,Brighton,FWD,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-328,Pascal Struijk,Struijk,Brighton,DEF,4.9,34,4.8,3.1,740,0,0,5,0,0.2,22.2,a,100.0,6.94,0.98,0.818
-504,Luka Vušković,Vuskovic,Brighton,DEF,5.7,107,6.0,5.9,1560,1,2,11,8,15.5,62.8,a,100.0,18.77,1.05,0.992
-594,Promise David,David,Brighton,FWD,5.9,1,0.0,0.5,23,0,0,0,0,0.2,0.4,a,,0.17,0.0,0.276
-600,Ibrahim Osman,Osman,Brighton,MID,4.9,6,0.2,1.0,56,0,0,0,0,0.0,5.1,a,,1.22,0.04,0.43
-605,Malick Yalcouyé,Yalcouyé,Brighton,MID,4.2,25,0.0,2.5,322,2,0,1,1,1.2,34.1,i,0.0,5.95,0.0,0.488
-614,Jaouen Hadjam,Hadjam,Brighton,DEF,4.5,16,1.2,2.0,205,1,0,0,0,0.0,10.5,a,100.0,3.56,0.27,0.586
-624,Amario Cozier-Duberry,Cozier-Duberry,Brighton,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-639,José María Andrés Baixauli,Andrés,Brighton,MID,5.5,40,2.8,2.9,1070,1,2,8,0,0.1,42.2,a,100.0,7.27,0.51,0.77
-652,Femi Azeez,Azeez,Brighton,MID,5.5,1,0.2,1.0,11,0,0,0,0,0.0,0.0,a,100.0,0.18,0.04,0.369
-658,Younes Ibrahim,Ibrahim,Brighton,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-28,Emiliano Martínez Romero,Martinez,Chelsea,GKP,4.9,36,2.2,2.8,1154,0,0,2,1,3.3,38.1,a,100.0,7.35,0.45,0.758
-40,Morgan Rogers,Rogers,Chelsea,MID,8.1,81,3.7,4.8,1510,6,3,3,6,43.8,134.2,a,,10.0,0.46,0.833
-101,Jordan Henderson,Henderson,Chelsea,MID,4.9,34,0.7,3.4,773,2,1,1,3,0.7,41.4,a,100.0,6.94,0.14,0.648
-136,Danny Welbeck,Welbeck,Chelsea,FWD,5.7,18,1.2,1.2,424,0,0,1,0,0.7,25.9,a,100.0,3.16,0.21,0.559
-140,Robert Lynch Sánchez,Sánchez,Chelsea,GKP,4.9,2,0.0,2.0,90,0,0,0,0,0.5,2.1,u,0.0,0.41,0.0,0.302
-141,Filip Jörgensen,Jörgensen,Chelsea,GKP,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-142,Reece James,James,Chelsea,DEF,5.2,3,0.0,0.8,292,0,0,0,0,2.8,14.8,i,0.0,0.58,0.0,0.311
-143,Trevoh Chalobah,Chalobah,Chelsea,DEF,5.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-144,Malo Gusto,Gusto,Chelsea,DEF,4.7,23,2.5,1.8,549,0,1,1,2,0.8,28.8,a,100.0,4.89,0.53,0.707
-145,Wesley Fofana,Fofana,Chelsea,DEF,5.0,22,0.2,2.4,652,0,1,1,2,0.2,23.1,a,100.0,4.4,0.04,0.535
-146,Benoît Badiashile Mukinayi,B.Badiashile,Chelsea,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-148,Jorrel Hato,Hato,Chelsea,DEF,4.4,25,0.0,4.2,412,0,3,2,2,0.4,17.8,i,0.0,5.68,0.0,0.475
-149,Levi Samuels Colwill,Colwill,Chelsea,DEF,4.8,38,2.8,2.5,1230,2,0,3,0,0.8,43.8,a,100.0,7.92,0.58,0.805
-150,Mamadou Sarr,M.Sarr,Chelsea,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-151,Josh Acheampong,Acheampong,Chelsea,DEF,4.5,42,2.7,2.8,1125,0,1,3,3,0.8,37.6,a,100.0,9.33,0.6,0.854
-152,Marco Palestra,Palestra,Chelsea,DEF,5.2,18,1.2,2.2,330,0,0,2,0,0.5,9.7,i,0.0,3.46,0.23,0.572
-154,Cole Palmer,Palmer,Chelsea,MID,9.5,72,3.5,4.2,1438,4,6,3,4,16.9,124.0,a,100.0,7.58,0.37,0.735
-156,Pedro Lomba Neto,Neto,Chelsea,MID,6.6,75,4.0,4.4,1296,3,6,3,9,6.0,114.6,a,,11.36,0.61,0.896
-157,Estêvão Almeida de Oliveira Gonçalves,Estêvão,Chelsea,MID,6.3,32,3.3,2.5,380,2,0,1,5,0.9,50.3,a,,5.08,0.52,0.707
-158,Jamie Bynoe-Gittens,Gittens,Chelsea,MID,5.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.18
-159,Moisés Caicedo Corozo,Caicedo,Chelsea,MID,5.3,46,4.5,3.5,970,1,1,4,3,1.4,44.0,a,100.0,8.68,0.85,0.862
-161,Roméo Lavia,Lavia,Chelsea,MID,5.0,39,1.8,2.6,968,1,1,2,0,0.2,42.2,a,,7.8,0.36,0.735
-163,Dário Luís Essugo,D.Essugo,Chelsea,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-164,Geovany Quenda,Quenda,Chelsea,MID,5.2,11,0.2,1.2,134,0,0,1,0,0.0,6.8,a,100.0,2.12,0.04,0.465
-165,João Pedro Junqueira de Jesus,João Pedro,Chelsea,FWD,7.7,65,3.0,8.1,614,8,3,2,12,35.5,72.3,d,75.0,8.44,0.39,0.764
-168,Marc Guiu Paz,Marc Guiu,Chelsea,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-169,Shumaira Mheuka,Mheuka,Chelsea,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.4,0.0,a,,0.0,0.0,0.18
-170,Emmanuel Emegha,Emegha,Chelsea,FWD,4.9,28,1.2,4.7,255,4,0,0,5,0.4,32.9,i,0.0,5.71,0.24,0.647
-200,Maxence Lacroix,Lacroix,Chelsea,DEF,5.8,27,0.5,3.0,724,0,1,1,0,3.8,22.8,a,100.0,4.66,0.09,0.571
-560,Mike Penders,Penders,Chelsea,GKP,4.4,9,0.0,2.2,285,0,0,1,0,0.2,4.9,a,,2.05,0.0,0.367
-561,Aaron Anselmino,Anselmino,Chelsea,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-568,Valentín Barco,Barco,Chelsea,MID,5.3,10,1.0,1.2,142,0,1,0,0,0.1,11.0,a,,1.89,0.19,0.517
-583,Pep Chavarría,Chavarria,Chelsea,DEF,4.9,26,1.8,1.7,986,0,1,1,0,0.3,33.4,a,100.0,5.31,0.37,0.667
-662,Mahdi Nicoll-Jazuli,Nicoll-Jazuli,Chelsea,MID,4.5,1,0.0,1.0,3,0,0,0,0,0.0,0.6,a,,0.22,0.0,0.286
-669,Teddy Sharman-Lowe,Sharman-Lowe,Chelsea,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-670,Olutayo Subuloye,Subuloye,Chelsea,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-690,Reggie Watson,Watson,Chelsea,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-91,Ethan Pinnock,Pinnock,Coventry City,DEF,4.5,44,2.0,2.8,1362,0,0,2,0,0.1,48.6,a,,9.78,0.44,0.817
-104,Frank Onyeka,Onyeka,Coventry City,MID,4.7,17,0.3,1.5,518,0,0,1,0,0.1,12.1,a,100.0,3.62,0.06,0.525
-110,Carl Rushworth,Rushworth,Coventry City,GKP,4.4,43,2.2,2.5,1530,0,1,2,2,0.8,40.7,a,,9.77,0.5,0.832
-171,Oliver Dovin,Dovin,Coventry City,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.6,0.0,u,0.0,0.0,0.0,0.18
-172,Ben Wilson,Wilson,Coventry City,GKP,4.3,0,0.0,0.0,0,0,0,0,0,0.3,0.0,a,,0.0,0.0,0.18
-173,Bobby Thomas,Thomas,Coventry City,DEF,3.9,51,2.5,3.4,1306,0,0,3,3,5.8,51.8,a,100.0,13.08,0.64,0.927
-174,Liam Kitching,Kitching,Coventry City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.2,0.0,u,0.0,0.0,0.0,0.18
-175,Milan van Ewijk,van Ewijk,Coventry City,DEF,3.8,34,2.0,2.1,1412,0,1,1,0,5.9,46.2,a,100.0,8.95,0.53,0.822
-176,Jay Dasilva,Dasilva,Coventry City,DEF,4.0,33,0.5,2.4,1109,1,1,1,3,1.0,43.7,a,,8.25,0.12,0.68
-177,Kaine Kesler-Hayden,Kesler-Hayden,Coventry City,DEF,3.9,1,0.0,1.0,3,0,0,0,0,0.0,0.3,a,100.0,0.26,0.0,0.294
-178,Jake Bidwell,Bidwell,Coventry City,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-179,Joel Latibeaudiere,Latibeaudiere,Coventry City,DEF,3.9,1,0.0,1.0,1,0,0,0,0,0.0,0.7,a,,0.26,0.0,0.294
-180,Luke Woolfenden,Woolfenden,Coventry City,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,i,0.0,0.0,0.0,0.18
-181,Miguel Brau,Brau,Coventry City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-182,Aurèle Amenda,Amenda,Coventry City,DEF,3.8,7,0.5,1.2,497,0,0,0,0,0.4,12.8,a,100.0,1.84,0.13,0.493
-183,Jack Rudoni,Rudoni,Coventry City,MID,5.0,73,3.7,4.6,1215,4,3,3,7,3.2,113.5,a,100.0,14.6,0.74,0.956
-184,Matt Grimes,Grimes,Coventry City,MID,4.7,26,0.8,1.9,958,0,0,2,0,0.1,25.6,a,,5.53,0.17,0.621
-185,Tatsuhiro Sakamoto,Sakamoto,Coventry City,MID,4.8,40,2.8,3.1,919,3,0,1,2,0.1,47.0,a,,8.33,0.58,0.818
-186,Ephron Mason-Clark,Mason-Clark,Coventry City,MID,5.2,19,1.5,1.7,407,1,0,1,0,0.1,23.9,a,100.0,3.65,0.29,0.596
-187,Josh Eccles,Eccles,Coventry City,MID,4.7,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-188,Victor Torp,Torp,Coventry City,MID,5.2,35,3.3,2.7,701,0,1,1,3,0.1,42.3,a,,6.73,0.63,0.783
-189,George Shepherd,Shepherd,Coventry City,MID,4.2,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.18
-190,Loum Tchaouna,Tchaouna,Coventry City,MID,5.2,6,0.0,1.2,215,0,0,0,0,0.1,12.6,a,,1.15,0.0,0.335
-191,Raphael Borges Rodrigues,Borges Rodrigues,Coventry City,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-192,Kai Andrews,Andrews,Coventry City,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-193,Haji Wright,Wright,Coventry City,FWD,5.3,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-194,Brandon Thomas-Asante,Thomas-Asante,Coventry City,FWD,5.0,51,3.8,3.0,904,2,4,3,3,1.0,55.2,a,,10.2,0.76,0.9
-195,Ellis Simms,Simms,Coventry City,FWD,4.7,11,0.0,2.2,143,1,0,0,1,0.5,12.2,a,,2.34,0.0,0.378
-196,Jahnoah Markelo,Markelo,Coventry City,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-197,Norman Bassette,Bassette,Coventry City,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-492,Taiwo Awoniyi,Awoniyi,Coventry City,FWD,5.3,21,0.0,2.3,487,2,0,0,3,0.2,29.9,i,0.0,3.96,0.0,0.426
-575,Caleb Yirenkyi,Yirenkyi,Coventry City,MID,4.6,20,0.2,1.5,725,0,0,3,0,0.1,13.7,s,0.0,4.35,0.04,0.531
-584,Gustavo Hamer,Hamer,Coventry City,MID,5.2,21,2.0,1.6,450,0,1,0,0,0.1,22.1,a,,4.04,0.38,0.636
-599,Sidiki Cherif,Cherif,Coventry City,FWD,5.0,26,0.8,2.0,471,1,1,1,3,0.3,12.5,a,,5.2,0.16,0.608
-623,Dan Bentley,Bentley,Coventry City,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.8,0.0,a,,0.0,0.0,0.18
-655,Yann Gboho,Gboho,Coventry City,MID,5.5,21,1.3,2.3,460,1,0,1,1,0.0,29.8,a,,3.82,0.24,0.589
-656,Stephen Mfuni,Mfuni,Coventry City,DEF,4.0,39,2.3,3.2,937,1,0,2,1,0.2,52.3,a,,9.75,0.57,0.851
-42,Evann Guessand,Guessand,Crystal Palace,MID,5.3,9,0.3,1.5,157,0,0,0,0,0.0,6.5,a,100.0,1.7,0.06,0.467
-153,Axel Disasi,Disasi,Crystal Palace,DEF,4.4,33,3.5,2.8,949,1,1,0,0,0.1,41.2,a,100.0,7.5,0.8,0.83
-198,Dean Henderson,Henderson,Crystal Palace,GKP,4.9,28,2.5,2.3,1080,0,0,0,0,1.0,44.4,a,100.0,5.71,0.51,0.723
-199,Walter Benítez,Benitez,Crystal Palace,GKP,4.4,13,0.0,2.6,450,0,0,1,0,0.1,10.7,a,,2.95,0.0,0.393
-202,Chris Richards,Richards,Crystal Palace,DEF,4.8,44,1.8,2.6,1530,0,0,1,0,0.5,58.3,a,,9.17,0.38,0.783
-203,Jaydee Canvot,Canvot,Crystal Palace,DEF,4.7,25,1.5,1.9,1093,0,0,1,0,0.1,32.3,a,100.0,5.32,0.32,0.655
-204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,4.2,38,0.5,2.7,1188,2,0,1,3,2.4,54.8,a,100.0,9.05,0.12,0.705
-205,Borna Sosa,Sosa,Crystal Palace,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,4.3,1,0.0,1.0,72,0,0,0,0,0.0,1.4,i,0.0,0.23,0.0,0.289
-207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,4.2,14,1.7,1.8,482,0,0,1,0,0.0,13.5,a,100.0,3.33,0.4,0.616
-208,Ismaïla Sarr,Sarr,Crystal Palace,MID,6.1,2,0.0,1.0,15,0,0,0,0,0.4,0.3,i,0.0,0.33,0.0,0.297
-210,Adam Wharton,Wharton,Crystal Palace,MID,5.2,51,1.8,3.0,1510,1,1,1,3,0.5,60.8,a,100.0,9.81,0.35,0.788
-211,Yéremy Pino Santos,Yeremy,Crystal Palace,MID,5.5,67,4.5,4.2,1160,3,5,3,8,0.5,81.3,a,100.0,12.18,0.82,0.936
-212,Will Hughes,Hughes,Crystal Palace,MID,4.1,5,0.2,1.0,44,0,0,0,0,4.6,3.8,a,,1.22,0.05,0.442
-213,Jefferson Lerma Solís,Lerma,Crystal Palace,MID,4.8,32,2.7,2.5,511,1,1,0,2,0.1,28.6,a,,6.67,0.56,0.764
-214,Daichi Kamada,Kamada,Crystal Palace,MID,5.0,59,3.2,3.5,1488,1,4,1,3,0.4,70.4,a,,11.8,0.64,0.909
-215,Justin Devenny,Devenny,Crystal Palace,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-216,Romain Esse,Esse,Crystal Palace,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-217,Matheus França de Oliveira,M.França,Crystal Palace,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-218,Cheick Doucouré,Doucouré,Crystal Palace,MID,4.7,0,0.0,0.0,0,0,0,0,0,0.0,0.0,d,75.0,0.0,0.0,0.18
-219,Jesurun Rak-Sakyi,J.Rak-Sakyi,Crystal Palace,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-220,Rio Cardines,Cardines,Crystal Palace,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-221,Joél Drakes-Thomas,Drakes-Thomas,Crystal Palace,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-222,Jørgen Strand Larsen,Strand Larsen,Crystal Palace,FWD,5.8,41,0.3,3.2,735,3,2,1,3,0.4,42.6,a,100.0,7.07,0.05,0.621
-223,Jean-Philippe Mateta,Mateta,Crystal Palace,FWD,6.3,38,5.8,4.8,489,5,0,2,7,1.7,44.9,i,0.0,6.03,0.92,0.796
-224,Eddie Nketiah,Nketiah,Crystal Palace,FWD,5.2,22,0.5,1.7,383,1,1,1,0,0.4,21.0,a,100.0,4.23,0.1,0.562
-225,Christantus Uche,Uche,Crystal Palace,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-241,Dwight McNeil,McNeil,Crystal Palace,MID,5.2,18,1.0,1.4,585,0,0,1,0,0.1,19.0,a,,3.46,0.19,0.563
-555,Remi Matthews,Matthews,Crystal Palace,GKP,3.9,0,0.0,0.0,0,0,0,0,0,1.4,0.0,a,,0.0,0.0,0.18
-577,Takehiro Tomiyasu,Tomiyasu,Crystal Palace,DEF,4.3,3,0.0,0.8,189,0,0,0,0,0.2,6.0,a,100.0,0.7,0.0,0.32
-588,Anan Khalaili,Khalaili,Crystal Palace,DEF,4.9,30,1.0,1.8,994,1,0,1,0,0.2,52.2,a,100.0,6.12,0.2,0.652
-595,Zavier Gozo,Gozo,Crystal Palace,MID,4.8,4,0.2,1.0,39,0,0,0,0,0.0,1.7,a,,0.83,0.04,0.418
-633,Honest Ahanor,Ahanor,Crystal Palace,DEF,4.5,3,0.0,1.0,160,0,0,0,0,0.0,6.2,i,0.0,0.67,0.0,0.316
-643,Ben Chilwell,Chilwell,Crystal Palace,DEF,4.3,16,1.3,2.7,314,1,0,1,0,0.2,13.8,d,50.0,3.72,0.3,0.601
-644,Quinten Timber,Timber,Crystal Palace,MID,4.8,26,0.3,2.6,598,0,2,1,0,0.0,28.5,i,0.0,5.42,0.06,0.583
-647,Darío Osorio,Osorio,Crystal Palace,MID,5.4,42,5.0,4.2,365,2,5,2,5,0.2,38.1,a,,7.78,0.93,0.841
-686,Lucca Benetton,Benetton,Crystal Palace,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-691,Dean Benamar,Benamar,Crystal Palace,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-21,Christian Nørgaard,Nørgaard,Everton,MID,4.8,1,0.0,0.5,10,0,0,0,0,0.0,0.0,i,0.0,0.21,0.0,0.282
-209,Brennan Johnson,Johnson,Everton,MID,5.7,22,0.8,1.4,522,0,0,3,0,0.1,18.4,a,,3.86,0.14,0.56
-226,Jordan Pickford,Pickford,Everton,GKP,5.4,56,2.3,3.1,1620,0,0,5,2,7.3,38.0,a,,10.37,0.43,0.833
-227,Mark Travers,Travers,Everton,GKP,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-228,Tom King,King,Everton,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-229,James Tarkowski,Tarkowski,Everton,DEF,6.1,66,2.3,4.4,1299,1,1,5,7,10.4,49.8,a,100.0,10.82,0.38,0.824
-230,Jarrad Branthwaite,Branthwaite,Everton,DEF,5.5,73,4.0,4.3,1519,0,1,5,3,2.3,74.7,a,100.0,13.27,0.73,0.942
-231,Michael Keane,Keane,Everton,DEF,4.6,8,0.3,1.1,323,0,0,0,0,0.5,11.3,a,,1.74,0.07,0.475
-232,Jake O'Brien,O'Brien,Everton,DEF,4.8,36,2.8,3.0,666,1,0,2,1,0.3,34.7,a,,7.5,0.58,0.798
-233,Vitalii Mykolenko,Mykolenko,Everton,DEF,4.4,57,1.8,3.4,1506,0,1,5,4,1.9,59.9,a,100.0,12.95,0.41,0.864
-234,Nathan Patterson,Patterson,Everton,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-235,Adam Aznou,Aznou,Everton,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-236,Kiernan Dewsbury-Hall,Dewsbury-Hall,Everton,MID,6.6,78,3.3,4.3,1591,4,2,5,13,5.5,125.4,a,,11.82,0.5,0.874
-238,Jack Grealish,Grealish,Everton,MID,6.5,21,1.5,1.6,814,0,0,1,1,0.3,52.4,a,100.0,3.23,0.23,0.565
-239,James Garner,Garner,Everton,MID,6.0,52,3.5,3.1,1402,0,1,4,1,0.2,63.1,a,100.0,8.67,0.58,0.827
-242,Tyrique George,George,Everton,MID,5.4,41,1.5,2.3,957,1,1,4,3,0.3,59.0,a,,7.59,0.28,0.714
-243,Carlos Alcaraz Durán,Alcaraz,Everton,MID,4.7,10,0.8,1.0,148,0,0,1,0,0.1,8.5,a,,2.13,0.17,0.523
-244,Harrison Armstrong,Armstrong,Everton,MID,5.0,45,2.3,2.5,1233,1,1,5,1,0.2,49.8,a,100.0,9.0,0.46,0.805
-245,Tyler Dibling,Dibling,Everton,MID,5.3,20,2.2,2.2,456,1,1,0,0,0.0,30.7,a,,3.77,0.42,0.638
-246,Merlin Röhl,Röhl,Everton,MID,4.9,30,2.0,2.0,1018,0,1,2,0,0.0,29.2,a,100.0,6.12,0.41,0.709
-247,Hayden Hackney,Hackney,Everton,MID,5.2,29,1.7,1.7,620,0,1,1,0,0.1,33.4,a,100.0,5.58,0.33,0.663
-248,Norberto Bercique Gomes Betuncal,Beto,Everton,FWD,5.4,2,0.0,1.0,31,0,0,0,0,0.4,0.8,u,0.0,0.37,0.0,0.299
-249,Thierno Barry,Barry,Everton,FWD,5.6,79,3.3,4.4,1433,7,2,4,10,9.6,109.5,a,,14.11,0.59,0.927
-649,Ainsley Maitland-Niles,Maitland-Niles,Everton,DEF,4.3,28,0.3,4.7,374,1,1,2,2,0.8,19.2,a,,6.51,0.07,0.617
-654,Braiden Graham,Graham,Everton,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-676,George Pickford,G. Pickford,Everton,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-250,Bernd Leno,Leno,Fulham,GKP,4.5,55,2.0,3.2,1530,0,0,3,4,3.6,44.0,a,,12.22,0.44,0.864
-251,Benjamin Lecomte,Lecomte,Fulham,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.8,0.0,i,0.0,0.0,0.0,0.18
-252,Alfie McNally,McNally,Fulham,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-253,Joachim Andersen,Andersen,Fulham,DEF,5.0,4,0.2,0.8,235,0,0,0,0,0.1,11.9,a,100.0,0.8,0.04,0.417
-254,Antonee Robinson,Robinson,Fulham,DEF,4.3,40,1.0,2.7,1157,0,1,3,3,0.9,55.5,a,100.0,9.3,0.23,0.746
-255,Jorge Cuenca Barreno,J.Cuenca,Fulham,DEF,4.4,3,0.0,1.5,156,0,0,0,0,0.0,6.6,a,,0.68,0.0,0.318
-256,Kenny Tete,Tete,Fulham,DEF,4.4,25,2.3,2.1,691,1,0,0,0,0.2,36.6,a,100.0,5.68,0.52,0.725
-257,Calvin Bassey,Bassey,Fulham,DEF,4.5,44,0.7,2.8,1440,0,1,3,1,0.9,45.0,a,100.0,9.78,0.16,0.737
-258,Timothy Castagne,Castagne,Fulham,DEF,4.4,51,1.0,3.6,1007,0,2,5,4,0.8,43.2,a,,11.59,0.23,0.793
-261,Alex Iwobi,Iwobi,Fulham,MID,5.4,53,1.7,3.1,1277,1,1,6,7,0.9,86.7,a,,9.81,0.31,0.781
-262,Emile Smith Rowe,Smith Rowe,Fulham,MID,5.2,3,0.0,0.8,41,0,0,0,0,0.1,4.0,a,100.0,0.58,0.0,0.311
-263,Kevin Santos Lopes de Macedo,Kevin,Fulham,MID,5.1,10,0.8,1.2,235,0,0,0,0,0.0,16.0,a,,1.96,0.16,0.51
-264,Oscar Bobb,Bobb,Fulham,MID,5.4,41,0.0,3.7,805,1,1,7,4,0.2,68.5,i,0.0,7.59,0.0,0.534
-265,Sander Berge,Berge,Fulham,MID,4.8,43,2.0,2.5,1366,0,1,3,0,0.2,65.5,a,,8.96,0.42,0.789
-266,Tom Cairney,Cairney,Fulham,MID,4.9,9,0.8,0.9,204,0,0,0,0,0.0,18.8,a,100.0,1.84,0.16,0.505
-268,Josh King,King,Fulham,MID,5.0,50,0.5,3.6,1063,2,2,6,4,0.9,70.9,i,0.0,10.0,0.1,0.726
-269,Ryan Sessegnon,Sessegnon,Fulham,DEF,4.3,14,0.5,1.4,402,1,0,0,0,0.2,27.0,i,0.0,3.26,0.12,0.532
-270,Harrison Reed,Reed,Fulham,MID,4.2,1,0.2,1.0,45,0,0,0,0,0.9,1.3,a,,0.24,0.05,0.396
-271,Rodrigo Muniz Carvalho,Muniz,Fulham,FWD,5.3,45,3.0,3.0,676,4,1,1,7,0.9,50.8,a,,8.49,0.57,0.817
-272,Jonah Kusi-Asare,Kusi-Asare,Fulham,FWD,4.2,0,0.0,0.0,0,0,0,0,0,3.6,0.0,a,,0.0,0.0,0.18
-569,Gonzalo García,Gonzalo,Fulham,FWD,5.5,29,0.5,1.8,1021,1,0,6,0,2.0,45.7,a,,5.27,0.09,0.586
-570,César Palacios,Palacios,Fulham,MID,5.2,25,0.7,1.8,478,1,1,0,1,0.1,26.9,a,,4.81,0.13,0.586
-580,Shea Charles,Charles,Fulham,MID,4.9,43,2.3,2.7,1237,0,1,4,3,0.1,58.4,a,100.0,8.78,0.47,0.8
-610,Luc De Fougerolles,De Fougerolles,Fulham,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-626,Macaulay Zepa,Zepa,Fulham,MID,4.3,4,0.7,1.3,82,0,0,0,0,0.3,5.5,a,,0.93,0.16,0.474
-635,Hugo Larsson,Larsson,Fulham,MID,5.0,18,1.3,1.6,216,1,0,1,0,0.0,18.0,a,100.0,3.6,0.26,0.586
-636,Manuel Ángel Morán Ibáñez,Ángel,Fulham,MID,5.0,3,0.5,0.8,99,0,0,0,0,0.0,2.5,a,,0.6,0.1,0.439
-650,David Affengruber,Affengruber,Fulham,DEF,4.2,46,1.5,3.3,1251,0,0,3,0,0.3,43.2,a,100.0,10.95,0.36,0.817
-674,Dino Kaiser,Kaiser,Fulham,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-680,Dan Casey,Casey,Fulham,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-240,Tim Iroegbunam,Iroegbunam,Hull City,MID,4.9,24,0.0,2.7,405,1,1,0,3,0.0,14.4,i,0.0,4.9,0.0,0.454
-273,Dillon Phillips,Phillips,Hull City,GKP,3.9,0,0.0,0.0,0,0,0,0,0,1.1,0.0,a,,0.0,0.0,0.18
-274,Jack Butland,Butland,Hull City,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,100.0,0.0,0.0,0.18
-275,Harvey Cartwright,Cartwright,Hull City,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-276,Thimothée Lo-Tutala,Lo-Tutala,Hull City,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-277,John Egan,Egan,Hull City,DEF,3.9,62,4.0,3.9,1352,1,0,5,1,5.3,45.2,a,,15.9,1.03,0.981
-278,Charlie Hughes,Hughes,Hull City,DEF,3.9,0,0.0,0.0,45,0,0,0,0,0.1,0.0,a,100.0,0.0,0.0,0.18
-279,Semi Ajayi,Ajayi,Hull City,DEF,4.2,76,4.2,4.2,1571,1,0,7,3,12.7,44.7,a,100.0,18.1,1.0,0.987
-280,Lewie Coyle,Coyle,Hull City,DEF,4.0,41,1.7,2.7,1027,0,0,5,0,0.5,19.0,i,0.0,10.25,0.42,0.826
-281,Cody Drameh,Drameh,Hull City,DEF,4.0,2,0.0,1.0,65,0,0,0,0,0.0,0.8,u,0.0,0.5,0.0,0.309
-282,Ryan Giles,Giles,Hull City,DEF,4.0,49,2.8,3.1,1024,0,2,5,4,1.5,36.5,a,100.0,12.25,0.7,0.925
-283,Matty Jacob,Jacob,Hull City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-284,Cathal McCarthy,McCarthy,Hull City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-285,Paddy McNair,McNair,Hull City,DEF,3.9,4,0.5,0.8,160,0,0,0,0,0.1,2.3,a,100.0,1.03,0.13,0.467
-286,Mohamed Belloumi,Belloumi,Hull City,MID,5.0,73,2.5,4.3,1214,4,4,5,4,6.2,95.9,a,100.0,14.6,0.5,0.905
-287,Liam Millar,Millar,Hull City,MID,5.0,6,0.0,3.0,50,1,0,0,0,0.0,5.2,u,0.0,1.2,0.0,0.337
-288,Kieran Dowell,Dowell,Hull City,MID,4.2,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.18
-289,Matt Crooks,Crooks,Hull City,MID,4.3,27,2.8,1.9,929,0,1,4,0,0.5,23.5,a,100.0,6.28,0.65,0.776
-290,Regan Slater,Slater,Hull City,MID,4.5,53,2.2,2.9,1566,1,2,7,2,3.6,58.5,a,,11.78,0.49,0.869
-291,Eliot Matazo,Matazo,Hull City,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-292,Abdülkadir Ömür,Ömür,Hull City,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-293,Abu Kamara,Kamara,Hull City,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-294,Óscar Zambrano,Zambrano,Hull City,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,100.0,0.0,0.0,0.18
-295,Oli McBurnie,McBurnie,Hull City,FWD,5.5,73,1.7,5.2,1204,7,4,5,12,1.8,84.9,i,0.0,13.27,0.31,0.839
-296,David Akintola,Akintola,Hull City,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-297,Darko Gyabi,Gyabi,Hull City,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,d,75.0,0.0,0.0,0.18
-298,Enis Destan,Destan,Hull City,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-299,Mason Burstow,Burstow,Hull City,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-340,Joe Gelhardt,Gelhardt,Hull City,MID,5.0,17,0.7,1.9,214,1,0,0,1,0.0,15.9,a,100.0,3.4,0.14,0.541
-556,Matt Targett,Targett,Hull City,DEF,3.8,1,0.0,1.0,5,0,0,0,0,0.9,0.0,i,0.0,0.26,0.0,0.294
-563,Hidemasa Morita,Morita,Hull City,MID,4.9,5,0.0,1.0,106,0,0,0,0,0.0,5.1,i,0.0,1.02,0.0,0.332
-572,Konstantinos Tzolakis,Tzolakis,Hull City,GKP,4.8,88,4.7,4.9,1620,0,0,6,15,15.5,59.0,a,,18.33,0.98,0.987
-574,Jens Hjertø-Dahl,Hjertø-Dahl,Hull City,MID,4.7,6,0.7,1.0,118,0,0,0,0,0.0,2.5,a,,1.28,0.15,0.481
-576,Elliot Stroud,Stroud,Hull City,MID,4.8,24,0.2,2.2,700,0,1,3,0,0.1,21.2,i,0.0,5.0,0.04,0.548
-585,Lucas Herrington,Herrington,Hull City,DEF,3.9,16,1.0,1.3,521,0,0,0,0,0.5,18.5,a,,4.1,0.26,0.607
-586,Nobel Mendy,Mendy,Hull City,DEF,4.1,65,4.3,4.6,1112,1,1,5,1,4.2,43.4,d,75.0,15.85,1.05,0.981
-589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,4.9,29,3.0,2.6,702,1,1,4,2,0.0,25.2,a,100.0,5.92,0.61,0.759
-617,Mohamed-Ali Cho,Cho,Hull City,MID,5.0,21,1.2,1.5,393,1,0,1,0,0.0,30.5,a,100.0,4.2,0.24,0.604
-632,Ilyas Ansah,Ansah,Hull City,FWD,4.9,13,2.0,2.2,220,1,0,0,2,0.1,7.8,a,100.0,2.65,0.41,0.603
-637,Robinio Vaz,Vaz,Hull City,FWD,5.0,5,0.0,1.0,50,0,0,0,0,0.1,1.9,a,100.0,1.0,0.0,0.331
-638,Brooke Norton-Cuffy,Norton-Cuffy,Hull City,DEF,3.9,15,1.5,1.2,541,0,0,1,0,0.3,18.7,a,100.0,3.85,0.38,0.629
-642,Sorba Thomas,Thomas,Hull City,MID,5.5,36,2.5,2.8,800,1,2,3,4,0.1,42.8,a,,6.55,0.45,0.729
-645,Christos Mouzakitis,Mouzakitis,Hull City,MID,5.0,4,0.3,1.0,35,0,0,0,0,0.0,0.8,a,,0.8,0.06,0.437
-692,Ben Robinson,Robinson,Hull City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-259,Issa Diop,Diop,Ipswich Town,DEF,3.8,35,2.2,2.1,1485,0,0,1,0,8.0,43.3,a,,9.21,0.58,0.844
-267,Saša Lukić,Lukić,Ipswich Town,MID,4.9,29,1.2,2.4,964,0,1,1,0,0.1,32.5,a,100.0,5.92,0.24,0.655
-300,Christian Walton,Walton,Ipswich Town,GKP,4.4,29,1.8,2.2,1170,0,0,1,1,0.5,35.9,a,,6.59,0.41,0.718
-301,Alex Palmer,Palmer,Ipswich Town,GKP,3.8,0,0.0,0.0,0,0,0,0,0,2.9,0.0,a,,0.0,0.0,0.18
-302,David Button,Button,Ipswich Town,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.5,0.0,a,,0.0,0.0,0.18
-303,Cédric Kipré,Kipré,Ipswich Town,DEF,3.8,1,0.2,0.5,47,0,0,0,0,0.7,2.5,a,,0.26,0.05,0.399
-304,Dara O'Shea,O'Shea,Ipswich Town,DEF,3.9,47,2.2,2.8,1530,1,0,1,3,2.2,63.4,a,,12.05,0.56,0.895
-305,Leif Davis,Davis,Ipswich Town,DEF,3.9,47,1.5,2.8,1447,3,2,1,1,4.7,70.5,a,100.0,12.05,0.38,0.843
-306,Jacob Greaves,Greaves,Ipswich Town,DEF,3.8,9,0.7,0.9,727,0,0,0,0,1.1,19.5,a,,2.37,0.18,0.532
-307,Ben Johnson,Johnson,Ipswich Town,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-308,Darnell Furlong,Furlong,Ipswich Town,DEF,3.8,2,0.0,1.0,107,0,0,0,0,0.4,1.2,i,0.0,0.53,0.0,0.31
-309,Marcelino Núñez,Núñez,Ipswich Town,MID,4.7,8,0.3,2.0,152,0,0,0,0,0.1,6.8,a,,1.7,0.06,0.467
-310,Azor Matusiwa,Matusiwa,Ipswich Town,MID,4.9,14,1.3,1.8,288,0,1,1,0,0.0,9.6,a,100.0,2.86,0.27,0.567
-311,Wes Burns,Burns,Ipswich Town,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-312,Jack Taylor,Taylor,Ipswich Town,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.18
-313,Jack Clarke,Clarke,Ipswich Town,MID,5.1,38,1.5,2.4,572,2,2,1,3,0.1,48.8,a,,7.45,0.29,0.713
-314,Chiedozie Ogbene,Ogbene,Ipswich Town,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-315,Abdul Fatawu,Fatawu,Ipswich Town,MID,5.3,30,1.7,1.9,1039,0,2,1,0,0.1,59.3,a,100.0,5.66,0.32,0.663
-316,Emersonn Correia da Silva,Emersonn,Ipswich Town,FWD,5.2,45,0.8,3.0,930,3,1,0,6,2.0,43.1,a,100.0,8.65,0.15,0.7
-317,George Hirst,Hirst,Ipswich Town,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-318,Jaden Philogene,Philogene,Ipswich Town,MID,5.3,12,0.3,1.3,380,0,0,0,0,0.1,17.6,a,100.0,2.26,0.06,0.489
-319,Sam Szmodics,Szmodics,Ipswich Town,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-320,Chuba Akpom,Akpom,Ipswich Town,FWD,4.9,15,0.5,1.4,174,1,0,0,0,0.6,10.0,a,,3.06,0.1,0.522
-321,Sindre Walle Egeli,Walle Egeli,Ipswich Town,FWD,4.2,2,0.0,1.0,19,0,0,0,0,1.9,2.0,a,,0.48,0.0,0.307
-322,Ali Al-Hamadi,Al-Hamadi,Ipswich Town,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-323,Kasey McAteer,McAteer,Ipswich Town,MID,4.2,3,0.0,1.0,42,0,0,0,0,0.8,1.4,a,,0.71,0.0,0.322
-324,Anis Mehmeti,Mehmeti,Ipswich Town,MID,4.7,1,0.2,1.0,10,0,0,0,0,0.0,0.3,a,,0.21,0.04,0.374
-554,Kayne van Oevelen,Van Oevelen,Ipswich Town,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-562,Daizen Maeda,Maeda,Ipswich Town,MID,5.1,26,0.7,1.9,676,1,0,0,0,0.1,27.7,a,,5.1,0.14,0.595
-564,Kjell Scherpen,Scherpen,Ipswich Town,GKP,4.3,7,0.0,1.8,360,0,0,0,0,0.4,10.3,a,,1.63,0.0,0.351
-571,Florentino Ibrain Morris Luís,Florentino,Ipswich Town,MID,4.8,41,3.2,2.9,782,2,0,1,3,0.1,38.0,a,100.0,8.54,0.67,0.84
-591,Julio Enciso,Enciso,Ipswich Town,MID,5.5,54,1.3,3.2,1332,2,3,0,6,0.8,83.7,a,100.0,9.82,0.24,0.765
-592,Abdoul Ouattara,Ouattara,Ipswich Town,DEF,4.0,46,2.7,2.7,1167,1,3,1,5,1.0,45.0,a,,11.5,0.68,0.909
-602,Cameron Humphreys,Humphreys,Ipswich Town,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-619,Exequiel Palacios,Palacios,Ipswich Town,MID,4.9,34,0.3,2.8,868,0,0,0,0,0.0,33.7,i,0.0,6.94,0.06,0.624
-640,Zian Flemming,Flemming,Ipswich Town,FWD,5.4,24,1.2,1.6,466,2,0,1,0,0.1,29.1,a,,4.44,0.22,0.608
-260,Harry Wilson,Wilson,Leeds,MID,6.1,33,2.7,2.1,671,0,3,4,0,1.0,39.8,a,100.0,5.41,0.44,0.695
-326,Lucas Estella Perri,Perri,Leeds,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.2,0.0,u,0.0,0.0,0.0,0.18
-327,Jaka Bijol,Bijol,Leeds,DEF,4.8,23,0.3,3.3,270,0,0,2,2,0.4,10.3,a,,4.79,0.06,0.564
-329,Joe Rodon,Rodon,Leeds,DEF,4.2,16,1.2,2.7,308,0,0,2,0,0.4,9.0,a,100.0,3.81,0.29,0.602
-330,Jayden Bogle,Bogle,Leeds,DEF,4.9,91,4.0,5.4,1435,2,1,10,8,12.7,81.1,a,100.0,18.57,0.82,0.981
-331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,4.5,57,2.8,4.1,1067,0,2,6,4,0.2,35.8,a,100.0,12.67,0.62,0.92
-332,James Justin,Justin,Leeds,DEF,4.6,87,4.3,4.8,1488,2,0,8,5,3.3,60.1,a,100.0,18.91,0.93,0.989
-333,Sebastiaan Bornauw,Bornauw,Leeds,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-334,Tarik Muharemović,Muharemović,Leeds,DEF,5.5,92,4.3,5.1,1620,0,2,8,3,16.6,71.1,a,,16.73,0.78,0.972
-335,Anton Stach,Stach,Leeds,MID,5.9,52,2.8,3.5,828,3,0,3,6,1.2,47.2,a,100.0,8.81,0.47,0.801
-336,Noah Okafor,Okafor,Leeds,MID,5.6,52,1.0,3.5,823,4,0,5,4,0.5,53.4,a,100.0,9.29,0.18,0.732
-337,Brenden Aaronson,Aaronson,Leeds,MID,5.1,22,0.3,1.8,379,1,0,2,1,0.3,15.3,i,0.0,4.31,0.06,0.549
-338,Ethan Ampadu,Ampadu,Leeds,MID,5.3,60,2.7,3.5,1530,0,3,8,0,0.6,53.4,a,100.0,11.32,0.51,0.868
-339,Sean Longstaff,Longstaff,Leeds,MID,4.8,48,3.5,3.4,762,2,3,6,5,0.3,40.9,a,,10.0,0.73,0.89
-341,Wilfried Gnonto,Gnonto,Leeds,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-342,Jack Harrison,Harrison,Leeds,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-343,Daniel James,James,Leeds,MID,4.9,18,2.2,2.6,217,1,1,0,2,0.1,17.9,a,100.0,3.67,0.45,0.643
-344,Ilia Gruev,Gruev,Leeds,MID,5.0,2,0.2,0.7,72,0,0,0,0,0.0,0.5,a,100.0,0.4,0.04,0.394
-345,Tanaka Ao,Tanaka,Leeds,MID,4.9,46,2.3,2.7,1197,0,2,8,0,0.3,33.0,a,,9.39,0.47,0.82
-346,Dominic Calvert-Lewin,Calvert-Lewin,Leeds,FWD,6.6,91,6.0,5.1,1545,10,2,9,14,31.6,111.3,a,100.0,13.79,0.91,0.96
-347,Lukas Nmecha,Nmecha,Leeds,FWD,5.2,23,1.5,1.4,297,0,2,1,0,0.3,18.0,a,100.0,4.42,0.29,0.627
-348,Joël Piroe,Piroe,Leeds,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-349,Mateo Joseph Fernández-Regatillo,Mateo Joseph,Leeds,FWD,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-385,James Trafford,Trafford,Leeds,GKP,5.2,91,4.7,5.1,1620,0,0,8,14,11.7,43.3,a,,17.5,0.9,0.981
-598,Nico Elvedi,Elvedi,Leeds,DEF,4.5,75,6.2,4.7,1376,1,1,6,3,1.1,47.7,a,100.0,16.67,1.38,0.989
-603,Jayden Lienou,Lienou,Leeds,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-604,Alfie Cresswell,Cresswell,Leeds,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-625,Alex Cairns,Cairns,Leeds,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.18
-629,Michael Zetterer,Zetterer,Leeds,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.6,0.0,a,,0.0,0.0,0.18
-641,Melvin Bard,Bard,Leeds,DEF,4.5,8,0.7,1.1,250,0,0,0,0,0.0,9.2,a,,1.78,0.16,0.503
-648,Jean-Mattéo Bahoya,Bahoya,Leeds,MID,4.7,4,0.2,1.0,12,0,0,0,0,0.0,1.4,a,100.0,0.85,0.04,0.419
-687,Callum Mills,Mills,Leeds,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-350,Alisson Becker,A.Becker,Liverpool,GKP,5.5,68,2.7,4.0,1530,0,0,6,5,4.8,37.2,a,,12.36,0.49,0.881
-351,Giorgi Mamardashvili,Mamardashvili,Liverpool,GKP,4.8,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-352,Freddie Woodman,Woodman,Liverpool,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.8,0.0,a,,0.0,0.0,0.18
-353,Armin Pecsi,Pecsi,Liverpool,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-354,Vitezslav Jaros,Jaros,Liverpool,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-355,Harvey Davies,Davies,Liverpool,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-356,Virgil van Dijk,Virgil,Liverpool,DEF,6.4,56,0.5,4.0,1260,0,0,5,1,10.7,57.0,d,50.0,8.75,0.08,0.684
-357,Jeremie Frimpong,Frimpong,Liverpool,DEF,5.1,9,0.7,0.8,381,0,0,0,0,1.1,28.6,a,100.0,1.76,0.14,0.494
-358,Milos Kerkez,Kerkez,Liverpool,DEF,5.2,45,1.8,2.6,1381,0,0,5,2,1.6,48.8,s,0.0,8.65,0.35,0.752
-359,Joe Gomez,Gomez,Liverpool,DEF,4.9,15,1.8,1.9,197,0,0,1,0,0.1,9.0,a,100.0,3.06,0.37,0.598
-360,Conor Bradley,Bradley,Liverpool,DEF,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-361,Wellity Lucky,Lucky,Liverpool,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-362,Jeremy Jacquet,Jacquet,Liverpool,DEF,5.3,72,3.0,4.2,1492,0,0,6,3,9.7,58.9,a,100.0,13.58,0.57,0.917
-363,Giovanni Leoni,Leoni,Liverpool,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.18
-364,Kostas Tsimikas,Tsimikas,Liverpool,DEF,4.8,7,0.5,1.2,144,0,0,0,0,0.1,7.6,a,,1.46,0.1,0.471
-365,Calvin Ramsay,Ramsay,Liverpool,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-366,Florian Wirtz,Wirtz,Liverpool,MID,8.0,89,3.7,5.2,1340,3,8,6,12,35.0,155.4,a,100.0,11.12,0.46,0.853
-367,Cody Gakpo,Gakpo,Liverpool,MID,7.0,58,3.0,5.8,778,3,3,5,8,5.4,73.2,d,75.0,8.29,0.43,0.774
-368,Dominik Szoboszlai,Szoboszlai,Liverpool,MID,6.9,67,3.2,4.5,1188,3,2,6,9,16.2,116.7,a,100.0,9.71,0.46,0.819
-369,Rio Ngumoha,Ngumoha,Liverpool,MID,5.7,30,1.2,2.0,516,1,1,1,2,0.7,46.2,a,,5.26,0.21,0.624
-370,Federico Chiesa,Chiesa,Liverpool,MID,5.3,2,0.2,1.0,10,0,0,0,0,0.0,2.3,a,100.0,0.38,0.04,0.393
-371,Ryan Gravenberch,Gravenberch,Liverpool,MID,5.8,11,0.0,1.6,341,0,1,1,0,0.7,17.3,i,0.0,1.9,0.0,0.363
-372,Alexis Mac Allister,Mac Allister,Liverpool,MID,5.4,50,3.0,3.1,1187,2,1,4,3,1.2,70.3,a,100.0,9.26,0.56,0.838
-373,Curtis Jones,C.Jones,Liverpool,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-374,Endo Wataru,Endo,Liverpool,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.1,0.0,i,0.0,0.0,0.0,0.18
-375,Trey Nyoni,Nyoni,Liverpool,MID,4.8,24,2.5,1.6,630,0,0,1,0,0.1,27.5,a,,5.0,0.52,0.706
-376,Stefan Bajčetić Maquieira,Bajcetic,Liverpool,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-377,Victor Munoz,Munoz,Liverpool,MID,6.4,46,2.0,2.9,818,3,2,2,2,0.6,59.4,a,100.0,7.19,0.31,0.709
-378,James McConnell,McConnell,Liverpool,MID,4.3,2,0.3,1.0,2,0,0,0,0,0.2,0.2,a,,0.47,0.07,0.424
-379,Alexander Isak,Isak,Liverpool,FWD,9.1,78,1.7,4.9,1319,7,1,7,16,18.0,115.1,a,100.0,8.57,0.19,0.713
-380,Hugo Ekitiké,Ekitiké,Liverpool,FWD,7.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,i,0.0,0.0,0.0,0.18
-381,Lewis Koumas,Koumas,Liverpool,MID,4.8,15,0.7,1.1,186,0,0,0,0,0.0,14.3,a,,3.12,0.15,0.539
-382,Jayden Danns,Danns,Liverpool,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,100.0,0.0,0.0,0.18
-383,Harvey Elliott,Elliott,Liverpool,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-579,Ronald Araujo,Araujo,Liverpool,DEF,5.5,64,2.2,4.0,1109,0,0,7,3,4.5,42.9,a,100.0,11.64,0.4,0.842
-627,Bradley Barcola,Barcola,Liverpool,MID,8.0,42,1.7,3.2,897,1,5,5,1,2.0,60.8,d,75.0,5.25,0.21,0.623
-678,Luke Chambers,Chambers,Liverpool,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-682,Talla Ndiaye,Ndiaye,Liverpool,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-688,Will Wright,Wright,Liverpool,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-155,Enzo Fernández,Enzo,Man City,MID,6.8,56,4.3,3.3,1093,3,1,6,3,3.9,82.4,a,,8.24,0.63,0.824
-237,Iliman Ndiaye,Ndiaye,Man City,MID,5.6,58,3.0,3.2,1209,1,5,4,1,4.0,101.2,a,,10.36,0.54,0.865
-384,Gianluigi Donnarumma,Donnarumma,Man City,GKP,5.3,52,2.7,3.1,1530,0,0,4,1,5.9,33.3,a,,9.81,0.51,0.84
-386,Marcus Bettinelli,Bettinelli,Man City,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-387,Nico O'Reilly,O'Reilly,Man City,DEF,6.1,38,3.3,2.5,671,0,1,3,2,7.2,28.3,a,100.0,6.23,0.54,0.752
-388,Marc Guéhi,Guéhi,Man City,DEF,5.8,67,4.3,3.9,1440,1,1,5,7,10.8,51.0,a,100.0,11.55,0.74,0.919
-389,Matheus Nunes,Matheus N.,Man City,DEF,5.9,41,3.0,3.4,853,0,0,4,2,0.9,31.1,a,100.0,6.95,0.51,0.758
-390,Rúben dos Santos Gato Alves Dias,Rúben,Man City,DEF,5.4,48,3.0,3.0,1432,0,0,5,1,1.6,44.3,a,,8.89,0.56,0.825
-391,Joško Gvardiol,Gvardiol,Man City,DEF,5.5,71,3.7,4.2,1186,1,8,3,6,17.9,67.9,a,100.0,12.91,0.67,0.931
-392,Rayan Aït-Nouri,Aït-Nouri,Man City,DEF,5.1,0,0.0,0.0,0,0,0,0,0,0.3,0.0,a,,0.0,0.0,0.18
-393,Abdukodir Khusanov,Khusanov,Man City,DEF,5.3,37,2.3,2.6,1118,0,0,2,0,1.2,38.3,a,100.0,6.98,0.43,0.738
-394,Max Alleyne,Alleyne,Man City,DEF,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-395,Rico Lewis,Lewis,Man City,DEF,4.2,2,0.0,1.0,101,0,0,0,0,0.2,6.6,a,,0.48,0.0,0.307
-396,Vitor de Oliveira Nunes dos Reis,Vitor Reis,Man City,DEF,4.4,1,0.0,1.0,1,0,0,0,0,0.0,0.2,a,,0.23,0.0,0.289
-397,Antoine Semenyo,Semenyo,Man City,MID,8.1,48,1.8,3.7,855,2,3,5,2,5.1,61.6,a,100.0,5.93,0.22,0.65
-398,Phil Foden,Foden,Man City,MID,6.7,26,0.3,2.2,494,1,2,0,3,1.4,51.7,a,100.0,3.88,0.04,0.516
-399,Rayan Cherki,Cherki,Man City,MID,7.4,63,1.3,4.2,758,5,2,4,9,16.6,101.2,a,,8.51,0.18,0.708
-400,Jérémy Doku,Doku,Man City,MID,7.4,54,4.2,3.9,979,2,4,2,6,3.2,97.6,a,100.0,7.3,0.57,0.789
-402,Rodrigo 'Rodri' Hernandez Cascante,Rodrigo,Man City,MID,6.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-404,Tijjani Reijnders,Reijnders,Man City,MID,6.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-406,Mateo Kovačić,Kovačić,Man City,MID,5.3,10,0.3,1.7,173,0,1,0,1,0.1,14.6,i,0.0,1.89,0.06,0.474
-407,Claudio Echeverri,Echeverri,Man City,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-408,Kalvin Phillips,Phillips,Man City,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-409,Divine Mukasa,Mukasa,Man City,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-410,Jeremy Monga,Monga,Man City,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-411,Erling Haaland,Haaland,Man City,FWD,15.9,128,7.8,7.1,1609,16,1,5,25,79.3,162.7,a,100.0,8.05,0.49,0.78
-481,Elliot Anderson,Anderson,Man City,MID,6.2,65,4.0,3.6,1482,1,2,6,6,3.6,85.9,a,100.0,10.48,0.65,0.894
-587,Gerónimo Rulli,Rulli,Man City,GKP,4.9,10,1.7,10.0,90,0,0,1,3,0.0,0.0,a,,2.04,0.35,0.559
-616,Ayyoub Bouaddi,Bouaddi,Man City,MID,5.5,25,2.0,1.9,743,0,1,2,1,0.3,21.3,a,,4.55,0.36,0.646
-621,Ryan McAidoo,McAidoo,Man City,MID,4.3,2,0.0,0.7,32,0,0,0,0,0.1,3.8,a,,0.47,0.0,0.305
-622,Kaden Braithwaite,Braithwaite,Man City,DEF,3.9,1,0.0,1.0,1,0,0,0,0,0.2,0.1,a,,0.26,0.0,0.294
-628,Allan Andrade Elias,Allan,Man City,MID,6.0,4,0.2,1.0,41,0,0,0,0,0.0,5.0,a,,0.67,0.03,0.401
-653,Floyd Samba,Samba,Man City,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-43,Youri Tielemans,Tielemans,Man Utd,MID,5.5,56,3.2,3.5,1136,2,1,1,4,1.1,75.5,a,100.0,10.18,0.58,0.87
-131,Carlos Baleba,Baleba,Man Utd,MID,4.8,8,0.0,2.0,232,0,0,0,0,0.1,5.5,i,0.0,1.67,0.0,0.352
-162,Andrey Nascimento dos Santos,Andrey Santos,Man Utd,MID,4.6,19,1.3,1.6,582,0,0,0,0,0.4,21.6,a,,4.13,0.28,0.613
-325,Karl Darlow,Darlow,Man Utd,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.18
-412,Senne Lammens,Lammens,Man Utd,GKP,4.7,38,2.5,2.2,1530,0,0,1,0,5.8,43.0,a,,8.09,0.53,0.795
-413,Altay Bayındır,Bayindir,Man Utd,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-414,Tom Heaton,Heaton,Man Utd,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,100.0,0.0,0.0,0.18
-415,Patrick Dorgu,Dorgu,Man Utd,MID,5.7,33,1.3,2.5,534,1,2,1,2,0.3,44.6,d,75.0,5.79,0.23,0.644
-416,Matthijs de Ligt,De Ligt,Man Utd,DEF,4.9,7,0.8,2.3,256,0,0,0,0,0.1,11.0,d,25.0,1.43,0.16,0.488
-417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,4.6,27,1.8,1.6,1194,0,1,0,0,1.1,63.6,a,,5.87,0.39,0.692
-418,Harry Maguire,Maguire,Man Utd,DEF,4.5,30,2.0,1.9,1359,0,2,1,0,3.9,55.3,a,100.0,6.67,0.44,0.731
-419,Lisandro Martínez,Martinez,Man Utd,DEF,4.8,10,0.3,0.9,791,0,0,0,0,0.8,23.6,d,75.0,2.08,0.06,0.484
-420,Leny Yoro,Yoro,Man Utd,DEF,4.8,12,0.7,1.1,630,0,0,0,0,0.4,26.4,i,0.0,2.5,0.15,0.526
-421,Ayden Heaven,Heaven,Man Utd,DEF,4.2,6,0.7,0.7,352,0,0,0,0,0.2,7.4,a,100.0,1.43,0.17,0.492
-422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,4.3,18,1.5,2.0,436,0,1,1,2,0.4,20.6,a,100.0,4.19,0.35,0.628
-423,Luke Shaw,Shaw,Man Utd,DEF,4.2,28,2.7,2.5,875,1,1,1,0,2.8,42.7,a,100.0,6.67,0.64,0.783
-424,Harry Amass,Amass,Man Utd,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.18
-425,Tyler Fredricson,Fredricson,Man Utd,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,11.8,92,6.8,5.8,1440,7,5,1,11,22.0,187.8,a,100.0,7.8,0.58,0.803
-427,Bryan Mbeumo,Mbeumo,Man Utd,MID,7.5,65,2.8,3.8,1324,5,2,1,5,10.6,119.8,a,,8.67,0.37,0.762
-428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,7.7,63,2.7,4.2,883,3,4,1,9,4.5,70.8,d,50.0,8.18,0.35,0.74
-429,Marcus Rashford,Rashford,Man Utd,MID,6.9,30,3.2,3.3,574,1,2,2,3,2.3,60.8,a,100.0,4.35,0.46,0.671
-430,Mason Mount,Mount,Man Utd,MID,5.4,20,2.0,1.8,511,0,1,1,0,0.1,38.3,d,75.0,3.7,0.37,0.617
-431,Amad Diallo,Amad,Man Utd,MID,5.6,13,0.5,1.6,474,0,0,0,0,0.3,27.7,a,100.0,2.32,0.09,0.499
-432,Kobbie Mainoo,Mainoo,Man Utd,MID,5.5,49,2.2,3.5,1027,0,1,1,3,1.0,50.0,a,100.0,8.91,0.4,0.779
-433,Manuel Ugarte Ribeiro,Ugarte,Man Utd,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-434,Jack Fletcher,J.Fletcher,Man Utd,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-435,Shea Lacey,Lacey,Man Utd,MID,4.9,7,0.5,1.0,98,0,0,0,0,0.1,12.7,a,,1.43,0.1,0.468
-436,Toby Collyer,Collyer,Man Utd,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-437,Bendito Mantato,Bendito Mantato,Man Utd,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-438,Tyler Fletcher,Fletcher,Man Utd,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.3,0.0,a,,0.0,0.0,0.18
-439,Benjamin Sesko,Šeško,Man Utd,FWD,6.8,8,0.0,2.0,76,1,0,0,0,0.9,8.2,i,0.0,1.18,0.0,0.336
-440,Joshua Zirkzee,Zirkzee,Man Utd,FWD,5.3,19,1.2,1.5,348,1,0,0,1,0.4,32.7,d,75.0,3.58,0.23,0.575
-441,Chido Obi,Obi,Man Utd,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.5,0.0,u,0.0,0.0,0.0,0.18
-683,Daniel Armer,Armer,Man Utd,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-684,Reece Munro,Munro,Man Utd,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-405,Nico González Iglesias,N.Gonzalez,Newcastle,MID,5.5,36,2.0,2.8,829,0,1,4,2,0.2,30.8,a,100.0,6.55,0.36,0.698
-442,Nick Pope,Pope,Newcastle,GKP,4.8,0,0.0,0.0,0,0,0,0,0,0.8,0.0,a,,0.0,0.0,0.18
-443,Mark Gillespie,Gillespie,Newcastle,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-444,Ewen Jaouen,Jaouen,Newcastle,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-445,Malick Thiaw,Thiaw,Newcastle,DEF,4.9,51,3.0,3.2,1326,1,1,3,0,1.9,49.3,d,75.0,10.41,0.61,0.885
-446,Fabian Schär,Schär,Newcastle,DEF,4.8,13,0.2,2.2,228,0,0,1,0,0.2,11.5,a,100.0,2.71,0.04,0.481
-447,Sven Botman,Botman,Newcastle,DEF,4.9,29,0.3,2.9,664,1,0,1,0,0.5,31.5,a,100.0,5.92,0.06,0.599
-448,Dan Burn,Burn,Newcastle,DEF,4.8,39,3.0,3.2,867,0,0,3,0,0.8,33.1,a,100.0,8.12,0.62,0.818
-449,Lewis Hall,Hall,Newcastle,DEF,5.3,79,3.7,4.6,1529,1,2,4,9,18.7,85.5,a,100.0,14.91,0.7,0.953
-450,Tino Livramento,Livramento,Newcastle,DEF,4.8,14,0.3,2.3,183,0,1,1,1,0.0,3.5,i,0.0,2.92,0.06,0.504
-451,Alex Murphy,A.Murphy,Newcastle,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-453,Harvey Barnes,Barnes,Newcastle,MID,6.7,100,6.7,5.9,1495,8,4,4,11,28.7,132.7,a,,14.93,1.0,0.976
-454,Anthony Elanga,Elanga,Newcastle,MID,5.9,36,1.8,3.0,653,2,1,2,4,2.0,41.9,a,100.0,6.1,0.31,0.679
-456,Jacob Ramsey,J.Ramsey,Newcastle,MID,4.8,26,2.5,2.2,635,1,1,3,2,0.2,30.2,a,100.0,5.42,0.52,0.72
-457,Jacob Murphy,J.Murphy,Newcastle,MID,5.9,50,4.5,3.1,775,2,4,2,7,0.3,67.2,a,,8.47,0.76,0.849
-458,Joelinton Cássio Apolinário de Lira,Joelinton,Newcastle,MID,5.4,20,2.3,2.5,495,1,1,2,0,0.0,26.1,a,100.0,3.7,0.43,0.639
-459,Lewis Miley,L.Miley,Newcastle,MID,5.5,36,2.3,2.4,1203,0,0,3,0,0.1,43.5,a,100.0,6.55,0.42,0.72
-460,Joe Willock,Willock,Newcastle,MID,5.0,48,1.2,3.0,892,2,2,4,3,0.3,51.9,a,100.0,9.6,0.24,0.755
-461,Bazoumana Touré,Touré,Newcastle,MID,5.6,12,0.2,1.7,132,1,0,0,0,0.1,13.4,a,100.0,2.14,0.04,0.467
-462,Sean Steur,Steur,Newcastle,MID,4.6,14,0.0,1.6,372,0,0,2,0,0.0,14.0,a,100.0,3.04,0.0,0.395
-463,Nick Woltemade,Woltemade,Newcastle,FWD,5.9,4,0.0,4.0,19,0,1,0,0,0.4,4.0,u,0.0,0.68,0.0,0.318
-464,Yoane Wissa,Wissa,Newcastle,FWD,5.7,25,0.3,1.7,776,1,1,2,2,5.4,38.0,a,100.0,4.39,0.05,0.546
-465,William Osula,Osula,Newcastle,FWD,5.8,30,0.8,2.5,670,1,2,3,3,0.4,26.3,a,100.0,5.17,0.14,0.598
-466,Sean Neave,Neave,Newcastle,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.3,0.0,u,0.0,0.0,0.0,0.18
-559,Aladji Bamba,Bamba,Newcastle,MID,4.7,7,0.5,1.0,77,0,0,0,0,0.1,3.1,a,,1.49,0.11,0.475
-567,Lukás Hornícek,Horníček,Newcastle,GKP,5.0,56,2.3,3.3,1530,0,0,4,4,1.2,44.5,a,,11.2,0.46,0.854
-593,Amar Dedic,Dedić,Newcastle,DEF,4.3,31,0.2,2.4,811,0,2,2,4,0.7,29.6,a,100.0,7.21,0.05,0.627
-609,Leo Shahar,Shahar,Newcastle,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-634,Matias Fernandez-Pardo,Fernandez-Pardo,Newcastle,FWD,5.8,31,3.8,3.1,569,3,0,1,4,0.7,38.7,a,100.0,5.34,0.66,0.749
-659,Mason Miley,Miley,Newcastle,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-663,Miodrag Pivas,Pivas,Newcastle,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-664,Vakhtang Salia,Salia,Newcastle,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.18
-665,Michael Mills,Mills,Newcastle,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-666,Kyran Thompson,Thompson,Newcastle,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-681,Afner Bernardinho Cá,Bernardinho Cá,Newcastle,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-167,Liam Delap,Delap,Nott'm Forest,FWD,5.3,56,3.5,3.7,1150,5,2,2,8,2.4,69.8,a,100.0,10.57,0.66,0.897
-201,Daniel Muñoz Mejía,Muñoz,Nott'm Forest,DEF,5.2,37,2.7,2.3,1212,0,2,1,2,3.4,67.2,d,75.0,7.12,0.52,0.768
-467,Matz Sels,Sels,Nott'm Forest,GKP,4.9,39,2.2,2.3,1530,0,0,2,0,1.2,30.9,a,,7.96,0.45,0.769
-468,John Victor Maciel Furtado,John,Nott'm Forest,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-469,Neco Williams,N.Williams,Nott'm Forest,DEF,4.7,46,1.7,2.7,1353,1,1,2,1,3.9,64.6,a,100.0,9.79,0.36,0.791
-470,Felipe Rodrigues da Silva,Morato,Nott'm Forest,DEF,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-471,Nikola Milenković,Milenković,Nott'm Forest,DEF,5.4,22,1.0,2.2,834,0,1,1,0,0.7,24.9,a,100.0,4.07,0.19,0.587
-472,Murillo Costa dos Santos,Murillo,Nott'm Forest,DEF,5.5,54,2.7,3.4,1439,0,1,2,3,1.7,65.1,a,100.0,9.82,0.49,0.836
-473,Ola Aina,Aina,Nott'm Forest,DEF,4.0,10,0.0,1.4,441,0,0,1,0,1.0,16.2,a,,2.5,0.0,0.384
-474,Jair Paula da Cunha Filho,Jair Cunha,Nott'm Forest,DEF,4.4,41,2.3,2.7,1319,1,0,2,1,0.3,47.8,d,75.0,9.32,0.52,0.831
-475,Nicolò Savona,Savona,Nott'm Forest,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-476,Omar Richards,O.Richards,Nott'm Forest,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.18
-477,Zach Abbott,Abbott,Nott'm Forest,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-478,Luca Netz,Netz,Nott'm Forest,DEF,4.4,9,0.7,1.0,270,0,0,0,0,0.0,12.8,a,,2.05,0.16,0.513
-479,Tyler Bindon,Bindon,Nott'm Forest,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-480,Morgan Gibbs-White,Gibbs-White,Nott'm Forest,MID,7.9,71,2.8,4.4,1440,3,4,2,10,12.5,136.0,a,100.0,8.99,0.35,0.765
-482,Callum Hudson-Odoi,Hudson-Odoi,Nott'm Forest,MID,5.7,6,0.3,0.9,89,0,0,0,0,0.1,5.9,a,100.0,1.05,0.05,0.438
-483,Dan Ndoye,Ndoye,Nott'm Forest,MID,5.4,54,3.8,3.4,945,4,1,2,5,0.5,66.1,a,100.0,10.0,0.7,0.887
-484,Omari Hutchinson,Hutchinson,Nott'm Forest,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-485,Dilane Bakwa,Bakwa,Nott'm Forest,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-486,James McAtee,McAtee,Nott'm Forest,MID,5.5,36,0.2,2.8,1019,0,0,2,1,0.1,58.5,a,100.0,6.55,0.04,0.593
-487,Nicolás Domínguez,Dominguez,Nott'm Forest,MID,4.7,4,0.0,2.0,74,0,0,1,0,0.0,1.4,a,100.0,0.85,0.0,0.327
-488,Ibrahim Sangaré,I.Sangaré,Nott'm Forest,MID,4.6,20,2.2,1.7,411,0,1,0,2,0.3,18.9,a,100.0,4.35,0.48,0.676
-489,Ryan Yates,Yates,Nott'm Forest,MID,4.3,19,2.3,2.4,379,1,0,0,3,1.0,16.7,a,100.0,4.42,0.53,0.698
-490,Chris Wood,Wood,Nott'm Forest,FWD,5.6,13,0.5,1.0,204,0,0,0,0,0.6,8.0,i,0.0,2.32,0.09,0.499
-491,Igor Jesus Maciel da Cruz,Igor Jesus,Nott'm Forest,FWD,5.6,25,1.0,2.1,573,2,0,1,2,1.1,38.9,a,100.0,4.46,0.18,0.599
-493,Arnaud Kalimuendo,Kalimuendo,Nott'm Forest,FWD,5.3,5,0.2,1.0,67,0,0,0,0,0.0,1.0,a,,0.94,0.04,0.421
-558,Xaver Schlager,Schlager,Nott'm Forest,MID,4.9,54,2.8,3.2,1296,0,2,2,0,0.1,49.4,d,75.0,11.02,0.57,0.882
-581,Ousmane Diomande,Diomande,Nott'm Forest,DEF,5.3,26,2.7,2.6,793,0,0,1,0,0.5,24.4,a,,4.91,0.51,0.7
-590,Steven Benda,Benda,Nott'm Forest,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-679,Grady McDonnell,McDonnell,Nott'm Forest,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,5.1,86,2.7,5.1,1485,2,0,7,8,19.3,96.5,a,100.0,16.86,0.53,0.929
-147,Tosin Adarabioyo,Tosin,Spurs,DEF,4.3,3,0.0,1.0,120,0,0,0,0,0.1,3.9,i,0.0,0.7,0.0,0.32
-401,Omar Marmoush,Marmoush,Spurs,FWD,7.0,42,2.5,2.6,934,2,1,6,5,1.5,45.0,n,0.0,6.0,0.36,0.688
-403,Sávio Moreira de Oliveira,Sávio,Spurs,MID,6.4,11,0.0,2.2,355,0,0,2,0,0.2,34.6,i,0.0,1.72,0.0,0.355
-455,Sandro Tonali,Tonali,Spurs,MID,5.1,46,1.5,3.1,1327,0,1,6,2,1.3,68.2,d,75.0,9.02,0.29,0.755
-494,Guglielmo Vicario,Vicario,Spurs,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-495,Brandon Austin,Austin,Spurs,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.8,0.0,i,0.0,0.0,0.0,0.18
-496,Antonín Kinský,Kinsky,Spurs,GKP,4.5,74,3.5,4.1,1620,0,0,7,5,16.3,40.7,a,,16.44,0.78,0.97
-497,Martin Dubravka,Dubravka,Spurs,GKP,3.8,0,0.0,0.0,0,0,0,0,0,12.3,0.0,i,0.0,0.0,0.0,0.18
-498,Marcos Senesi Barón,Senesi,Spurs,DEF,5.6,15,0.3,2.5,369,0,0,1,0,2.6,16.8,a,,2.68,0.05,0.492
-499,Pedro Porro Sauceda,Pedro Porro,Spurs,DEF,5.3,37,1.7,2.8,915,0,1,4,3,5.1,45.9,a,100.0,6.98,0.32,0.703
-500,Cristian Romero,Romero,Spurs,DEF,5.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-502,Andrew Robertson,Robertson,Spurs,DEF,4.3,61,1.8,3.8,1090,0,4,4,5,3.0,72.3,a,100.0,14.19,0.42,0.879
-503,Micky van de Ven,Van de Ven,Spurs,DEF,5.0,52,2.7,3.2,1366,0,0,6,3,3.6,45.3,a,100.0,10.4,0.54,0.867
-505,Djed Spence,Spence,Spurs,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.2,0.0,u,0.0,0.0,0.0,0.18
-506,Destiny Udogie,Udogie,Spurs,DEF,4.4,29,2.0,2.6,451,0,0,3,0,0.3,15.6,a,100.0,6.59,0.45,0.732
-507,Ashley Phillips,Phillips,Spurs,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-508,Ben Davies,Davies,Spurs,DEF,3.8,8,0.0,4.0,22,1,0,0,0,0.9,4.5,a,,2.11,0.0,0.371
-509,Jun'ai Byfield,Byfield,Spurs,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-510,James Rowswell,Rowswell,Spurs,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-511,João Victor de Souza Menezes,Souza,Spurs,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-512,Mohammed Kudus,Kudus,Spurs,MID,6.4,53,3.3,3.3,1092,1,4,6,5,1.0,78.8,d,75.0,8.28,0.52,0.799
-513,Xavi Simons,Xavi,Spurs,MID,5.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-514,Mathys Tel,Tel,Spurs,MID,5.6,33,1.5,2.8,653,1,1,3,4,0.2,41.7,a,100.0,5.89,0.27,0.661
-515,James Maddison,Maddison,Spurs,MID,6.3,55,3.8,4.2,655,5,0,4,9,2.1,70.1,a,100.0,8.73,0.6,0.834
-516,Rodrigo Bentancur,Bentancur,Spurs,MID,5.4,22,1.0,2.0,721,0,0,3,0,0.1,29.3,a,100.0,4.07,0.19,0.587
-517,Wilson Odobert,Odobert,Spurs,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-518,Pape Matar Sarr,P.M.Sarr,Spurs,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-519,Conor Gallagher,Gallagher,Spurs,MID,5.2,21,0.3,1.6,516,1,0,2,0,0.1,30.5,a,,4.04,0.06,0.542
-520,Lucas Bergvall,Bergvall,Spurs,MID,5.3,19,2.0,1.9,322,1,0,1,1,0.1,11.8,a,100.0,3.58,0.38,0.617
-521,Dejan Kulusevski,Kulusevski,Spurs,MID,6.5,10,0.8,1.0,83,0,0,0,0,0.0,10.4,a,100.0,1.54,0.12,0.481
-522,Archie Gray,Gray,Spurs,MID,4.8,40,1.7,2.5,1064,1,0,3,0,0.2,36.8,a,,8.33,0.35,0.745
-523,Mikey Moore,Moore,Spurs,MID,5.0,3,0.0,1.5,89,0,0,0,0,0.0,7.5,u,0.0,0.6,0.0,0.313
-524,Callum Olusesi,Olusesi,Spurs,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.6,0.0,a,,0.0,0.0,0.18
-525,Mateus Fernandes,Fernandes,Spurs,MID,5.5,43,2.3,2.7,964,0,1,6,0,0.6,48.8,a,,7.82,0.42,0.758
-526,Dominic Solanke-Mitchell,Solanke,Spurs,FWD,5.8,40,1.5,2.4,1016,2,1,5,2,1.0,68.7,a,,6.9,0.26,0.683
-527,Richarlison de Andrade,Richarlison,Spurs,FWD,5.9,2,0.0,2.0,67,0,0,0,0,0.5,0.2,u,0.0,0.34,0.0,0.298
-528,Dane Scarlett,Scarlett,Spurs,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.6,0.0,u,0.0,0.0,0.0,0.18
-578,Mykhailo Mudryk,Mudryk,Spurs,MID,5.2,1,0.0,1.0,16,0,0,0,0,0.0,0.1,i,0.0,0.19,0.0,0.278
-601,Luca Williams-Barnett,Williams-Barnett,Spurs,MID,4.4,26,1.7,2.9,430,1,1,2,3,0.5,34.1,a,100.0,5.91,0.39,0.695
-671,Luca Gunter,Gunter,Spurs,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-689,Jacob Knightbridge,Knightbridge,Spurs,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-501,Kevin Danso,Danso,Sunderland,DEF,5.0,27,4.3,2.7,826,1,0,2,0,0.2,38.6,a,100.0,5.4,0.86,0.769
-529,Robin Roefs,Roefs,Sunderland,GKP,4.8,64,3.2,3.8,1530,0,0,6,9,2.1,35.2,a,,13.33,0.67,0.937
-530,Anthony Patterson,Patterson,Sunderland,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-531,Melker Ellborg,Ellborg,Sunderland,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.18
-532,Daniel Ballard,Ballard,Sunderland,DEF,4.7,15,0.2,2.5,458,0,0,1,0,0.7,16.3,a,100.0,3.19,0.04,0.492
-533,Nordi Mukiele,Mukiele,Sunderland,DEF,5.3,66,4.7,4.4,1310,1,1,5,3,1.7,74.4,a,100.0,12.45,0.89,0.946
-534,Trai Hume,Hume,Sunderland,DEF,4.2,67,5.8,4.2,1270,1,4,6,4,3.6,60.6,a,,15.95,1.38,0.988
-535,Omar Alderete,Alderete,Sunderland,DEF,4.7,1,0.0,0.2,209,0,0,0,0,0.1,4.5,d,75.0,0.21,0.0,0.282
-536,Reinildo Mandava,Reinildo,Sunderland,DEF,4.4,48,3.2,3.0,1422,0,0,6,0,0.2,43.8,a,100.0,10.91,0.73,0.908
-537,Jenson Seelt,Seelt,Sunderland,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-538,Leo Fuhr Hjelde,Hjelde,Sunderland,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-539,Luke O'Nien,O'Nien,Sunderland,DEF,3.9,59,5.0,4.9,997,1,2,5,2,3.4,43.3,a,,15.13,1.28,0.982
-540,Arthur Masuaku,Masuaku,Sunderland,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.18
-541,Thomas Meunier,Meunier,Sunderland,DEF,4.4,25,0.2,2.3,724,0,1,3,0,0.2,23.5,d,25.0,5.68,0.05,0.58
-542,Enzo Le Fée,E.Le Fée,Sunderland,MID,5.6,50,0.0,4.2,1021,3,1,4,5,1.5,65.6,d,50.0,8.93,0.0,0.567
-543,Habib Diarra,Diarra,Sunderland,MID,5.3,13,1.0,1.9,240,0,1,1,0,0.0,6.8,a,100.0,2.45,0.19,0.538
-544,Granit Xhaka,Xhaka,Sunderland,MID,5.2,33,0.0,3.3,813,0,1,2,5,1.5,48.9,i,0.0,6.35,0.0,0.497
-545,Noah Sadiki,Sadiki,Sunderland,MID,4.7,49,3.2,3.1,1312,1,0,6,3,0.2,51.3,a,100.0,10.43,0.68,0.898
-546,Simon Adingra,Adingra,Sunderland,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.18
-547,Romaine Mundle,Mundle,Sunderland,MID,4.8,1,0.0,1.0,1,0,0,0,0,0.0,2.5,i,0.0,0.21,0.0,0.282
-548,Chris Rigg,Rigg,Sunderland,MID,4.7,18,1.5,1.8,520,0,0,2,0,0.0,18.4,d,50.0,3.83,0.32,0.61
-549,Chemsdine Talbi,Talbi,Sunderland,MID,5.2,17,1.0,1.9,501,0,0,3,0,0.1,11.6,i,0.0,3.27,0.19,0.558
-550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,4.9,3,0.2,1.0,38,0,0,0,0,0.0,2.3,a,,0.61,0.04,0.407
-551,Nilson Angulo,N.Angulo,Sunderland,MID,4.9,40,2.8,2.5,847,2,1,3,3,0.1,39.0,s,0.0,8.16,0.57,0.807
-552,Brian Brobbey,Brobbey,Sunderland,FWD,5.6,33,0.2,3.7,664,3,1,3,3,3.0,41.5,i,0.0,5.89,0.04,0.575
-553,Wilson Isidor,Isidor,Sunderland,FWD,5.3,43,3.3,3.1,648,3,2,2,6,0.7,30.2,a,100.0,8.11,0.62,0.817
-612,Dayann Méthalie,Methalie,Sunderland,DEF,4.5,1,0.2,0.3,108,0,0,0,0,0.0,2.8,a,100.0,0.22,0.04,0.378
-613,Jules Ahoka,Ahoka,Sunderland,MID,4.4,31,3.2,3.4,741,0,0,4,0,0.4,26.9,a,,7.05,0.73,0.806
-646,Malick Fofana,Fofana,Sunderland,MID,5.3,7,0.2,1.0,195,0,0,0,0,0.0,10.9,a,,1.32,0.04,0.433
-651,Juan Angulo,J.Angulo,Sunderland,FWD,4.4,2,0.2,1.0,10,0,0,0,0,0.6,0.1,a,,0.45,0.05,0.408
-668,Tymur Tutierov,Tutierov,Sunderland,MID,4.6,11,1.5,2.2,224,0,1,1,0,0.0,7.0,a,,2.39,0.33,0.571
-673,Alan Browne,Browne,Sunderland,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.18
-675,Tom Proctor,Proctor,Sunderland,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-677,Jenson Jones,Jones,Sunderland,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
-685,Jack Whittaker,Whittaker,Sunderland,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.18
+1,David Raya Martín,Raya,Arsenal,GKP,6.2,76,2.2,4.2,1599,0,0,7,6,42.7,33.2,a,100.0,12.26,0.35,0.819
+2,Kepa Arrizabalaga Revuelta,Arrizabalaga,Arsenal,GKP,4.9,1,0.0,1.0,20,0,0,0,0,0.1,0.3,a,,0.2,0.0,0.276
+3,Illan Meslier,Meslier,Arsenal,GKP,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+4,Gabriel dos Santos Magalhães,Gabriel,Arsenal,DEF,8.4,89,3.5,4.9,1620,2,1,7,7,31.4,74.8,a,,10.6,0.42,0.806
+5,Jurriën Timber,J.Timber,Arsenal,DEF,6.5,27,1.0,2.1,773,1,0,2,0,1.5,37.5,a,100.0,4.15,0.15,0.561
+6,William Saliba,Saliba,Arsenal,DEF,6.0,11,1.8,2.8,360,0,0,0,0,2.2,8.1,a,100.0,1.83,0.3,0.529
+7,Myles Lewis-Skelly,Lewis-Skelly,Arsenal,MID,5.2,18,0.5,1.5,501,0,0,3,0,0.4,16.1,a,,3.46,0.1,0.526
+8,Riccardo Calafiori,Calafiori,Arsenal,DEF,5.4,65,1.2,4.3,1088,1,3,6,3,33.1,52.1,a,100.0,12.04,0.22,0.781
+9,Piero Hincapié,Hincapie,Arsenal,DEF,5.2,26,3.3,2.2,464,2,0,0,0,1.0,24.5,a,100.0,5.0,0.63,0.711
+10,Benjamin White,White,Arsenal,DEF,5.2,60,3.0,5.5,811,0,5,5,7,4.0,47.6,a,100.0,11.54,0.58,0.868
+11,Cristhian Mosquera,Mosquera,Arsenal,DEF,5.0,12,0.0,6.0,168,0,0,2,0,1.0,2.7,a,100.0,2.4,0.0,0.375
+12,Bukayo Saka,Saka,Arsenal,MID,9.4,37,0.0,5.3,596,3,0,4,4,4.4,63.0,i,0.0,3.94,0.0,0.42
+13,Declan Rice,Rice,Arsenal,MID,7.4,71,3.0,4.2,1384,0,6,7,9,11.1,82.3,a,100.0,9.59,0.41,0.778
+14,Eberechi Eze,Eze,Arsenal,MID,6.2,37,2.3,2.5,560,2,1,1,4,1.0,34.2,a,,5.97,0.37,0.671
+15,Martin Ødegaard,Ødegaard,Arsenal,MID,6.9,87,5.2,4.8,1473,5,2,7,15,22.4,127.8,a,,12.61,0.75,0.919
+16,Noni Madueke,Madueke,Arsenal,MID,6.2,49,2.8,3.3,998,2,2,4,6,0.7,82.4,a,100.0,7.9,0.45,0.746
+17,Mikel Merino Zazón,Merino,Arsenal,MID,5.6,22,1.2,1.4,463,0,1,2,0,0.3,26.7,a,,3.93,0.21,0.571
+18,Gabriel Martinelli Silva,Martinelli,Arsenal,MID,6.3,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+19,Martín Zubimendi Ibáñez,Zubimendi,Arsenal,MID,5.2,9,0.3,1.0,113,0,0,0,0,0.4,5.3,a,100.0,1.73,0.06,0.46
+20,Max Dowman,Dowman,Arsenal,MID,5.2,6,0.5,0.9,136,0,0,0,0,0.1,7.2,a,100.0,1.15,0.1,0.455
+22,Ethan Nwaneri,Nwaneri,Arsenal,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+23,Fábio Ferreira Vieira,Fábio Vieira,Arsenal,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+24,Reiss Nelson,Nelson,Arsenal,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+25,Viktor Gyökeres,Gyökeres,Arsenal,FWD,6.9,18,1.0,1.3,351,0,1,2,0,2.7,33.6,a,,2.61,0.14,0.514
+26,Kai Havertz,Havertz,Arsenal,FWD,7.6,79,5.2,4.4,1308,7,2,6,12,8.9,87.1,a,100.0,10.39,0.68,0.865
+27,Gabriel Fernando de Jesus,G.Jesus,Arsenal,FWD,5.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+31,Ezri Konsa Ngoyo,Konsa,Arsenal,DEF,4.5,64,0.8,4.6,1092,1,0,5,7,14.4,37.8,a,100.0,14.22,0.18,0.802
+452,Bruno Guimarães Rodriguez Moura,Bruno G.,Arsenal,MID,6.7,52,3.2,3.5,946,3,0,4,6,1.7,48.9,a,100.0,7.76,0.48,0.746
+557,Christos Tzolis,Tzolis,Arsenal,MID,6.0,53,4.8,3.8,924,2,4,5,5,4.0,62.7,a,100.0,8.83,0.8,0.847
+29,Marco Bizot,M.Bizot,Aston Villa,GKP,4.4,1,0.0,1.0,90,0,0,0,0,0.1,2.8,a,100.0,0.23,0.0,0.287
+30,Lucas Digne,Digne,Aston Villa,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+32,Matty Cash,Cash,Aston Villa,DEF,4.3,35,2.8,2.3,1078,0,1,4,0,2.9,33.0,a,100.0,8.14,0.65,0.797
+33,Tyrone Mings,Mings,Aston Villa,DEF,4.4,27,1.5,2.7,656,0,0,4,1,0.3,18.4,s,0.0,6.14,0.34,0.669
+34,Pau Torres,Pau,Aston Villa,DEF,4.4,38,2.8,2.7,1025,1,1,2,1,0.4,30.1,a,100.0,8.64,0.64,0.809
+35,Lamare Bogarde,Bogarde,Aston Villa,MID,4.8,1,0.0,1.0,16,0,0,0,0,0.0,0.3,a,,0.21,0.0,0.279
+36,Ian Maatsen,Maatsen,Aston Villa,DEF,4.4,44,4.2,2.9,1315,0,0,5,1,0.7,56.7,a,100.0,10.0,0.95,0.889
+37,Victor Lindelöf,Lindelöf,Aston Villa,DEF,4.5,32,0.5,2.3,1226,0,0,2,1,0.4,40.9,d,50.0,7.11,0.11,0.634
+38,Andrés García,A.García,Aston Villa,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.8,0.0,u,0.0,0.0,0.0,0.178
+39,Kosta Nedeljkovic,Nedeljkovic,Aston Villa,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+41,Emiliano Buendía Stati,Buendía,Aston Villa,MID,5.6,47,2.8,2.9,897,1,4,3,3,0.7,63.6,a,,8.39,0.5,0.769
+44,Leon Bailey,Bailey,Aston Villa,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+45,John McGinn,McGinn,Aston Villa,MID,5.3,75,4.8,4.2,1421,3,6,5,7,3.0,102.1,a,,14.15,0.91,0.957
+46,Ross Barkley,Barkley,Aston Villa,MID,4.8,22,0.8,1.4,526,0,0,2,0,0.2,30.5,a,100.0,4.58,0.17,0.582
+47,Boubacar Kamara,Kamara,Aston Villa,MID,4.9,55,2.5,3.2,1456,0,1,7,0,0.3,41.8,a,100.0,11.22,0.51,0.841
+48,Amadou Onana,Onana,Aston Villa,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+49,Samuel Iling-Junior,Iling Jr,Aston Villa,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+50,Bradley Burrowes,Burrowes,Aston Villa,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.4,0.0,a,,0.0,0.0,0.178
+51,George Hemmings,George Hemmings,Aston Villa,MID,4.2,11,0.2,1.6,317,0,0,1,0,0.7,9.2,a,100.0,2.62,0.05,0.483
+52,Alysson Edward Franco da Rocha dos Santos,Alysson,Aston Villa,MID,5.1,74,6.0,4.6,692,8,2,2,9,4.2,72.3,a,100.0,14.51,1.18,0.971
+53,Johan Manzambi,Manzambi,Aston Villa,MID,6.4,87,6.2,5.8,1041,3,9,4,14,12.5,97.6,a,100.0,13.59,0.97,0.955
+54,Joao Gomes,Gomes,Aston Villa,MID,5.5,38,2.3,3.2,748,2,2,2,6,0.1,31.9,a,100.0,6.91,0.42,0.707
+55,Ollie Watkins,Watkins,Aston Villa,FWD,7.8,0,0.0,0.0,0,0,0,0,0,2.1,0.0,u,0.0,0.0,0.0,0.178
+56,Tammy Abraham,Abraham,Aston Villa,FWD,5.5,4,0.0,1.0,71,0,0,0,0,0.2,1.1,a,100.0,0.73,0.0,0.319
+160,Alejandro Garnacho Ferreyra,Garnacho,Aston Villa,MID,5.6,4,0.0,1.0,34,0,0,0,0,0.2,2.9,a,100.0,0.71,0.0,0.318
+166,Nicolas Jackson,N.Jackson,Aston Villa,FWD,7.0,94,6.0,5.5,1341,10,2,6,18,29.7,113.5,a,,13.43,0.86,0.944
+582,Brian Madjo,Madjo,Aston Villa,FWD,5.3,17,2.3,2.1,104,2,0,0,2,0.2,17.8,a,100.0,3.21,0.43,0.605
+596,Matteo Ruggeri,Ruggeri,Aston Villa,DEF,4.3,7,0.2,1.2,168,0,0,0,0,0.0,6.3,a,100.0,1.63,0.05,0.445
+597,Zion Suzuki,Suzuki,Aston Villa,GKP,5.1,64,4.2,3.8,1530,0,0,6,7,3.7,40.5,a,,12.55,0.82,0.928
+606,Triston Rowe,Rowe,Aston Villa,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+607,Luka Lynch,Lynch,Aston Villa,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+611,Aaron Wan-Bissaka,Wan-Bissaka,Aston Villa,DEF,4.5,23,0.3,2.6,389,0,0,2,2,0.2,16.2,a,100.0,5.11,0.07,0.568
+618,Leon Goretzka,Goretzka,Aston Villa,MID,5.9,17,0.5,1.9,304,1,0,1,0,0.0,15.9,i,0.0,2.88,0.08,0.505
+630,Taylor Harwood-Bellis,Harwood-Bellis,Aston Villa,DEF,4.5,27,3.2,3.0,742,0,0,4,1,0.1,23.9,a,,6.0,0.71,0.752
+631,Ibrahim Mbaye,Mbaye,Aston Villa,MID,6.0,30,3.0,2.0,421,1,2,1,1,0.1,39.4,a,,5.0,0.5,0.677
+667,James Wright,Wright,Aston Villa,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.3,0.0,a,,0.0,0.0,0.178
+672,Modou Kéba Cissé,Cissé,Aston Villa,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+57,Đorđe Petrović,Petrović,Bournemouth,GKP,4.5,58,3.3,3.2,1620,0,0,6,0,3.9,27.9,a,,12.89,0.73,0.917
+58,Fraser Forster,Forster,Bournemouth,GKP,3.9,0,0.0,0.0,0,0,0,0,0,2.8,0.0,a,,0.0,0.0,0.178
+59,Will Dennis,Dennis,Bournemouth,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+60,James Hill,Hill,Bournemouth,DEF,6.0,86,4.3,4.8,1574,1,2,5,7,12.9,71.8,d,75.0,14.33,0.72,0.932
+61,Adrien Truffert,Truffert,Bournemouth,DEF,5.4,49,1.5,2.9,1513,0,1,5,3,2.6,61.7,a,100.0,9.07,0.28,0.734
+62,Bafodé Diakité,Diakité,Bournemouth,DEF,4.9,8,0.3,1.0,102,0,0,0,0,0.1,2.5,a,,1.63,0.06,0.454
+63,Veljko Milosavljevic,Milosavljević,Bournemouth,DEF,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
+64,Adam Smith,Smith,Bournemouth,DEF,4.5,47,2.7,2.8,1382,0,0,6,0,0.3,33.4,a,,10.44,0.6,0.852
+65,Julián Araujo Zúñiga,J.Araujo,Bournemouth,DEF,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
+66,Julio Soler Barreto,Soler,Bournemouth,DEF,4.0,10,1.5,3.3,105,0,0,1,2,0.2,1.1,a,100.0,2.5,0.38,0.576
+67,Rayan Vitor Simplício Rocha,Rayan,Bournemouth,MID,6.3,48,2.2,2.7,1436,1,0,6,0,1.6,77.1,a,,7.62,0.35,0.711
+68,Marcus Tavernier,Tavernier,Bournemouth,MID,6.6,87,1.8,4.8,1391,6,1,5,17,26.0,128.6,a,,13.18,0.27,0.811
+69,Alex Scott,Scott,Bournemouth,MID,5.9,44,1.7,3.4,880,1,3,2,5,2.0,58.2,a,100.0,7.46,0.29,0.691
+70,Justin Kluivert,Kluivert,Bournemouth,MID,5.9,68,4.2,4.5,1010,4,4,7,5,1.2,89.6,a,100.0,11.53,0.71,0.89
+71,Lewis Cook,Cook,Bournemouth,MID,4.8,24,0.7,1.7,548,0,1,5,0,0.1,15.3,a,,5.0,0.15,0.585
+72,Ben Gannon-Doak,Gannon-Doak,Bournemouth,MID,4.7,10,0.3,1.0,105,0,0,0,0,0.0,10.1,a,100.0,2.13,0.06,0.475
+73,Tyler Adams,Adams,Bournemouth,MID,5.0,56,4.3,3.1,1397,0,0,6,2,0.3,34.8,a,100.0,11.2,0.86,0.906
+74,David Brooks,Brooks,Bournemouth,MID,4.9,15,1.7,1.4,199,1,0,0,0,0.0,11.8,a,100.0,3.06,0.35,0.58
+75,Ryan Christie,Christie,Bournemouth,MID,5.0,31,0.8,1.9,684,0,1,5,1,0.0,31.4,s,0.0,6.2,0.16,0.626
+76,Alex Tóth,Tóth.A,Bournemouth,MID,4.8,2,0.0,1.0,17,0,0,0,0,0.0,0.3,i,0.0,0.42,0.0,0.301
+77,Amine Adli,Adli,Bournemouth,MID,4.8,19,1.3,2.1,212,1,0,2,2,0.0,29.3,a,100.0,3.96,0.27,0.589
+78,Junior Kroupi,Kroupi.Jr,Bournemouth,MID,7.3,18,1.8,1.6,390,0,1,2,0,0.6,20.8,a,100.0,2.47,0.25,0.54
+79,Francisco Evanilson de Lima Barbosa,Evanilson,Bournemouth,FWD,6.5,85,1.8,4.7,1417,6,5,9,12,19.2,109.3,a,,13.08,0.28,0.812
+80,Enes Ünal,Enes Ünal,Bournemouth,FWD,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+81,Álvaro Rodríguez,Rodríguez,Bournemouth,FWD,6.0,13,1.0,1.3,91,0,1,0,0,0.2,7.2,a,100.0,2.17,0.17,0.512
+566,António João Pereira de Albuquerque Tavares da Silva,Silva,Bournemouth,DEF,5.3,85,5.5,4.7,1620,1,0,6,7,8.0,81.1,a,,16.04,1.04,0.978
+573,Juanlu Sánchez,Sanchez,Bournemouth,DEF,4.3,1,0.0,1.0,18,0,0,0,0,0.1,0.5,i,0.0,0.23,0.0,0.287
+608,Daniel Jebbison,Jebbison,Bournemouth,FWD,4.9,3,0.0,1.0,31,0,0,0,0,0.1,2.6,a,,0.61,0.0,0.311
+615,Michele Di Gregorio,Di Gregorio,Bournemouth,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+82,Caoimhín Kelleher,Kelleher,Brentford,GKP,5.0,66,3.0,3.9,1470,0,0,6,5,5.9,42.4,a,100.0,13.2,0.6,0.9
+83,Hákon Rafn Valdimarsson,Valdimarsson,Brentford,GKP,4.4,0,0.0,0.0,57,0,0,0,0,0.2,3.1,a,,0.0,0.0,0.178
+84,Nathan Collins,Collins,Brentford,DEF,5.4,11,0.0,2.8,241,0,0,1,0,0.6,12.8,i,0.0,2.04,0.0,0.36
+85,Sepp van den Berg,Van den Berg,Brentford,DEF,4.9,53,4.3,4.4,1038,0,0,5,5,1.0,33.0,a,100.0,10.82,0.88,0.903
+86,Keane Lewis-Potter,Lewis-Potter,Brentford,MID,5.7,78,3.3,4.3,1369,5,1,7,9,4.9,96.4,a,,13.68,0.58,0.901
+87,Kristoffer Ajer,Ajer,Brentford,DEF,4.8,77,2.5,4.5,1530,2,0,6,2,8.5,64.6,a,100.0,16.04,0.52,0.903
+88,Michael Kayode,Kayode,Brentford,DEF,4.6,66,2.8,3.7,1461,1,1,7,1,8.0,53.9,a,,14.35,0.61,0.915
+89,Rico Henry,Henry,Brentford,DEF,4.3,1,0.0,1.0,2,0,0,0,0,0.1,0.0,i,0.0,0.23,0.0,0.287
+90,Aaron Hickey,Hickey,Brentford,DEF,4.4,9,0.0,0.9,350,0,0,0,0,0.0,9.8,i,0.0,2.05,0.0,0.362
+92,Kim Ji-soo,Ji-soo,Brentford,DEF,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+93,Jannik Schuster,Schuster,Brentford,DEF,4.3,22,0.0,5.5,298,0,1,1,3,0.2,13.6,i,0.0,5.12,0.0,0.454
+94,Kevin Schade,Schade,Brentford,MID,5.7,63,1.7,3.5,1128,4,3,3,6,5.8,58.9,a,100.0,11.05,0.3,0.782
+95,Dango Ouattara,O.Dango,Brentford,MID,6.4,70,4.5,3.9,968,3,5,5,8,6.2,73.1,a,,10.94,0.7,0.878
+96,Mikkel Damsgaard,Damsgaard,Brentford,MID,5.2,40,2.5,2.5,958,0,1,6,3,0.4,64.4,a,100.0,7.69,0.48,0.745
+97,Mathias Jensen,Jensen,Brentford,MID,5.4,24,0.8,1.8,445,0,2,2,0,0.1,25.3,i,0.0,4.44,0.15,0.572
+98,Vitaly Janelt,Janelt,Brentford,MID,5.0,66,2.7,3.9,1510,3,0,7,5,1.3,66.0,a,100.0,13.2,0.54,0.884
+99,Antoni Milambo,Milambo,Brentford,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
+100,Fábio Freitas Gouveia Carvalho,Carvalho,Brentford,MID,5.0,23,1.8,3.3,30,3,1,0,0,0.0,18.6,a,100.0,4.6,0.36,0.632
+102,Yehor Yarmoliuk,Yarmoliuk,Brentford,MID,4.6,28,1.5,1.9,711,1,2,2,1,0.3,31.3,a,100.0,6.09,0.33,0.665
+103,Josh Dasilva,Dasilva,Brentford,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
+105,Jaidon Anthony,Anthony,Brentford,MID,5.9,67,4.5,3.9,1123,3,4,6,6,0.7,84.9,a,,11.36,0.76,0.899
+106,Igor Thiago Nascimento Rodrigues,Thiago,Brentford,FWD,8.0,63,5.5,4.2,1264,4,6,5,9,13.1,71.8,a,100.0,7.88,0.69,0.799
+107,Kaye Furo,Furo,Brentford,FWD,4.4,0,0.0,0.0,0,0,0,0,0,0.4,0.0,a,100.0,0.0,0.0,0.178
+108,Callum Wilson,Wilson,Brentford,FWD,5.3,20,0.0,2.2,199,2,0,1,3,0.2,23.6,i,0.0,3.77,0.0,0.411
+565,Mamadou Sangaré,M.Sangaré,Brentford,MID,5.2,49,2.2,2.7,1033,0,2,4,3,4.3,41.8,a,,9.42,0.42,0.778
+620,El Hadji Malick Diouf,Diouf,Brentford,DEF,4.4,14,1.0,1.0,306,0,0,0,0,0.1,13.7,a,,3.18,0.23,0.55
+657,Gustavo Nunes Fernandes Gomes,Nunes,Brentford,MID,4.5,1,0.2,1.0,1,0,0,0,0,0.0,2.1,a,,0.22,0.04,0.373
+660,Benjamin Fredrick,Fredrick,Brentford,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+661,Ellery Balcombe,Balcombe,Brentford,GKP,4.0,6,1.0,6.0,90,0,0,1,0,0.2,0.7,a,,1.5,0.25,0.503
+109,Bart Verbruggen,Verbruggen,Brighton,GKP,5.0,99,6.3,5.5,1620,0,0,11,12,29.4,42.5,a,,19.8,1.26,0.996
+111,Jason Steele,Steele,Brighton,GKP,3.8,0,0.0,0.0,0,0,0,0,0,2.9,0.0,a,,0.0,0.0,0.178
+113,Ferdi Kadıoğlu,F.Kadıoğlu,Brighton,DEF,4.3,64,5.5,4.3,1081,0,0,8,3,1.5,48.3,a,100.0,14.88,1.28,0.977
+114,Olivier Boscagli,Boscagli,Brighton,DEF,4.5,71,3.3,4.7,1125,0,3,10,2,0.7,61.0,a,100.0,15.78,0.73,0.943
+115,Maxim De Cuyper,De Cuyper,Brighton,DEF,5.9,117,6.5,6.5,1461,2,7,11,12,56.9,120.7,a,,19.83,1.1,0.995
+116,Lewis Dunk,Dunk,Brighton,DEF,4.4,42,0.0,4.2,839,1,0,5,1,0.8,30.9,i,0.0,9.55,0.0,0.574
+117,Diego Coppola,Coppola,Brighton,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+118,Igor Julio dos Santos de Paulo,Igor,Brighton,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+119,João Pedro Loureiro da Costa,Costinha,Brighton,DEF,4.5,33,2.7,2.1,667,0,0,4,0,0.1,23.5,a,100.0,7.33,0.6,0.772
+120,Michael Svoboda,Svoboda,Brighton,DEF,5.0,5,0.2,1.2,96,0,0,0,0,0.1,2.6,a,,1.0,0.04,0.417
+121,Mitoma Kaoru,Mitoma,Brighton,MID,5.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+122,Yankuba Minteh,Minteh,Brighton,MID,5.8,12,1.5,1.7,108,1,0,0,0,0.1,12.3,a,100.0,2.07,0.26,0.527
+123,Jack Hinshelwood,Hinshelwood,Brighton,MID,5.8,52,4.3,4.3,571,5,0,4,6,0.9,55.9,a,100.0,8.97,0.74,0.841
+124,Pascal Groß,Groß,Brighton,MID,6.4,108,5.3,6.0,1600,6,7,11,14,49.6,156.2,a,,16.88,0.83,0.969
+125,Georginio Rutter,Georginio,Brighton,FWD,5.1,24,1.0,1.7,450,0,2,3,0,0.3,36.5,a,100.0,4.71,0.2,0.593
+126,Matt O'Riley,O'Riley,Brighton,MID,5.4,2,0.0,1.0,10,0,0,0,0,0.1,3.8,a,100.0,0.37,0.0,0.298
+127,Diego Gómez Amarilla,Gomez,Brighton,MID,5.1,94,6.3,5.2,1490,4,5,12,5,7.5,130.6,a,,18.43,1.24,0.992
+128,Facundo Buonanotte,Buonanotte,Brighton,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+129,Yasin Ayari,Ayari,Brighton,MID,5.2,64,2.2,3.8,1072,4,1,9,4,1.3,66.6,a,100.0,12.31,0.42,0.837
+130,Mats Wieffer,Wieffer,Brighton,DEF,4.8,12,0.5,1.5,380,0,0,1,1,0.1,13.5,a,100.0,2.5,0.1,0.502
+132,Harry Howell,Howell,Brighton,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+133,Tom Watson,Watson,Brighton,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+134,Nehemiah Oriola,Oriola,Brighton,MID,4.2,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.178
+135,Zadok Yohanna,Yohanna,Brighton,MID,4.7,1,0.0,1.0,12,0,0,0,0,0.0,0.2,i,0.0,0.21,0.0,0.279
+137,Stefanos Tzimas,Tzimas,Brighton,FWD,5.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,d,50.0,0.0,0.0,0.178
+138,Charalampos Kostoulas,Kostoulas,Brighton,FWD,5.4,80,5.3,4.4,1145,6,5,8,13,5.6,94.4,a,,14.81,0.98,0.968
+139,Evan Ferguson,Ferguson,Brighton,FWD,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+328,Pascal Struijk,Struijk,Brighton,DEF,4.9,34,4.8,3.1,740,0,0,5,0,0.2,22.2,a,100.0,6.94,0.98,0.811
+504,Luka Vušković,Vuskovic,Brighton,DEF,5.7,107,6.0,5.9,1560,1,2,11,8,15.6,62.8,a,100.0,18.77,1.05,0.991
+594,Promise David,David,Brighton,FWD,5.9,1,0.0,0.5,23,0,0,0,0,0.2,0.4,a,,0.17,0.0,0.273
+600,Ibrahim Osman,Osman,Brighton,MID,4.9,6,0.2,1.0,56,0,0,0,0,0.0,5.1,a,,1.22,0.04,0.425
+605,Malick Yalcouyé,Yalcouyé,Brighton,MID,4.2,25,0.0,2.5,322,2,0,1,1,1.2,34.1,i,0.0,5.95,0.0,0.474
+614,Jaouen Hadjam,Hadjam,Brighton,DEF,4.5,16,1.2,2.0,205,1,0,0,0,0.0,10.5,a,100.0,3.56,0.27,0.573
+624,Amario Cozier-Duberry,Cozier-Duberry,Brighton,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+639,José María Andrés Baixauli,Andrés,Brighton,MID,5.5,40,2.8,2.9,1070,1,2,8,0,0.1,42.2,a,100.0,7.27,0.51,0.746
+652,Femi Azeez,Azeez,Brighton,MID,5.5,1,0.2,1.0,11,0,0,0,0,0.0,0.0,a,100.0,0.18,0.04,0.364
+658,Younes Ibrahim,Ibrahim,Brighton,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+28,Emiliano Martínez Romero,Martinez,Chelsea,GKP,4.9,42,3.2,3.0,1244,0,0,3,1,3.3,38.1,a,100.0,8.57,0.65,0.809
+40,Morgan Rogers,Rogers,Chelsea,MID,8.1,98,6.5,5.4,1600,7,5,4,9,44.1,134.2,a,,12.1,0.8,0.921
+101,Jordan Henderson,Henderson,Chelsea,MID,4.9,35,0.8,3.2,779,2,1,1,3,0.7,41.4,a,100.0,7.14,0.16,0.65
+136,Danny Welbeck,Welbeck,Chelsea,FWD,5.7,18,1.2,1.2,424,0,0,1,0,0.7,25.9,d,75.0,3.16,0.21,0.544
+140,Robert Lynch Sánchez,Sánchez,Chelsea,GKP,4.9,2,0.0,2.0,90,0,0,0,0,0.5,2.1,u,0.0,0.41,0.0,0.3
+141,Filip Jörgensen,Jörgensen,Chelsea,GKP,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+142,Reece James,James,Chelsea,DEF,5.2,3,0.0,0.8,292,0,0,0,0,2.8,14.8,i,0.0,0.58,0.0,0.309
+143,Trevoh Chalobah,Chalobah,Chelsea,DEF,5.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+144,Malo Gusto,Gusto,Chelsea,DEF,4.7,33,4.2,2.4,619,0,2,2,3,0.9,28.8,a,100.0,7.02,0.89,0.809
+145,Wesley Fofana,Fofana,Chelsea,DEF,5.0,22,0.2,2.4,652,0,1,1,2,0.2,23.1,a,100.0,4.4,0.04,0.522
+146,Benoît Badiashile Mukinayi,B.Badiashile,Chelsea,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+148,Jorrel Hato,Hato,Chelsea,DEF,4.4,25,0.0,4.2,412,0,3,2,2,0.4,17.8,i,0.0,5.68,0.0,0.464
+149,Levi Samuels Colwill,Colwill,Chelsea,DEF,4.8,44,3.8,2.8,1320,2,0,4,0,0.8,43.8,a,100.0,9.17,0.79,0.856
+150,Mamadou Sarr,M.Sarr,Chelsea,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+151,Josh Acheampong,Acheampong,Chelsea,DEF,4.5,43,2.8,2.7,1144,0,1,3,3,0.7,37.6,a,100.0,9.56,0.62,0.835
+152,Marco Palestra,Palestra,Chelsea,DEF,5.2,18,1.2,2.2,330,0,0,2,0,0.5,9.7,i,0.0,3.46,0.23,0.561
+154,Cole Palmer,Palmer,Chelsea,MID,9.5,75,4.0,4.2,1517,4,6,4,4,16.6,124.0,a,100.0,7.89,0.42,0.734
+156,Pedro Lomba Neto,Neto,Chelsea,MID,6.6,78,4.5,4.3,1379,3,6,4,9,5.8,114.6,a,,11.82,0.68,0.892
+157,Estêvão Almeida de Oliveira Gonçalves,Estêvão,Chelsea,MID,6.3,32,3.3,2.5,380,2,0,1,5,0.9,50.3,a,,5.08,0.52,0.688
+158,Jamie Bynoe-Gittens,Gittens,Chelsea,MID,5.8,1,0.2,1.0,6,0,0,0,0,0.0,0.0,a,100.0,0.17,0.03,0.356
+159,Moisés Caicedo Corozo,Caicedo,Chelsea,MID,5.3,61,7.0,4.4,1053,3,1,5,6,1.5,44.0,a,100.0,11.51,1.32,0.931
+161,Roméo Lavia,Lavia,Chelsea,MID,5.0,45,2.8,2.8,1058,1,2,3,0,0.2,42.2,a,,9.0,0.56,0.806
+163,Dário Luís Essugo,D.Essugo,Chelsea,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+164,Geovany Quenda,Quenda,Chelsea,MID,5.2,12,0.3,1.2,144,0,0,1,0,0.0,6.8,a,100.0,2.31,0.06,0.48
+165,João Pedro Junqueira de Jesus,João Pedro,Chelsea,FWD,7.8,70,3.8,7.8,624,9,3,2,12,37.1,72.3,a,100.0,8.97,0.49,0.784
+168,Marc Guiu Paz,Marc Guiu,Chelsea,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+169,Shumaira Mheuka,Mheuka,Chelsea,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.4,0.0,a,,0.0,0.0,0.178
+170,Emmanuel Emegha,Emegha,Chelsea,FWD,4.9,28,1.2,4.7,255,4,0,0,5,0.4,32.9,i,0.0,5.71,0.24,0.626
+200,Maxence Lacroix,Lacroix,Chelsea,DEF,5.8,33,1.5,3.3,814,0,1,2,0,3.8,22.8,a,100.0,5.69,0.26,0.63
+560,Mike Penders,Penders,Chelsea,GKP,4.4,9,0.0,2.2,285,0,0,1,0,0.2,4.9,a,,2.05,0.0,0.362
+561,Aaron Anselmino,Anselmino,Chelsea,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+568,Valentín Barco,Barco,Chelsea,MID,5.3,10,1.0,1.2,142,0,1,0,0,0.1,11.0,a,,1.89,0.19,0.506
+583,Pep Chavarría,Chavarria,Chelsea,DEF,4.9,31,2.7,1.9,1076,0,1,2,0,0.3,33.4,a,100.0,6.33,0.55,0.733
+662,Mahdi Nicoll-Jazuli,Nicoll-Jazuli,Chelsea,MID,4.5,1,0.0,1.0,3,0,0,0,0,0.0,0.6,a,,0.22,0.0,0.283
+669,Teddy Sharman-Lowe,Sharman-Lowe,Chelsea,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+670,Olutayo Subuloye,Subuloye,Chelsea,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+690,Reggie Watson,Watson,Chelsea,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+693,Chizaram Ezenwata,Ezenwata,Chelsea,FWD,4.5,2,2.0,2.0,79,0,0,1,0,0.0,0.0,a,,0.44,0.44,0.516
+91,Ethan Pinnock,Pinnock,Coventry City,DEF,4.5,45,2.2,2.6,1452,0,0,2,0,0.1,48.6,a,,10.0,0.49,0.808
+104,Frank Onyeka,Onyeka,Coventry City,MID,4.7,16,0.2,1.3,583,0,0,1,0,0.1,12.1,s,0.0,3.4,0.04,0.492
+110,Carl Rushworth,Rushworth,Coventry City,GKP,4.4,45,2.5,2.5,1620,0,1,2,2,0.8,40.7,a,,10.23,0.57,0.838
+171,Oliver Dovin,Dovin,Coventry City,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.6,0.0,u,0.0,0.0,0.0,0.178
+172,Ben Wilson,Wilson,Coventry City,GKP,4.3,0,0.0,0.0,0,0,0,0,0,0.3,0.0,a,,0.0,0.0,0.178
+173,Bobby Thomas,Thomas,Coventry City,DEF,3.9,54,3.0,3.4,1396,0,0,3,3,5.8,51.8,a,100.0,13.85,0.77,0.938
+174,Liam Kitching,Kitching,Coventry City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.2,0.0,u,0.0,0.0,0.0,0.178
+175,Milan van Ewijk,van Ewijk,Coventry City,DEF,3.8,40,3.0,2.4,1502,0,2,1,0,6.0,46.2,a,100.0,10.53,0.79,0.888
+176,Jay Dasilva,Dasilva,Coventry City,DEF,4.0,33,0.5,2.4,1109,1,1,1,3,1.0,43.7,a,,8.25,0.12,0.663
+177,Kaine Kesler-Hayden,Kesler-Hayden,Coventry City,DEF,3.9,1,0.0,1.0,3,0,0,0,0,0.0,0.3,a,100.0,0.26,0.0,0.293
+178,Jake Bidwell,Bidwell,Coventry City,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+179,Joel Latibeaudiere,Latibeaudiere,Coventry City,DEF,3.9,1,0.0,1.0,1,0,0,0,0,0.0,0.7,a,,0.26,0.0,0.293
+180,Luke Woolfenden,Woolfenden,Coventry City,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,i,0.0,0.0,0.0,0.178
+181,Miguel Brau,Brau,Coventry City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+182,Aurèle Amenda,Amenda,Coventry City,DEF,3.8,7,0.5,1.2,497,0,0,0,0,0.4,12.8,a,100.0,1.84,0.13,0.484
+183,Jack Rudoni,Rudoni,Coventry City,MID,5.0,82,5.2,4.8,1295,5,3,3,9,3.2,113.5,a,100.0,16.4,1.04,0.98
+184,Matt Grimes,Grimes,Coventry City,MID,4.7,28,1.2,1.9,1038,0,0,2,0,0.1,25.6,a,,5.96,0.26,0.64
+185,Tatsuhiro Sakamoto,Sakamoto,Coventry City,MID,4.8,42,3.2,3.0,1009,3,0,1,2,0.1,47.0,a,,8.75,0.67,0.819
+186,Ephron Mason-Clark,Mason-Clark,Coventry City,MID,5.2,20,1.7,1.7,416,1,0,1,0,0.1,23.9,a,100.0,3.85,0.33,0.599
+187,Josh Eccles,Eccles,Coventry City,MID,4.7,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+188,Victor Torp,Torp,Coventry City,MID,5.2,36,3.5,2.6,710,0,1,1,3,0.1,42.3,a,,6.92,0.67,0.771
+189,George Shepherd,Shepherd,Coventry City,MID,4.2,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.178
+190,Loum Tchaouna,Tchaouna,Coventry City,MID,5.2,6,0.0,1.2,215,0,0,0,0,0.1,12.6,a,,1.15,0.0,0.333
+191,Raphael Borges Rodrigues,Borges Rodrigues,Coventry City,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+192,Kai Andrews,Andrews,Coventry City,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+193,Haji Wright,Wright,Coventry City,FWD,5.3,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+194,Brandon Thomas-Asante,Thomas-Asante,Coventry City,FWD,5.0,53,4.2,2.9,984,2,4,3,3,1.0,55.2,a,,10.6,0.84,0.896
+195,Ellis Simms,Simms,Coventry City,FWD,4.7,12,0.2,2.0,167,1,0,0,1,0.5,12.2,a,,2.55,0.04,0.471
+196,Jahnoah Markelo,Markelo,Coventry City,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+197,Norman Bassette,Bassette,Coventry City,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+492,Taiwo Awoniyi,Awoniyi,Coventry City,FWD,5.3,21,0.0,2.3,487,2,0,0,3,0.2,29.9,i,0.0,3.96,0.0,0.421
+575,Caleb Yirenkyi,Yirenkyi,Coventry City,MID,4.6,20,0.2,1.5,725,0,0,3,0,0.1,13.7,a,100.0,4.35,0.04,0.519
+584,Gustavo Hamer,Hamer,Coventry City,MID,5.2,22,2.2,1.6,459,0,1,0,0,0.1,22.1,a,,4.23,0.42,0.633
+599,Sidiki Cherif,Cherif,Coventry City,FWD,5.0,26,0.8,2.0,471,1,1,1,3,0.3,12.5,a,,5.2,0.16,0.594
+623,Dan Bentley,Bentley,Coventry City,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.8,0.0,a,,0.0,0.0,0.178
+655,Yann Gboho,Gboho,Coventry City,MID,5.5,23,1.7,2.3,525,1,0,1,1,0.0,29.8,a,,4.18,0.31,0.604
+656,Stephen Mfuni,Mfuni,Coventry City,DEF,4.0,39,2.3,3.0,1027,1,0,2,1,0.2,52.3,a,,9.75,0.57,0.826
+42,Evann Guessand,Guessand,Crystal Palace,MID,5.3,10,0.5,1.4,176,0,0,0,0,0.0,6.5,a,100.0,1.89,0.09,0.476
+153,Axel Disasi,Disasi,Crystal Palace,DEF,4.4,35,3.8,2.7,1039,1,1,0,0,0.1,41.2,a,100.0,7.95,0.86,0.828
+198,Dean Henderson,Henderson,Crystal Palace,GKP,4.9,29,2.7,2.2,1170,0,0,0,0,1.0,44.4,a,100.0,5.92,0.55,0.714
+199,Walter Benítez,Benitez,Crystal Palace,GKP,4.4,13,0.0,2.6,450,0,0,1,0,0.1,10.7,a,,2.95,0.0,0.39
+202,Chris Richards,Richards,Crystal Palace,DEF,4.8,46,2.2,2.6,1620,0,0,1,0,0.5,58.3,a,,9.58,0.46,0.795
+203,Jaydee Canvot,Canvot,Crystal Palace,DEF,4.7,28,2.0,2.0,1183,0,0,1,0,0.1,32.3,a,100.0,5.96,0.43,0.686
+204,Tyrick Mitchell,Mitchell,Crystal Palace,DEF,4.2,38,0.5,2.5,1215,2,0,1,3,2.4,54.8,a,100.0,9.05,0.12,0.69
+205,Borna Sosa,Sosa,Crystal Palace,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+206,Chadi Riad Dnanou,Chadi Riad,Crystal Palace,DEF,4.3,1,0.0,1.0,72,0,0,0,0,0.0,1.4,i,0.0,0.23,0.0,0.287
+207,Oscar Mingueza,Mingueza,Crystal Palace,DEF,4.2,14,1.7,1.8,482,0,0,1,0,0.0,13.5,a,100.0,3.33,0.4,0.599
+208,Ismaïla Sarr,Sarr,Crystal Palace,MID,6.1,2,0.0,1.0,15,0,0,0,0,0.4,0.3,i,0.0,0.33,0.0,0.296
+210,Adam Wharton,Wharton,Crystal Palace,MID,5.2,54,2.3,3.0,1580,1,1,2,3,0.5,60.8,a,100.0,10.38,0.44,0.808
+211,Yéremy Pino Santos,Yeremy,Crystal Palace,MID,5.5,69,4.8,4.1,1250,3,5,3,8,0.5,81.3,a,100.0,12.55,0.87,0.932
+212,Will Hughes,Hughes,Crystal Palace,MID,4.1,6,0.3,1.0,64,0,0,0,0,4.7,3.8,a,,1.46,0.07,0.456
+213,Jefferson Lerma Solís,Lerma,Crystal Palace,MID,4.8,32,2.7,2.5,511,1,1,0,2,0.1,28.6,a,,6.67,0.56,0.743
+214,Daichi Kamada,Kamada,Crystal Palace,MID,5.0,60,3.3,3.3,1578,1,4,1,3,0.4,70.4,s,0.0,12.0,0.66,0.892
+215,Justin Devenny,Devenny,Crystal Palace,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+216,Romain Esse,Esse,Crystal Palace,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+217,Matheus França de Oliveira,M.França,Crystal Palace,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+218,Cheick Doucouré,Doucouré,Crystal Palace,MID,4.7,0,0.0,0.0,0,0,0,0,0,0.0,0.0,d,75.0,0.0,0.0,0.178
+219,Jesurun Rak-Sakyi,J.Rak-Sakyi,Crystal Palace,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+220,Rio Cardines,Cardines,Crystal Palace,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+221,Joél Drakes-Thomas,Drakes-Thomas,Crystal Palace,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+222,Jørgen Strand Larsen,Strand Larsen,Crystal Palace,FWD,5.8,43,0.7,3.1,797,3,2,2,3,0.4,42.6,a,100.0,7.41,0.12,0.644
+223,Jean-Philippe Mateta,Mateta,Crystal Palace,FWD,6.3,38,5.8,4.8,489,5,0,2,7,1.6,44.9,i,0.0,6.03,0.92,0.784
+224,Eddie Nketiah,Nketiah,Crystal Palace,FWD,5.2,23,0.7,1.6,410,1,1,1,0,0.3,21.0,a,100.0,4.42,0.13,0.563
+225,Christantus Uche,Uche,Crystal Palace,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+241,Dwight McNeil,McNeil,Crystal Palace,MID,5.2,23,1.8,1.6,647,0,0,2,0,0.1,19.0,a,,4.42,0.35,0.622
+555,Remi Matthews,Matthews,Crystal Palace,GKP,3.9,0,0.0,0.0,0,0,0,0,0,1.4,0.0,a,,0.0,0.0,0.178
+577,Takehiro Tomiyasu,Tomiyasu,Crystal Palace,DEF,4.3,3,0.0,0.8,189,0,0,0,0,0.2,6.0,a,100.0,0.7,0.0,0.316
+588,Anan Khalaili,Khalaili,Crystal Palace,DEF,4.9,32,1.3,1.8,1072,1,0,1,0,0.2,52.2,a,100.0,6.53,0.27,0.664
+595,Zavier Gozo,Gozo,Crystal Palace,MID,4.8,5,0.3,1.0,50,0,0,0,0,0.0,1.7,a,,1.04,0.06,0.439
+633,Honest Ahanor,Ahanor,Crystal Palace,DEF,4.5,3,0.0,1.0,160,0,0,0,0,0.0,6.2,i,0.0,0.67,0.0,0.313
+643,Ben Chilwell,Chilwell,Crystal Palace,DEF,4.3,16,1.3,2.7,314,1,0,1,0,0.2,13.8,d,50.0,3.72,0.3,0.585
+644,Quinten Timber,Timber,Crystal Palace,MID,4.8,26,0.3,2.6,598,0,2,1,0,0.0,28.5,i,0.0,5.42,0.06,0.567
+647,Darío Osorio,Osorio,Crystal Palace,MID,5.4,45,5.5,4.1,435,2,5,3,5,0.2,38.1,a,,8.33,1.02,0.848
+686,Lucca Benetton,Benetton,Crystal Palace,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+691,Dean Benamar,Benamar,Crystal Palace,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+21,Christian Nørgaard,Nørgaard,Everton,MID,4.8,1,0.0,0.5,10,0,0,0,0,0.0,0.0,i,0.0,0.21,0.0,0.279
+209,Brennan Johnson,Johnson,Everton,MID,5.7,22,0.8,1.4,522,0,0,3,0,0.1,18.4,a,,3.86,0.14,0.549
+226,Jordan Pickford,Pickford,Everton,GKP,5.4,56,2.3,3.1,1620,0,0,5,2,7.2,38.0,a,,10.37,0.43,0.804
+227,Mark Travers,Travers,Everton,GKP,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+228,Tom King,King,Everton,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+229,James Tarkowski,Tarkowski,Everton,DEF,6.1,66,2.3,4.4,1299,1,1,5,7,10.4,49.8,a,100.0,10.82,0.38,0.8
+230,Jarrad Branthwaite,Branthwaite,Everton,DEF,5.5,73,4.0,4.3,1519,0,1,5,3,2.3,74.7,a,100.0,13.27,0.73,0.925
+231,Michael Keane,Keane,Everton,DEF,4.6,8,0.3,1.1,323,0,0,0,0,0.5,11.3,a,,1.74,0.07,0.467
+232,Jake O'Brien,O'Brien,Everton,DEF,4.8,36,2.8,3.0,666,1,0,2,1,0.3,34.7,a,,7.5,0.58,0.771
+233,Vitalii Mykolenko,Mykolenko,Everton,DEF,4.4,57,1.8,3.4,1506,0,1,5,4,1.9,59.9,a,100.0,12.95,0.41,0.842
+234,Nathan Patterson,Patterson,Everton,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+235,Adam Aznou,Aznou,Everton,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+236,Kiernan Dewsbury-Hall,Dewsbury-Hall,Everton,MID,6.6,78,3.3,4.3,1591,4,2,5,13,5.3,125.4,a,,11.82,0.5,0.85
+238,Jack Grealish,Grealish,Everton,MID,6.5,21,1.5,1.6,814,0,0,1,1,0.3,52.4,a,100.0,3.23,0.23,0.552
+239,James Garner,Garner,Everton,MID,6.0,52,3.5,3.1,1402,0,1,4,1,0.2,63.1,a,100.0,8.67,0.58,0.8
+242,Tyrique George,George,Everton,MID,5.4,41,1.5,2.3,957,1,1,4,3,0.3,59.0,a,,7.59,0.28,0.692
+243,Carlos Alcaraz Durán,Alcaraz,Everton,MID,4.7,10,0.8,1.0,148,0,0,1,0,0.1,8.5,a,,2.13,0.17,0.509
+244,Harrison Armstrong,Armstrong,Everton,MID,5.0,45,2.3,2.5,1233,1,1,5,1,0.2,49.8,a,100.0,9.0,0.46,0.779
+245,Tyler Dibling,Dibling,Everton,MID,5.3,20,2.2,2.2,456,1,1,0,0,0.0,30.7,a,,3.77,0.42,0.617
+246,Merlin Röhl,Röhl,Everton,MID,4.9,30,2.0,2.0,1018,0,1,2,0,0.0,29.2,a,100.0,6.12,0.41,0.685
+247,Hayden Hackney,Hackney,Everton,MID,5.2,29,1.7,1.7,620,0,1,1,0,0.1,33.4,a,100.0,5.58,0.33,0.643
+248,Norberto Bercique Gomes Betuncal,Beto,Everton,FWD,5.4,2,0.0,1.0,31,0,0,0,0,0.4,0.8,u,0.0,0.37,0.0,0.298
+249,Thierno Barry,Barry,Everton,FWD,5.6,79,3.3,4.4,1433,7,2,4,10,9.3,109.5,a,,14.11,0.59,0.907
+649,Ainsley Maitland-Niles,Maitland-Niles,Everton,DEF,4.3,28,0.3,4.7,374,1,1,2,2,0.8,19.2,a,,6.51,0.07,0.61
+654,Braiden Graham,Graham,Everton,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+676,George Pickford,G. Pickford,Everton,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+250,Bernd Leno,Leno,Fulham,GKP,4.5,57,2.3,3.2,1620,0,0,3,4,3.6,44.0,a,,12.67,0.51,0.869
+251,Benjamin Lecomte,Lecomte,Fulham,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.8,0.0,i,0.0,0.0,0.0,0.178
+252,Alfie McNally,McNally,Fulham,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+253,Joachim Andersen,Andersen,Fulham,DEF,5.0,4,0.2,0.8,235,0,0,0,0,0.1,11.9,a,100.0,0.8,0.04,0.411
+254,Antonee Robinson,Robinson,Fulham,DEF,4.3,40,1.0,2.5,1247,0,1,3,3,0.9,55.5,a,100.0,9.3,0.23,0.725
+255,Jorge Cuenca Barreno,J.Cuenca,Fulham,DEF,4.4,3,0.0,1.5,156,0,0,0,0,0.0,6.6,a,,0.68,0.0,0.314
+256,Kenny Tete,Tete,Fulham,DEF,4.4,26,2.5,2.0,756,1,0,0,0,0.2,36.6,a,100.0,5.91,0.57,0.717
+257,Calvin Bassey,Bassey,Fulham,DEF,4.5,51,1.8,3.0,1530,1,1,3,1,0.9,45.0,a,100.0,11.33,0.4,0.812
+258,Timothy Castagne,Castagne,Fulham,DEF,4.4,52,1.2,3.5,1097,0,2,5,4,0.8,43.2,a,,11.82,0.27,0.79
+261,Alex Iwobi,Iwobi,Fulham,MID,5.4,55,2.0,3.1,1359,1,1,6,7,0.9,86.7,a,,10.19,0.37,0.783
+262,Emile Smith Rowe,Smith Rowe,Fulham,MID,5.2,4,0.2,0.8,48,0,0,0,0,0.1,4.0,a,100.0,0.77,0.04,0.41
+263,Kevin Santos Lopes de Macedo,Kevin,Fulham,MID,5.1,11,1.0,1.2,259,0,0,0,0,0.0,16.0,a,,2.16,0.2,0.519
+264,Oscar Bobb,Bobb,Fulham,MID,5.4,41,0.0,3.7,805,1,1,7,4,0.2,68.5,i,0.0,7.59,0.0,0.522
+265,Sander Berge,Berge,Fulham,MID,4.8,45,2.3,2.5,1456,0,1,3,0,0.2,65.5,a,,9.38,0.48,0.792
+266,Tom Cairney,Cairney,Fulham,MID,4.9,11,1.2,1.0,282,0,0,0,0,0.0,18.8,a,100.0,2.24,0.24,0.529
+268,Josh King,King,Fulham,MID,5.0,50,0.5,3.6,1063,2,2,6,4,0.9,70.9,i,0.0,10.0,0.1,0.706
+269,Ryan Sessegnon,Sessegnon,Fulham,DEF,4.3,14,0.5,1.4,402,1,0,0,0,0.2,27.0,i,0.0,3.26,0.12,0.522
+270,Harrison Reed,Reed,Fulham,MID,4.2,1,0.2,1.0,45,0,0,0,0,0.9,1.3,a,,0.24,0.05,0.39
+271,Rodrigo Muniz Carvalho,Muniz,Fulham,FWD,5.3,47,3.3,2.9,766,4,1,1,7,0.9,50.8,a,,8.87,0.62,0.817
+272,Jonah Kusi-Asare,Kusi-Asare,Fulham,FWD,4.2,0,0.0,0.0,0,0,0,0,0,3.6,0.0,a,,0.0,0.0,0.178
+569,Gonzalo García,Gonzalo,Fulham,FWD,5.5,30,0.7,1.8,1032,1,0,6,0,2.0,45.7,a,,5.45,0.13,0.588
+570,César Palacios,Palacios,Fulham,MID,5.1,25,0.7,1.8,478,1,1,0,1,0.1,26.9,a,,4.9,0.14,0.577
+580,Shea Charles,Charles,Fulham,MID,4.9,45,2.7,2.6,1319,0,1,4,3,0.1,58.4,a,100.0,9.18,0.55,0.809
+610,Luc De Fougerolles,De Fougerolles,Fulham,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+626,Macaulay Zepa,Zepa,Fulham,MID,4.3,4,0.7,1.3,82,0,0,0,0,0.3,5.5,a,,0.93,0.16,0.465
+635,Hugo Larsson,Larsson,Fulham,MID,5.0,19,1.5,1.6,223,1,0,1,0,0.0,18.0,a,100.0,3.8,0.3,0.587
+636,Manuel Ángel Morán Ibáñez,Ángel,Fulham,MID,5.0,3,0.5,0.8,99,0,0,0,0,0.0,2.5,a,,0.6,0.1,0.432
+650,David Affengruber,Affengruber,Fulham,DEF,4.2,49,2.0,3.3,1341,0,0,3,0,0.3,43.2,a,100.0,11.67,0.48,0.84
+674,Dino Kaiser,Kaiser,Fulham,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+680,Dan Casey,Casey,Fulham,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+240,Tim Iroegbunam,Iroegbunam,Hull City,MID,4.9,24,0.0,2.7,405,1,1,0,3,0.0,14.4,i,0.0,4.9,0.0,0.446
+273,Dillon Phillips,Phillips,Hull City,GKP,3.9,0,0.0,0.0,0,0,0,0,0,1.1,0.0,a,,0.0,0.0,0.178
+274,Jack Butland,Butland,Hull City,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,100.0,0.0,0.0,0.178
+275,Harvey Cartwright,Cartwright,Hull City,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+276,Thimothée Lo-Tutala,Lo-Tutala,Hull City,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+277,John Egan,Egan,Hull City,DEF,3.9,62,4.0,3.9,1352,1,0,5,1,5.3,45.2,a,,15.9,1.03,0.976
+278,Charlie Hughes,Hughes,Hull City,DEF,3.9,0,0.0,0.0,45,0,0,0,0,0.1,0.0,a,100.0,0.0,0.0,0.178
+279,Semi Ajayi,Ajayi,Hull City,DEF,4.2,76,4.2,4.2,1571,1,0,7,3,12.6,44.7,a,100.0,18.1,1.0,0.985
+280,Lewie Coyle,Coyle,Hull City,DEF,4.0,41,1.7,2.7,1027,0,0,5,0,0.5,19.0,i,0.0,10.25,0.42,0.797
+281,Cody Drameh,Drameh,Hull City,DEF,4.0,2,0.0,1.0,65,0,0,0,0,0.0,0.8,u,0.0,0.5,0.0,0.307
+282,Ryan Giles,Giles,Hull City,DEF,4.0,49,2.8,3.1,1024,0,2,5,4,1.5,36.5,a,100.0,12.25,0.7,0.902
+283,Matty Jacob,Jacob,Hull City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+284,Cathal McCarthy,McCarthy,Hull City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+285,Paddy McNair,McNair,Hull City,DEF,3.9,4,0.5,0.8,160,0,0,0,0,0.1,2.3,a,100.0,1.03,0.13,0.458
+286,Mohamed Belloumi,Belloumi,Hull City,MID,5.0,73,2.5,4.3,1214,4,4,5,4,6.0,95.9,a,100.0,14.6,0.5,0.888
+287,Liam Millar,Millar,Hull City,MID,5.0,6,0.0,3.0,50,1,0,0,0,0.0,5.2,u,0.0,1.2,0.0,0.335
+288,Kieran Dowell,Dowell,Hull City,MID,4.2,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.178
+289,Matt Crooks,Crooks,Hull City,MID,4.3,27,2.8,1.9,929,0,1,4,0,0.6,23.5,a,100.0,6.28,0.65,0.753
+290,Regan Slater,Slater,Hull City,MID,4.5,53,2.2,2.9,1566,1,2,7,2,3.6,58.5,a,,11.78,0.49,0.844
+291,Eliot Matazo,Matazo,Hull City,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+292,Abdülkadir Ömür,Ömür,Hull City,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+293,Abu Kamara,Kamara,Hull City,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+294,Óscar Zambrano,Zambrano,Hull City,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,100.0,0.0,0.0,0.178
+295,Oli McBurnie,McBurnie,Hull City,FWD,5.4,73,1.7,5.2,1204,7,4,5,12,1.7,84.9,i,0.0,13.52,0.31,0.826
+296,David Akintola,Akintola,Hull City,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+297,Darko Gyabi,Gyabi,Hull City,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,d,75.0,0.0,0.0,0.178
+298,Enis Destan,Destan,Hull City,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+299,Mason Burstow,Burstow,Hull City,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+340,Joe Gelhardt,Gelhardt,Hull City,MID,5.0,17,0.7,1.9,214,1,0,0,1,0.0,15.9,a,100.0,3.4,0.14,0.534
+556,Matt Targett,Targett,Hull City,DEF,3.8,1,0.0,1.0,5,0,0,0,0,0.9,0.0,i,0.0,0.26,0.0,0.293
+563,Hidemasa Morita,Morita,Hull City,MID,4.9,5,0.0,1.0,106,0,0,0,0,0.0,5.1,i,0.0,1.02,0.0,0.329
+572,Konstantinos Tzolakis,Tzolakis,Hull City,GKP,4.8,88,4.7,4.9,1620,0,0,6,15,15.4,59.0,a,,18.33,0.98,0.984
+574,Jens Hjertø-Dahl,Hjertø-Dahl,Hull City,MID,4.7,6,0.7,1.0,118,0,0,0,0,0.0,2.5,a,,1.28,0.15,0.472
+576,Elliot Stroud,Stroud,Hull City,MID,4.8,24,0.2,2.2,700,0,1,3,0,0.1,21.2,i,0.0,5.0,0.04,0.539
+585,Lucas Herrington,Herrington,Hull City,DEF,3.9,16,1.0,1.3,521,0,0,0,0,0.5,18.5,a,,4.1,0.26,0.589
+586,Nobel Mendy,Mendy,Hull City,DEF,4.1,65,4.3,4.6,1112,1,1,5,1,4.1,43.4,i,0.0,15.85,1.05,0.977
+589,Lucas Gourna-Douath,Gourna-Douath,Hull City,MID,4.9,29,3.0,2.6,702,1,1,4,2,0.0,25.2,a,100.0,5.92,0.61,0.729
+617,Mohamed-Ali Cho,Cho,Hull City,MID,5.0,21,1.2,1.5,393,1,0,1,0,0.0,30.5,a,100.0,4.2,0.24,0.586
+632,Ilyas Ansah,Ansah,Hull City,FWD,4.9,13,2.0,2.2,220,1,0,0,2,0.1,7.8,a,100.0,2.65,0.41,0.585
+637,Robinio Vaz,Vaz,Hull City,FWD,5.0,5,0.0,1.0,50,0,0,0,0,0.1,1.9,a,100.0,1.0,0.0,0.327
+638,Brooke Norton-Cuffy,Norton-Cuffy,Hull City,DEF,3.9,15,1.5,1.2,541,0,0,1,0,0.3,18.7,a,100.0,3.85,0.38,0.612
+642,Sorba Thomas,Thomas,Hull City,MID,5.5,36,2.5,2.8,800,1,2,3,4,0.1,42.8,a,,6.55,0.45,0.713
+645,Christos Mouzakitis,Mouzakitis,Hull City,MID,5.0,4,0.3,1.0,35,0,0,0,0,0.0,0.8,a,,0.8,0.06,0.43
+692,Ben Robinson,Robinson,Hull City,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+259,Issa Diop,Diop,Ipswich Town,DEF,3.8,37,2.5,2.1,1575,0,0,1,0,8.0,43.3,a,,9.74,0.66,0.844
+267,Saša Lukić,Lukić,Ipswich Town,MID,4.9,31,1.5,2.4,1037,0,1,1,0,0.1,32.5,d,75.0,6.33,0.31,0.669
+300,Christian Walton,Walton,Ipswich Town,GKP,4.4,32,2.3,2.3,1260,0,0,1,1,0.5,35.9,a,,7.27,0.52,0.75
+301,Alex Palmer,Palmer,Ipswich Town,GKP,3.8,0,0.0,0.0,0,0,0,0,0,3.1,0.0,a,,0.0,0.0,0.178
+302,David Button,Button,Ipswich Town,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.5,0.0,a,,0.0,0.0,0.178
+303,Cédric Kipré,Kipré,Ipswich Town,DEF,3.8,1,0.2,0.5,47,0,0,0,0,0.7,2.5,a,,0.26,0.05,0.393
+304,Dara O'Shea,O'Shea,Ipswich Town,DEF,3.8,47,2.2,2.6,1620,1,0,1,3,2.2,63.4,a,,12.37,0.58,0.884
+305,Leif Davis,Davis,Ipswich Town,DEF,3.9,47,1.5,2.6,1537,3,2,1,1,4.7,70.5,a,100.0,12.05,0.38,0.824
+306,Jacob Greaves,Greaves,Ipswich Town,DEF,3.8,9,0.7,0.9,727,0,0,0,0,1.1,19.5,a,,2.37,0.18,0.52
+307,Ben Johnson,Johnson,Ipswich Town,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+308,Darnell Furlong,Furlong,Ipswich Town,DEF,3.8,2,0.0,1.0,107,0,0,0,0,0.4,1.2,i,0.0,0.53,0.0,0.308
+309,Marcelino Núñez,Núñez,Ipswich Town,MID,4.7,8,0.3,1.6,171,0,0,0,0,0.1,6.8,a,,1.7,0.06,0.457
+310,Azor Matusiwa,Matusiwa,Ipswich Town,MID,4.9,16,1.7,1.8,378,0,1,1,0,0.0,9.6,a,100.0,3.27,0.35,0.586
+311,Wes Burns,Burns,Ipswich Town,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+312,Jack Taylor,Taylor,Ipswich Town,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
+313,Jack Clarke,Clarke,Ipswich Town,MID,5.1,40,1.8,2.4,642,2,2,1,3,0.1,48.8,a,,7.84,0.35,0.714
+314,Chiedozie Ogbene,Ogbene,Ipswich Town,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+315,Abdul Fatawu,Fatawu,Ipswich Town,MID,5.3,30,1.7,1.8,1073,0,2,1,0,0.1,59.3,a,100.0,5.66,0.32,0.643
+316,Emersonn Correia da Silva,Emersonn,Ipswich Town,FWD,5.2,46,1.0,2.9,964,3,1,0,6,2.0,43.1,a,100.0,8.85,0.19,0.705
+317,George Hirst,Hirst,Ipswich Town,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+318,Jaden Philogene,Philogene,Ipswich Town,MID,5.3,13,0.5,1.3,399,0,0,0,0,0.1,17.6,a,100.0,2.45,0.09,0.495
+319,Sam Szmodics,Szmodics,Ipswich Town,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+320,Chuba Akpom,Akpom,Ipswich Town,FWD,4.9,16,0.7,1.3,229,1,0,0,0,0.6,10.0,a,,3.27,0.14,0.53
+321,Sindre Walle Egeli,Walle Egeli,Ipswich Town,FWD,4.2,2,0.0,1.0,19,0,0,0,0,2.0,2.0,a,,0.48,0.0,0.306
+322,Ali Al-Hamadi,Al-Hamadi,Ipswich Town,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+323,Kasey McAteer,McAteer,Ipswich Town,MID,4.2,3,0.0,1.0,42,0,0,0,0,0.8,1.4,a,,0.71,0.0,0.318
+324,Anis Mehmeti,Mehmeti,Ipswich Town,MID,4.7,1,0.2,1.0,10,0,0,0,0,0.0,0.3,a,,0.21,0.04,0.369
+554,Kayne van Oevelen,Van Oevelen,Ipswich Town,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+562,Daizen Maeda,Maeda,Ipswich Town,MID,5.1,27,0.8,1.8,731,1,0,0,0,0.1,27.7,a,,5.29,0.16,0.595
+564,Kjell Scherpen,Scherpen,Ipswich Town,GKP,4.3,7,0.0,1.8,360,0,0,0,0,0.4,10.3,a,,1.63,0.0,0.345
+571,Florentino Ibrain Morris Luís,Florentino,Ipswich Town,MID,4.8,42,3.3,2.8,798,2,0,1,3,0.1,38.0,a,100.0,8.75,0.69,0.822
+591,Julio Enciso,Enciso,Ipswich Town,MID,5.5,56,1.7,3.1,1402,2,3,0,6,0.7,83.7,a,100.0,10.18,0.31,0.766
+592,Abdoul Ouattara,Ouattara,Ipswich Town,DEF,4.0,48,3.0,2.7,1257,1,3,1,5,1.0,45.0,a,,12.0,0.75,0.91
+602,Cameron Humphreys,Humphreys,Ipswich Town,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+619,Exequiel Palacios,Palacios,Ipswich Town,MID,4.9,34,0.3,2.8,868,0,0,0,0,0.0,33.7,i,0.0,6.94,0.06,0.613
+640,Zian Flemming,Flemming,Ipswich Town,FWD,5.4,24,1.2,1.6,466,2,0,1,0,0.1,29.1,a,,4.44,0.22,0.59
+260,Harry Wilson,Wilson,Leeds,MID,6.1,33,2.7,2.1,671,0,3,4,0,1.0,39.8,a,100.0,5.41,0.44,0.671
+326,Lucas Estella Perri,Perri,Leeds,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.2,0.0,u,0.0,0.0,0.0,0.178
+327,Jaka Bijol,Bijol,Leeds,DEF,4.8,23,0.3,3.3,270,0,0,2,2,0.4,10.3,a,,4.79,0.06,0.552
+329,Joe Rodon,Rodon,Leeds,DEF,4.2,16,1.2,2.7,308,0,0,2,0,0.4,9.0,a,100.0,3.81,0.29,0.585
+330,Jayden Bogle,Bogle,Leeds,DEF,4.9,91,4.0,5.4,1435,2,1,10,8,12.9,81.1,a,100.0,18.57,0.82,0.973
+331,Gabriel Gudmundsson,Gudmundsson,Leeds,DEF,4.5,57,2.8,4.1,1067,0,2,6,4,0.2,35.8,a,100.0,12.67,0.62,0.897
+332,James Justin,Justin,Leeds,DEF,4.6,87,4.3,4.8,1488,2,0,8,5,3.5,60.1,a,100.0,18.91,0.93,0.986
+333,Sebastiaan Bornauw,Bornauw,Leeds,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+334,Tarik Muharemović,Muharemović,Leeds,DEF,5.5,92,4.3,5.1,1620,0,2,8,3,17.1,71.1,a,,16.73,0.78,0.96
+335,Anton Stach,Stach,Leeds,MID,5.9,52,2.8,3.5,828,3,0,3,6,1.3,47.2,a,100.0,8.81,0.47,0.774
+336,Noah Okafor,Okafor,Leeds,MID,5.6,52,1.0,3.5,823,4,0,5,4,0.5,53.4,a,100.0,9.29,0.18,0.714
+337,Brenden Aaronson,Aaronson,Leeds,MID,5.1,22,0.3,1.8,379,1,0,2,1,0.3,15.3,i,0.0,4.31,0.06,0.537
+338,Ethan Ampadu,Ampadu,Leeds,MID,5.3,60,2.7,3.5,1530,0,3,8,0,0.6,53.4,a,100.0,11.32,0.51,0.843
+339,Sean Longstaff,Longstaff,Leeds,MID,4.8,48,3.5,3.4,762,2,3,6,5,0.3,40.9,a,,10.0,0.73,0.862
+341,Wilfried Gnonto,Gnonto,Leeds,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+342,Jack Harrison,Harrison,Leeds,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+343,Daniel James,James,Leeds,MID,4.9,18,2.2,2.6,217,1,1,0,2,0.1,17.9,a,100.0,3.67,0.45,0.623
+344,Ilia Gruev,Gruev,Leeds,MID,5.0,2,0.2,0.7,72,0,0,0,0,0.0,0.5,a,100.0,0.4,0.04,0.389
+345,Tanaka Ao,Tanaka,Leeds,MID,4.9,46,2.3,2.7,1197,0,2,8,0,0.3,33.0,a,,9.39,0.47,0.791
+346,Dominic Calvert-Lewin,Calvert-Lewin,Leeds,FWD,6.6,91,6.0,5.1,1545,10,2,9,14,31.9,111.3,a,100.0,13.79,0.91,0.955
+347,Lukas Nmecha,Nmecha,Leeds,FWD,5.2,23,1.5,1.4,297,0,2,1,0,0.3,18.0,a,100.0,4.42,0.29,0.606
+348,Joël Piroe,Piroe,Leeds,FWD,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+349,Mateo Joseph Fernández-Regatillo,Mateo Joseph,Leeds,FWD,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+385,James Trafford,Trafford,Leeds,GKP,5.3,91,4.7,5.1,1620,0,0,8,14,11.9,43.3,a,,17.17,0.89,0.976
+598,Nico Elvedi,Elvedi,Leeds,DEF,4.5,75,6.2,4.7,1376,1,1,6,3,1.5,47.7,a,100.0,16.67,1.38,0.988
+603,Jayden Lienou,Lienou,Leeds,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+604,Alfie Cresswell,Cresswell,Leeds,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+625,Alex Cairns,Cairns,Leeds,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.178
+629,Michael Zetterer,Zetterer,Leeds,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.6,0.0,a,,0.0,0.0,0.178
+641,Melvin Bard,Bard,Leeds,DEF,4.5,8,0.7,1.1,250,0,0,0,0,0.0,9.2,a,,1.78,0.16,0.493
+648,Jean-Mattéo Bahoya,Bahoya,Leeds,MID,4.7,4,0.2,1.0,12,0,0,0,0,0.0,1.4,a,100.0,0.85,0.04,0.414
+687,Callum Mills,Mills,Leeds,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+350,Alisson Becker,A.Becker,Liverpool,GKP,5.5,71,3.2,3.9,1620,0,0,6,5,4.9,37.2,a,,12.91,0.58,0.891
+351,Giorgi Mamardashvili,Mamardashvili,Liverpool,GKP,4.8,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+352,Freddie Woodman,Woodman,Liverpool,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.8,0.0,a,,0.0,0.0,0.178
+353,Armin Pecsi,Pecsi,Liverpool,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+354,Vitezslav Jaros,Jaros,Liverpool,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+355,Harvey Davies,Davies,Liverpool,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+356,Virgil van Dijk,Virgil,Liverpool,DEF,6.4,56,0.5,4.0,1260,0,0,5,1,10.6,57.0,d,50.0,8.75,0.08,0.668
+357,Jeremie Frimpong,Frimpong,Liverpool,DEF,5.1,9,0.7,0.8,426,0,0,0,0,1.1,28.6,a,100.0,1.76,0.14,0.485
+358,Milos Kerkez,Kerkez,Liverpool,DEF,5.2,45,1.8,2.6,1381,0,0,5,2,1.5,48.8,a,100.0,8.65,0.35,0.736
+359,Joe Gomez,Gomez,Liverpool,DEF,4.9,16,2.0,1.8,218,0,0,1,0,0.1,9.0,a,100.0,3.27,0.41,0.599
+360,Conor Bradley,Bradley,Liverpool,DEF,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+361,Wellity Lucky,Lucky,Liverpool,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+362,Jeremy Jacquet,Jacquet,Liverpool,DEF,5.3,73,3.2,4.1,1582,0,0,6,3,10.2,58.9,a,100.0,13.77,0.6,0.906
+363,Giovanni Leoni,Leoni,Liverpool,DEF,3.9,1,0.2,1.0,1,0,0,0,0,0.0,0.0,a,100.0,0.26,0.05,0.393
+364,Kostas Tsimikas,Tsimikas,Liverpool,DEF,4.8,8,0.7,1.1,212,0,0,0,0,0.1,7.6,a,,1.67,0.15,0.483
+365,Calvin Ramsay,Ramsay,Liverpool,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+366,Florian Wirtz,Wirtz,Liverpool,MID,8.0,105,6.3,5.8,1430,4,10,6,15,35.9,155.4,a,100.0,13.12,0.79,0.932
+367,Cody Gakpo,Gakpo,Liverpool,MID,7.0,58,3.0,5.8,778,3,3,5,8,5.3,73.2,d,75.0,8.29,0.43,0.748
+368,Dominik Szoboszlai,Szoboszlai,Liverpool,MID,6.9,78,5.0,4.9,1278,3,4,6,10,16.6,116.7,a,100.0,11.3,0.72,0.887
+369,Rio Ngumoha,Ngumoha,Liverpool,MID,5.7,34,1.8,2.1,561,1,2,1,2,0.7,46.2,a,,5.96,0.32,0.656
+370,Federico Chiesa,Chiesa,Liverpool,MID,5.3,8,1.2,2.7,31,1,0,0,0,0.0,2.3,a,100.0,1.51,0.23,0.499
+371,Ryan Gravenberch,Gravenberch,Liverpool,MID,5.8,11,0.0,1.6,341,0,1,1,0,0.7,17.3,i,0.0,1.9,0.0,0.359
+372,Alexis Mac Allister,Mac Allister,Liverpool,MID,5.4,56,4.0,3.3,1277,3,1,4,3,1.3,70.3,a,100.0,10.37,0.74,0.875
+373,Curtis Jones,C.Jones,Liverpool,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+374,Endo Wataru,Endo,Liverpool,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.1,0.0,i,0.0,0.0,0.0,0.178
+375,Trey Nyoni,Nyoni,Liverpool,MID,4.8,31,3.7,1.9,720,1,0,1,0,0.2,27.5,a,,6.46,0.77,0.78
+376,Stefan Bajčetić Maquieira,Bajcetic,Liverpool,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+377,Victor Munoz,Munoz,Liverpool,MID,6.4,46,2.0,2.9,818,3,2,2,2,0.6,59.4,d,75.0,7.19,0.31,0.69
+378,James McConnell,McConnell,Liverpool,MID,4.3,2,0.3,1.0,2,0,0,0,0,0.2,0.2,a,,0.47,0.07,0.419
+379,Alexander Isak,Isak,Liverpool,FWD,9.1,80,2.0,4.7,1403,7,1,7,16,17.8,115.1,a,100.0,8.79,0.22,0.707
+380,Hugo Ekitiké,Ekitiké,Liverpool,FWD,7.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,i,0.0,0.0,0.0,0.178
+381,Lewis Koumas,Koumas,Liverpool,MID,4.8,21,1.7,1.4,191,1,0,0,0,0.0,14.3,a,,4.38,0.35,0.618
+382,Jayden Danns,Danns,Liverpool,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,100.0,0.0,0.0,0.178
+383,Harvey Elliott,Elliott,Liverpool,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+579,Ronald Araujo,Araujo,Liverpool,DEF,5.5,66,2.5,3.9,1199,0,0,7,3,4.6,42.9,a,100.0,12.0,0.45,0.842
+627,Bradley Barcola,Barcola,Liverpool,MID,7.9,44,2.0,3.1,965,1,5,5,1,2.0,60.8,d,75.0,5.57,0.25,0.622
+678,Luke Chambers,Chambers,Liverpool,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+682,Talla Ndiaye,Ndiaye,Liverpool,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+688,Will Wright,Wright,Liverpool,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+155,Enzo Fernández,Enzo,Man City,MID,6.8,56,4.3,3.3,1093,3,1,6,3,3.8,82.4,a,,8.24,0.63,0.797
+237,Iliman Ndiaye,Ndiaye,Man City,MID,5.6,58,3.0,3.2,1209,1,5,4,1,3.9,101.2,a,,10.36,0.54,0.831
+384,Gianluigi Donnarumma,Donnarumma,Man City,GKP,5.3,52,2.7,3.1,1530,0,0,4,1,5.8,33.3,a,,9.81,0.51,0.812
+386,Marcus Bettinelli,Bettinelli,Man City,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+387,Nico O'Reilly,O'Reilly,Man City,DEF,6.1,38,3.3,2.5,671,0,1,3,2,7.2,28.3,a,100.0,6.23,0.54,0.727
+388,Marc Guéhi,Guéhi,Man City,DEF,5.8,67,4.3,3.9,1440,1,1,5,7,10.9,51.0,a,100.0,11.55,0.74,0.899
+389,Matheus Nunes,Matheus N.,Man City,DEF,5.9,41,3.0,3.4,853,0,0,4,2,0.9,31.1,a,100.0,6.95,0.51,0.737
+390,Rúben dos Santos Gato Alves Dias,Rúben,Man City,DEF,5.4,48,3.0,3.0,1432,0,0,5,1,1.6,44.3,a,,8.89,0.56,0.803
+391,Joško Gvardiol,Gvardiol,Man City,DEF,5.5,71,3.7,4.2,1186,1,8,3,6,17.8,67.9,a,100.0,12.91,0.67,0.907
+392,Rayan Aït-Nouri,Aït-Nouri,Man City,DEF,5.1,0,0.0,0.0,0,0,0,0,0,0.3,0.0,a,,0.0,0.0,0.178
+393,Abdukodir Khusanov,Khusanov,Man City,DEF,5.3,37,2.3,2.6,1118,0,0,2,0,1.2,38.3,a,100.0,6.98,0.43,0.718
+394,Max Alleyne,Alleyne,Man City,DEF,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+395,Rico Lewis,Lewis,Man City,DEF,4.2,2,0.0,1.0,101,0,0,0,0,0.2,6.6,a,,0.48,0.0,0.306
+396,Vitor de Oliveira Nunes dos Reis,Vitor Reis,Man City,DEF,4.4,1,0.0,1.0,1,0,0,0,0,0.0,0.2,a,,0.23,0.0,0.287
+397,Antoine Semenyo,Semenyo,Man City,MID,8.1,48,1.8,3.7,855,2,3,5,2,5.1,61.6,a,100.0,5.93,0.22,0.626
+398,Phil Foden,Foden,Man City,MID,6.7,26,0.3,2.2,494,1,2,0,3,1.4,51.7,a,100.0,3.88,0.04,0.508
+399,Rayan Cherki,Cherki,Man City,MID,7.4,63,1.3,4.2,758,5,2,4,9,16.5,101.2,a,,8.51,0.18,0.69
+400,Jérémy Doku,Doku,Man City,MID,7.4,54,4.2,3.9,979,2,4,2,6,3.1,97.6,a,100.0,7.3,0.57,0.763
+402,Rodrigo 'Rodri' Hernandez Cascante,Rodrigo,Man City,MID,6.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+404,Tijjani Reijnders,Reijnders,Man City,MID,6.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+406,Mateo Kovačić,Kovačić,Man City,MID,5.3,10,0.3,1.7,173,0,1,0,1,0.1,14.6,i,0.0,1.89,0.06,0.466
+407,Claudio Echeverri,Echeverri,Man City,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+408,Kalvin Phillips,Phillips,Man City,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+409,Divine Mukasa,Mukasa,Man City,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+410,Jeremy Monga,Monga,Man City,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+411,Erling Haaland,Haaland,Man City,FWD,15.9,128,7.8,7.1,1609,16,1,5,25,79.2,162.7,a,100.0,8.05,0.49,0.756
+481,Elliot Anderson,Anderson,Man City,MID,6.2,65,4.0,3.6,1482,1,2,6,6,3.6,85.9,a,100.0,10.48,0.65,0.862
+587,Gerónimo Rulli,Rulli,Man City,GKP,4.9,10,1.7,10.0,90,0,0,1,3,0.1,0.0,a,,2.04,0.35,0.548
+616,Ayyoub Bouaddi,Bouaddi,Man City,MID,5.5,25,2.0,1.9,743,0,1,2,1,0.3,21.3,a,,4.55,0.36,0.63
+621,Ryan McAidoo,McAidoo,Man City,MID,4.3,2,0.0,0.7,32,0,0,0,0,0.1,3.8,a,,0.47,0.0,0.304
+622,Kaden Braithwaite,Braithwaite,Man City,DEF,3.9,1,0.0,1.0,1,0,0,0,0,0.2,0.1,a,,0.26,0.0,0.293
+628,Allan Andrade Elias,Allan,Man City,MID,6.0,4,0.2,1.0,41,0,0,0,0,0.0,5.0,a,,0.67,0.03,0.396
+653,Floyd Samba,Samba,Man City,MID,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+43,Youri Tielemans,Tielemans,Man Utd,MID,5.5,59,3.7,3.5,1221,2,1,2,4,1.1,75.5,a,100.0,10.73,0.67,0.87
+131,Carlos Baleba,Baleba,Man Utd,MID,4.8,8,0.0,2.0,232,0,0,0,0,0.1,5.5,i,0.0,1.67,0.0,0.347
+162,Andrey Nascimento dos Santos,Andrey Santos,Man Utd,MID,4.6,23,2.0,1.8,672,0,0,1,0,0.4,21.6,s,0.0,5.0,0.43,0.66
+325,Karl Darlow,Darlow,Man Utd,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
+412,Senne Lammens,Lammens,Man Utd,GKP,4.7,44,3.5,2.4,1620,0,0,2,0,5.8,43.0,a,,9.36,0.74,0.852
+413,Altay Bayındır,Bayindir,Man Utd,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+414,Tom Heaton,Heaton,Man Utd,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,100.0,0.0,0.0,0.178
+415,Patrick Dorgu,Dorgu,Man Utd,MID,5.7,35,1.7,2.5,624,1,2,2,2,0.3,44.6,a,100.0,6.14,0.3,0.66
+416,Matthijs de Ligt,De Ligt,Man Utd,DEF,4.9,7,0.8,2.3,256,0,0,0,0,0.1,11.0,d,25.0,1.43,0.16,0.479
+417,Diogo Dalot Teixeira,Dalot,Man Utd,DEF,4.6,28,2.0,1.6,1198,0,1,0,0,1.1,63.6,a,,6.09,0.43,0.693
+418,Harry Maguire,Maguire,Man Utd,DEF,4.5,38,3.3,2.2,1449,0,2,2,0,3.9,55.3,a,100.0,8.44,0.73,0.821
+419,Lisandro Martínez,Martinez,Man Utd,DEF,4.8,10,0.3,0.9,791,0,0,0,0,0.8,23.6,d,75.0,2.08,0.06,0.473
+420,Leny Yoro,Yoro,Man Utd,DEF,4.8,12,0.7,1.1,630,0,0,0,0,0.4,26.4,i,0.0,2.5,0.15,0.515
+421,Ayden Heaven,Heaven,Man Utd,DEF,4.2,6,0.7,0.7,352,0,0,0,0,0.2,7.4,a,100.0,1.43,0.17,0.482
+422,Noussair Mazraoui,Mazraoui,Man Utd,DEF,4.3,26,2.8,2.6,526,0,1,2,4,0.4,20.6,a,100.0,6.05,0.65,0.744
+423,Luke Shaw,Shaw,Man Utd,DEF,4.2,33,3.5,2.8,965,1,1,2,0,2.8,42.7,a,100.0,7.86,0.83,0.822
+424,Harry Amass,Amass,Man Utd,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.178
+425,Tyler Fredricson,Fredricson,Man Utd,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+426,Bruno Borges Fernandes,B.Fernandes,Man Utd,MID,11.8,102,8.5,6.0,1530,8,5,2,13,22.1,187.8,a,100.0,8.64,0.72,0.822
+427,Bryan Mbeumo,Mbeumo,Man Utd,MID,7.5,70,3.7,3.9,1389,5,3,2,5,10.5,119.8,a,,9.33,0.49,0.794
+428,Matheus Santos Carneiro da Cunha,Cunha,Man Utd,MID,7.7,63,2.7,4.2,883,3,4,1,9,4.4,70.8,d,50.0,8.18,0.35,0.723
+429,Marcus Rashford,Rashford,Man Utd,MID,6.9,44,5.5,4.4,664,2,3,3,6,3.0,60.8,a,100.0,6.38,0.8,0.784
+430,Mason Mount,Mount,Man Utd,MID,5.4,20,2.0,1.8,511,0,1,1,0,0.1,38.3,i,0.0,3.7,0.37,0.602
+431,Amad Diallo,Amad,Man Utd,MID,5.6,13,0.5,1.4,498,0,0,0,0,0.3,27.7,a,100.0,2.32,0.09,0.492
+432,Kobbie Mainoo,Mainoo,Man Utd,MID,5.5,54,3.0,3.6,1117,0,1,2,3,1.0,50.0,a,100.0,9.82,0.55,0.823
+433,Manuel Ugarte Ribeiro,Ugarte,Man Utd,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+434,Jack Fletcher,J.Fletcher,Man Utd,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+435,Shea Lacey,Lacey,Man Utd,MID,4.9,7,0.5,1.0,98,0,0,0,0,0.1,12.7,a,,1.43,0.1,0.461
+436,Toby Collyer,Collyer,Man Utd,MID,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+437,Bendito Mantato,Bendito Mantato,Man Utd,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+438,Tyler Fletcher,Fletcher,Man Utd,MID,4.3,1,0.2,1.0,1,0,0,0,0,0.3,0.0,a,,0.23,0.05,0.387
+439,Benjamin Sesko,Šeško,Man Utd,FWD,6.8,8,0.0,2.0,76,1,0,0,0,0.9,8.2,i,0.0,1.18,0.0,0.334
+440,Joshua Zirkzee,Zirkzee,Man Utd,FWD,5.2,20,1.3,1.4,349,1,0,0,1,0.4,32.7,a,100.0,3.85,0.25,0.578
+441,Chido Obi,Obi,Man Utd,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.5,0.0,u,0.0,0.0,0.0,0.178
+683,Daniel Armer,Armer,Man Utd,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+684,Reece Munro,Munro,Man Utd,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+405,Nico González Iglesias,N.Gonzalez,Newcastle,MID,5.5,40,2.7,2.9,919,0,1,4,2,0.2,30.8,a,100.0,7.27,0.49,0.739
+442,Nick Pope,Pope,Newcastle,GKP,4.8,0,0.0,0.0,0,0,0,0,0,0.8,0.0,a,,0.0,0.0,0.178
+443,Mark Gillespie,Gillespie,Newcastle,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+444,Ewen Jaouen,Jaouen,Newcastle,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+445,Malick Thiaw,Thiaw,Newcastle,DEF,4.9,56,3.8,3.3,1416,1,2,3,0,1.9,49.3,a,100.0,11.43,0.78,0.902
+446,Fabian Schär,Schär,Newcastle,DEF,4.8,13,0.2,2.2,228,0,0,1,0,0.2,11.5,a,100.0,2.71,0.04,0.475
+447,Sven Botman,Botman,Newcastle,DEF,4.9,30,0.5,2.7,665,1,0,1,0,0.5,31.5,a,100.0,6.12,0.1,0.606
+448,Dan Burn,Burn,Newcastle,DEF,4.8,39,3.0,3.0,957,0,0,3,0,0.8,33.1,s,0.0,8.12,0.62,0.792
+449,Lewis Hall,Hall,Newcastle,DEF,5.3,82,4.2,4.6,1619,1,2,4,9,18.6,85.5,a,100.0,15.47,0.79,0.953
+450,Tino Livramento,Livramento,Newcastle,DEF,4.8,14,0.3,2.3,183,0,1,1,1,0.0,3.5,i,0.0,2.92,0.06,0.498
+451,Alex Murphy,A.Murphy,Newcastle,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+453,Harvey Barnes,Barnes,Newcastle,MID,6.8,115,9.2,6.4,1585,10,4,4,14,29.7,132.7,a,,16.91,1.35,0.991
+454,Anthony Elanga,Elanga,Newcastle,MID,5.9,37,2.0,2.8,681,2,1,2,4,2.0,41.9,a,100.0,6.27,0.34,0.673
+456,Jacob Ramsey,J.Ramsey,Newcastle,MID,4.8,31,3.3,2.4,696,1,2,3,2,0.2,30.2,a,100.0,6.46,0.69,0.765
+457,Jacob Murphy,J.Murphy,Newcastle,MID,5.9,52,4.8,3.1,836,2,4,2,7,0.3,67.2,a,,8.81,0.81,0.848
+458,Joelinton Cássio Apolinário de Lira,Joelinton,Newcastle,MID,5.4,20,2.3,2.2,523,1,1,2,0,0.0,26.1,a,100.0,3.7,0.43,0.619
+459,Lewis Miley,L.Miley,Newcastle,MID,5.5,38,2.7,2.4,1293,0,0,3,0,0.1,43.5,a,100.0,6.91,0.49,0.726
+460,Joe Willock,Willock,Newcastle,MID,5.0,50,1.5,2.9,953,2,2,4,3,0.3,51.9,a,100.0,10.0,0.3,0.759
+461,Bazoumana Touré,Touré,Newcastle,MID,5.6,12,0.2,1.7,132,1,0,0,0,0.1,13.4,a,100.0,2.14,0.04,0.457
+462,Sean Steur,Steur,Newcastle,MID,4.6,14,0.0,1.6,372,0,0,2,0,0.0,14.0,a,100.0,3.04,0.0,0.391
+463,Nick Woltemade,Woltemade,Newcastle,FWD,5.9,4,0.0,4.0,19,0,1,0,0,0.4,4.0,u,0.0,0.68,0.0,0.314
+464,Yoane Wissa,Wissa,Newcastle,FWD,5.7,25,0.3,1.7,776,1,1,2,2,5.4,38.0,a,100.0,4.39,0.05,0.531
+465,William Osula,Osula,Newcastle,FWD,5.8,31,1.0,2.4,679,1,2,3,3,0.4,26.3,a,100.0,5.34,0.17,0.599
+466,Sean Neave,Neave,Newcastle,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.3,0.0,u,0.0,0.0,0.0,0.178
+559,Aladji Bamba,Bamba,Newcastle,MID,4.7,8,0.7,1.0,105,0,0,0,0,0.1,3.1,a,,1.7,0.15,0.484
+567,Lukás Hornícek,Horníček,Newcastle,GKP,5.0,59,2.8,3.3,1620,0,0,4,4,1.2,44.5,a,,11.8,0.56,0.865
+593,Amar Dedic,Dedić,Newcastle,DEF,4.3,31,0.2,2.4,811,0,2,2,4,0.7,29.6,a,100.0,7.21,0.05,0.612
+609,Leo Shahar,Shahar,Newcastle,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+634,Matias Fernandez-Pardo,Fernandez-Pardo,Newcastle,FWD,5.8,33,4.2,3.0,649,3,0,1,4,0.7,38.7,a,100.0,5.69,0.72,0.741
+659,Mason Miley,Miley,Newcastle,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+663,Miodrag Pivas,Pivas,Newcastle,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+664,Vakhtang Salia,Salia,Newcastle,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.178
+665,Michael Mills,Mills,Newcastle,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+666,Kyran Thompson,Thompson,Newcastle,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+681,Afner Bernardinho Cá,Bernardinho Cá,Newcastle,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+167,Liam Delap,Delap,Nott'm Forest,FWD,5.3,63,4.7,3.9,1240,6,2,2,10,2.5,69.8,a,100.0,11.89,0.89,0.925
+201,Daniel Muñoz Mejía,Muñoz,Nott'm Forest,DEF,5.2,37,2.7,2.3,1212,0,2,1,2,3.4,67.2,d,75.0,7.12,0.52,0.746
+467,Matz Sels,Sels,Nott'm Forest,GKP,4.9,41,2.5,2.3,1620,0,0,2,0,1.2,30.9,a,,8.37,0.51,0.772
+468,John Victor Maciel Furtado,John,Nott'm Forest,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+469,Neco Williams,N.Williams,Nott'm Forest,DEF,4.7,50,2.3,2.8,1443,1,2,2,1,3.9,64.6,a,100.0,10.64,0.49,0.826
+470,Felipe Rodrigues da Silva,Morato,Nott'm Forest,DEF,5.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+471,Nikola Milenković,Milenković,Nott'm Forest,DEF,5.4,24,1.3,2.2,924,0,1,1,0,0.7,24.9,a,100.0,4.44,0.24,0.596
+472,Murillo Costa dos Santos,Murillo,Nott'm Forest,DEF,5.5,55,2.8,3.2,1529,0,1,2,3,1.7,65.1,a,100.0,10.0,0.51,0.815
+473,Ola Aina,Aina,Nott'm Forest,DEF,4.0,11,0.2,1.4,450,0,0,1,0,1.0,16.2,a,,2.75,0.05,0.486
+474,Jair Paula da Cunha Filho,Jair Cunha,Nott'm Forest,DEF,4.4,42,2.5,2.6,1409,1,0,2,1,0.3,47.8,a,100.0,9.55,0.57,0.822
+475,Nicolò Savona,Savona,Nott'm Forest,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+476,Omar Richards,O.Richards,Nott'm Forest,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.2,0.0,a,,0.0,0.0,0.178
+477,Zach Abbott,Abbott,Nott'm Forest,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+478,Luca Netz,Netz,Nott'm Forest,DEF,4.4,10,0.8,1.0,350,0,0,0,0,0.0,12.8,a,,2.27,0.18,0.517
+479,Tyler Bindon,Bindon,Nott'm Forest,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+480,Morgan Gibbs-White,Gibbs-White,Nott'm Forest,MID,7.9,80,4.3,4.7,1530,4,4,2,12,12.5,136.0,a,100.0,10.13,0.54,0.826
+482,Callum Hudson-Odoi,Hudson-Odoi,Nott'm Forest,MID,5.7,6,0.3,0.9,89,0,0,0,0,0.1,5.9,a,100.0,1.05,0.05,0.431
+483,Dan Ndoye,Ndoye,Nott'm Forest,MID,5.4,55,4.0,3.2,961,4,1,2,5,0.5,66.1,d,75.0,10.19,0.74,0.87
+484,Omari Hutchinson,Hutchinson,Nott'm Forest,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+485,Dilane Bakwa,Bakwa,Nott'm Forest,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+486,James McAtee,McAtee,Nott'm Forest,MID,5.5,38,0.5,2.7,1099,0,0,2,1,0.1,58.5,a,100.0,6.91,0.09,0.62
+487,Nicolás Domínguez,Dominguez,Nott'm Forest,MID,4.7,4,0.0,2.0,74,0,0,1,0,0.0,1.4,a,100.0,0.85,0.0,0.324
+488,Ibrahim Sangaré,I.Sangaré,Nott'm Forest,MID,4.6,22,2.5,1.7,481,0,1,0,2,0.3,18.9,a,100.0,4.78,0.54,0.682
+489,Ryan Yates,Yates,Nott'm Forest,MID,4.3,20,2.5,2.2,388,1,0,0,3,1.0,16.7,a,100.0,4.65,0.58,0.692
+490,Chris Wood,Wood,Nott'm Forest,FWD,5.6,13,0.5,1.0,204,0,0,0,0,0.6,8.0,a,100.0,2.32,0.09,0.492
+491,Igor Jesus Maciel da Cruz,Igor Jesus,Nott'm Forest,FWD,5.6,27,1.3,2.1,646,2,0,1,2,1.1,38.9,a,100.0,4.82,0.23,0.601
+493,Arnaud Kalimuendo,Kalimuendo,Nott'm Forest,FWD,5.3,5,0.2,1.0,67,0,0,0,0,0.0,1.0,a,,0.94,0.04,0.416
+558,Xaver Schlager,Schlager,Nott'm Forest,MID,4.9,55,3.0,3.1,1315,0,2,2,0,0.1,49.4,a,100.0,11.22,0.61,0.867
+581,Ousmane Diomande,Diomande,Nott'm Forest,DEF,5.3,26,2.7,2.6,793,0,0,1,0,0.5,24.4,d,75.0,4.91,0.51,0.679
+590,Steven Benda,Benda,Nott'm Forest,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+679,Grady McDonnell,McDonnell,Nott'm Forest,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+112,Jan Paul van Hecke,Van Hecke,Spurs,DEF,5.1,86,2.7,5.1,1485,2,0,7,8,19.1,96.5,a,100.0,16.86,0.53,0.911
+147,Tosin Adarabioyo,Tosin,Spurs,DEF,4.3,3,0.0,1.0,120,0,0,0,0,0.1,3.9,i,0.0,0.7,0.0,0.316
+401,Omar Marmoush,Marmoush,Spurs,FWD,7.0,42,2.5,2.6,934,2,1,6,5,1.5,45.0,n,0.0,6.0,0.36,0.67
+403,Sávio Moreira de Oliveira,Sávio,Spurs,MID,6.4,11,0.0,2.2,355,0,0,2,0,0.2,34.6,i,0.0,1.72,0.0,0.35
+455,Sandro Tonali,Tonali,Spurs,MID,5.1,46,1.5,3.1,1327,0,1,6,2,1.3,68.2,d,75.0,9.02,0.29,0.735
+494,Guglielmo Vicario,Vicario,Spurs,GKP,4.5,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+495,Brandon Austin,Austin,Spurs,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.8,0.0,i,0.0,0.0,0.0,0.178
+496,Antonín Kinský,Kinsky,Spurs,GKP,4.5,74,3.5,4.1,1620,0,0,7,5,16.2,40.7,a,,16.44,0.78,0.958
+497,Martin Dubravka,Dubravka,Spurs,GKP,3.8,0,0.0,0.0,0,0,0,0,0,12.3,0.0,i,0.0,0.0,0.0,0.178
+498,Marcos Senesi Barón,Senesi,Spurs,DEF,5.6,15,0.3,2.5,369,0,0,1,0,2.6,16.8,a,,2.68,0.05,0.485
+499,Pedro Porro Sauceda,Pedro Porro,Spurs,DEF,5.3,37,1.7,2.8,915,0,1,4,3,5.0,45.9,a,100.0,6.98,0.32,0.688
+500,Cristian Romero,Romero,Spurs,DEF,5.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+502,Andrew Robertson,Robertson,Spurs,DEF,4.3,61,1.8,3.8,1090,0,4,4,5,2.9,72.3,a,100.0,14.19,0.42,0.86
+503,Micky van de Ven,Van de Ven,Spurs,DEF,5.0,52,2.7,3.2,1366,0,0,6,3,3.6,45.3,a,100.0,10.4,0.54,0.836
+505,Djed Spence,Spence,Spurs,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.2,0.0,u,0.0,0.0,0.0,0.178
+506,Destiny Udogie,Udogie,Spurs,DEF,4.4,29,2.0,2.6,451,0,0,3,0,0.3,15.6,a,100.0,6.59,0.45,0.714
+507,Ashley Phillips,Phillips,Spurs,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+508,Ben Davies,Davies,Spurs,DEF,3.8,8,0.0,4.0,22,1,0,0,0,0.9,4.5,a,,2.11,0.0,0.365
+509,Jun'ai Byfield,Byfield,Spurs,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+510,James Rowswell,Rowswell,Spurs,DEF,3.9,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+511,João Victor de Souza Menezes,Souza,Spurs,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+512,Mohammed Kudus,Kudus,Spurs,MID,6.3,53,3.3,3.3,1092,1,4,6,5,1.0,78.8,d,75.0,8.41,0.52,0.778
+513,Xavi Simons,Xavi,Spurs,MID,5.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+514,Mathys Tel,Tel,Spurs,MID,5.6,33,1.5,2.8,653,1,1,3,4,0.2,41.7,a,100.0,5.89,0.27,0.636
+515,James Maddison,Maddison,Spurs,MID,6.3,55,3.8,4.2,655,5,0,4,9,2.1,70.1,a,100.0,8.73,0.6,0.805
+516,Rodrigo Bentancur,Bentancur,Spurs,MID,5.4,22,1.0,2.0,721,0,0,3,0,0.1,29.3,a,100.0,4.07,0.19,0.572
+517,Wilson Odobert,Odobert,Spurs,MID,5.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+518,Pape Matar Sarr,P.M.Sarr,Spurs,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+519,Conor Gallagher,Gallagher,Spurs,MID,5.2,21,0.3,1.6,516,1,0,2,0,0.1,30.5,a,,4.04,0.06,0.531
+520,Lucas Bergvall,Bergvall,Spurs,MID,5.3,19,2.0,1.9,322,1,0,1,1,0.1,11.8,a,100.0,3.58,0.38,0.602
+521,Dejan Kulusevski,Kulusevski,Spurs,MID,6.5,10,0.8,1.0,83,0,0,0,0,0.0,10.4,a,100.0,1.54,0.12,0.47
+522,Archie Gray,Gray,Spurs,MID,4.8,40,1.7,2.5,1064,1,0,3,0,0.2,36.8,a,,8.33,0.35,0.727
+523,Mikey Moore,Moore,Spurs,MID,5.0,3,0.0,1.5,89,0,0,0,0,0.0,7.5,u,0.0,0.6,0.0,0.31
+524,Callum Olusesi,Olusesi,Spurs,MID,4.3,0,0.0,0.0,0,0,0,0,0,0.6,0.0,a,,0.0,0.0,0.178
+525,Mateus Fernandes,Fernandes,Spurs,MID,5.5,43,2.3,2.7,964,0,1,6,0,0.6,48.8,a,,7.82,0.42,0.731
+526,Dominic Solanke-Mitchell,Solanke,Spurs,FWD,5.8,40,1.5,2.4,1016,2,1,5,2,1.0,68.7,a,,6.9,0.26,0.664
+527,Richarlison de Andrade,Richarlison,Spurs,FWD,5.9,2,0.0,2.0,67,0,0,0,0,0.5,0.2,u,0.0,0.34,0.0,0.297
+528,Dane Scarlett,Scarlett,Spurs,FWD,4.5,0,0.0,0.0,0,0,0,0,0,0.6,0.0,u,0.0,0.0,0.0,0.178
+578,Mykhailo Mudryk,Mudryk,Spurs,MID,5.2,1,0.0,1.0,16,0,0,0,0,0.0,0.1,i,0.0,0.19,0.0,0.275
+601,Luca Williams-Barnett,Williams-Barnett,Spurs,MID,4.4,26,1.7,2.9,430,1,1,2,3,0.5,34.1,a,100.0,5.91,0.39,0.668
+671,Luca Gunter,Gunter,Spurs,GKP,3.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+689,Jacob Knightbridge,Knightbridge,Spurs,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+501,Kevin Danso,Danso,Sunderland,DEF,5.0,28,4.5,2.5,916,1,0,2,0,0.2,38.6,a,100.0,5.6,0.9,0.763
+529,Robin Roefs,Roefs,Sunderland,GKP,4.8,70,4.2,3.9,1620,0,0,6,9,2.2,35.2,a,,14.58,0.88,0.959
+530,Anthony Patterson,Patterson,Sunderland,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+531,Melker Ellborg,Ellborg,Sunderland,GKP,4.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,a,,0.0,0.0,0.178
+532,Daniel Ballard,Ballard,Sunderland,DEF,4.7,16,0.3,2.3,477,0,0,1,0,0.7,16.3,a,100.0,3.4,0.06,0.511
+533,Nordi Mukiele,Mukiele,Sunderland,DEF,5.3,67,4.8,4.2,1400,1,1,5,3,1.7,74.4,a,100.0,12.64,0.91,0.939
+534,Trai Hume,Hume,Sunderland,DEF,4.2,68,6.0,4.0,1360,1,4,6,4,3.7,60.6,a,,16.19,1.43,0.986
+535,Omar Alderete,Alderete,Sunderland,DEF,4.7,1,0.0,0.2,209,0,0,0,0,0.1,4.5,d,75.0,0.21,0.0,0.279
+536,Reinildo Mandava,Reinildo,Sunderland,DEF,4.4,49,3.3,2.9,1512,0,0,6,0,0.2,43.8,a,100.0,11.14,0.75,0.892
+537,Jenson Seelt,Seelt,Sunderland,DEF,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+538,Leo Fuhr Hjelde,Hjelde,Sunderland,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+539,Luke O'Nien,O'Nien,Sunderland,DEF,3.9,59,5.0,4.5,1087,1,2,5,2,3.4,43.3,a,,15.13,1.28,0.978
+540,Arthur Masuaku,Masuaku,Sunderland,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
+541,Thomas Meunier,Meunier,Sunderland,DEF,4.4,25,0.2,2.3,724,0,1,3,0,0.2,23.5,d,25.0,5.68,0.05,0.564
+542,Enzo Le Fée,E.Le Fée,Sunderland,MID,5.6,51,0.2,3.9,1040,3,1,4,5,1.5,65.6,a,100.0,9.11,0.04,0.655
+543,Habib Diarra,Diarra,Sunderland,MID,5.3,13,1.0,1.9,240,0,1,1,0,0.0,6.8,d,50.0,2.45,0.19,0.525
+544,Granit Xhaka,Xhaka,Sunderland,MID,5.2,33,0.0,3.3,813,0,1,2,5,1.5,48.9,i,0.0,6.35,0.0,0.492
+545,Noah Sadiki,Sadiki,Sunderland,MID,4.7,51,3.5,3.0,1402,1,0,6,3,0.3,51.3,a,100.0,10.85,0.74,0.886
+546,Simon Adingra,Adingra,Sunderland,MID,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,u,0.0,0.0,0.0,0.178
+547,Romaine Mundle,Mundle,Sunderland,MID,4.8,1,0.0,1.0,1,0,0,0,0,0.0,2.5,i,0.0,0.21,0.0,0.279
+548,Chris Rigg,Rigg,Sunderland,MID,4.7,18,1.5,1.8,520,0,0,2,0,0.0,18.4,d,50.0,3.83,0.32,0.595
+549,Chemsdine Talbi,Talbi,Sunderland,MID,5.2,17,1.0,1.9,501,0,0,3,0,0.1,11.6,i,0.0,3.27,0.19,0.547
+550,Djiamgone Jocelin Ta Bi,Jocelin.T,Sunderland,MID,4.9,4,0.3,1.0,108,0,0,0,0,0.0,2.3,a,,0.82,0.06,0.431
+551,Nilson Angulo,N.Angulo,Sunderland,MID,4.9,40,2.8,2.5,847,2,1,3,3,0.1,39.0,a,100.0,8.16,0.57,0.782
+552,Brian Brobbey,Brobbey,Sunderland,FWD,5.6,33,0.2,3.7,664,3,1,3,3,3.0,41.5,i,0.0,5.89,0.04,0.558
+553,Wilson Isidor,Isidor,Sunderland,FWD,5.3,45,3.7,3.0,718,3,2,2,6,0.7,30.2,a,100.0,8.49,0.7,0.816
+612,Dayann Méthalie,Methalie,Sunderland,DEF,4.5,1,0.2,0.3,108,0,0,0,0,0.0,2.8,d,50.0,0.22,0.04,0.373
+613,Jules Ahoka,Ahoka,Sunderland,MID,4.4,33,3.5,3.3,831,0,0,4,0,0.4,26.9,a,,7.5,0.8,0.812
+646,Malick Fofana,Fofana,Sunderland,MID,5.3,7,0.2,1.0,195,0,0,0,0,0.0,10.9,a,,1.32,0.04,0.427
+651,Juan Angulo,J.Angulo,Sunderland,FWD,4.4,2,0.2,1.0,10,0,0,0,0,0.6,0.1,a,,0.45,0.05,0.403
+668,Tymur Tutierov,Tutierov,Sunderland,MID,4.6,13,1.8,2.2,314,0,1,1,0,0.0,7.0,a,,2.83,0.39,0.585
+673,Alan Browne,Browne,Sunderland,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,i,0.0,0.0,0.0,0.178
+675,Tom Proctor,Proctor,Sunderland,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+677,Jenson Jones,Jones,Sunderland,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+685,Jack Whittaker,Whittaker,Sunderland,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+694,Ben Kindon,Kindon,Sunderland,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
+695,Felix Scott,Scott,Sunderland,MID,4.5,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,,0.0,0.0,0.178
