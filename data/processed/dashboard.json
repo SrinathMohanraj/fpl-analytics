@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:41:40.642300+00:00",
+  "generated_at": "2027-01-01T10:43:47.366886+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 18,
@@ -432,16 +432,6 @@
       "value_score": 0.993
     },
     {
-      "web_name": "Barnes",
-      "team_name": "Newcastle",
-      "position": "MID",
-      "price_m": 6.8,
-      "total_points": 115,
-      "form": 9.2,
-      "points_per_million": 16.91,
-      "value_score": 0.991
-    },
-    {
       "web_name": "Vuskovic",
       "team_name": "Brighton",
       "position": "DEF",
@@ -452,6 +442,16 @@
       "value_score": 0.991
     },
     {
+      "web_name": "Barnes",
+      "team_name": "Newcastle",
+      "position": "MID",
+      "price_m": 6.8,
+      "total_points": 115,
+      "form": 9.2,
+      "points_per_million": 16.91,
+      "value_score": 0.991
+    },
+    {
       "web_name": "Elvedi",
       "team_name": "Leeds",
       "position": "DEF",
@@ -459,6 +459,16 @@
       "total_points": 75,
       "form": 6.2,
       "points_per_million": 16.3,
+      "value_score": 0.986
+    },
+    {
+      "web_name": "Hume",
+      "team_name": "Sunderland",
+      "position": "DEF",
+      "price_m": 4.2,
+      "total_points": 68,
+      "form": 6.0,
+      "points_per_million": 16.19,
       "value_score": 0.986
     },
     {
@@ -482,16 +492,6 @@
       "value_score": 0.986
     },
     {
-      "web_name": "Hume",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 4.2,
-      "total_points": 68,
-      "form": 6.0,
-      "points_per_million": 16.19,
-      "value_score": 0.986
-    },
-    {
       "web_name": "Ajayi",
       "team_name": "Hull City",
       "position": "DEF",
@@ -502,16 +502,6 @@
       "value_score": 0.985
     },
     {
-      "web_name": "Silva",
-      "team_name": "Bournemouth",
-      "position": "DEF",
-      "price_m": 5.3,
-      "total_points": 85,
-      "form": 5.5,
-      "points_per_million": 16.04,
-      "value_score": 0.978
-    },
-    {
       "web_name": "O'Nien",
       "team_name": "Sunderland",
       "position": "DEF",
@@ -519,6 +509,16 @@
       "total_points": 59,
       "form": 5.0,
       "points_per_million": 15.13,
+      "value_score": 0.978
+    },
+    {
+      "web_name": "Silva",
+      "team_name": "Bournemouth",
+      "position": "DEF",
+      "price_m": 5.3,
+      "total_points": 85,
+      "form": 5.5,
+      "points_per_million": 16.04,
       "value_score": 0.978
     },
     {
@@ -532,16 +532,6 @@
       "value_score": 0.977
     },
     {
-      "web_name": "Egan",
-      "team_name": "Hull City",
-      "position": "DEF",
-      "price_m": 3.9,
-      "total_points": 62,
-      "form": 4.0,
-      "points_per_million": 15.9,
-      "value_score": 0.976
-    },
-    {
       "web_name": "Trafford",
       "team_name": "Leeds",
       "position": "GKP",
@@ -549,6 +539,16 @@
       "total_points": 91,
       "form": 4.7,
       "points_per_million": 17.17,
+      "value_score": 0.976
+    },
+    {
+      "web_name": "Egan",
+      "team_name": "Hull City",
+      "position": "DEF",
+      "price_m": 3.9,
+      "total_points": 62,
+      "form": 4.0,
+      "points_per_million": 15.9,
       "value_score": 0.976
     }
   ],
