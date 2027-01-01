@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:00:59.303664+00:00",
+  "generated_at": "2027-01-01T02:09:54.095970+00:00",
   "entry_id": 1702239,
   "current_gameweek": 18,
   "available_leagues": [
@@ -7,36 +7,36 @@
       "id": 16,
       "name": "Man Utd",
       "private": false,
-      "rank": 68208,
-      "size": 1863328
+      "rank": 69463,
+      "size": 1863383
     },
     {
       "id": 120,
       "name": "India",
       "private": false,
-      "rank": 9645,
-      "size": 254793
+      "rank": 9785,
+      "size": 254790
     },
     {
       "id": 276,
       "name": "Gameweek 1",
       "private": false,
-      "rank": 357901,
-      "size": 8881398
+      "rank": 365407,
+      "size": 8881337
     },
     {
       "id": 314,
       "name": "Overall",
       "private": false,
-      "rank": 358010,
-      "size": 11442942
+      "rank": 365520,
+      "size": 11442825
     },
     {
       "id": 322,
       "name": "Top 10% 25/26 League",
       "private": false,
-      "rank": 202753,
-      "size": 1225196
+      "rank": 205516,
+      "size": 1225184
     },
     {
       "id": 26756,
@@ -49,22 +49,22 @@
       "id": 431170,
       "name": "Adobe Express Badge League",
       "private": false,
-      "rank": 115540,
-      "size": 3057896
+      "rank": 118048,
+      "size": 3058465
     },
     {
       "id": 1234984,
       "name": "Jio Star League",
       "private": false,
-      "rank": 9645,
-      "size": 254793
+      "rank": 9785,
+      "size": 254790
     },
     {
       "id": 2430021,
       "name": "Second Chance",
       "private": false,
-      "rank": 1368985,
-      "size": 11442942
+      "rank": 1408315,
+      "size": 11442825
     }
   ],
   "leagues": [
@@ -1880,9 +1880,9 @@
           "is_me": false,
           "rank": 10,
           "last_rank": 13,
-          "total": 993,
-          "gw_points": 71,
-          "gap_to_me": 162,
+          "total": 999,
+          "gw_points": 77,
+          "gap_to_me": 156,
           "transfer_cost": 0,
           "chip": "",
           "captain": "Wirtz",
@@ -1991,6 +1991,16 @@
                 "season_points": 115
               },
               {
+                "player_id": 330,
+                "name": "Bogle",
+                "team": "LEE",
+                "starter": true,
+                "captain": false,
+                "gw_points": 6,
+                "counted": 6,
+                "season_points": 91
+              },
+              {
                 "player_id": 53,
                 "name": "Manzambi",
                 "team": "AVL",
@@ -2031,26 +2041,6 @@
                 "season_points": 66
               },
               {
-                "player_id": 8,
-                "name": "Calafiori",
-                "team": "ARS",
-                "starter": true,
-                "captain": false,
-                "gw_points": 0,
-                "counted": 0,
-                "season_points": 65
-              },
-              {
-                "player_id": 330,
-                "name": "Bogle",
-                "team": "LEE",
-                "starter": false,
-                "captain": false,
-                "gw_points": 6,
-                "counted": 0,
-                "season_points": 91
-              },
-              {
                 "player_id": 68,
                 "name": "Tavernier",
                 "team": "BOU",
@@ -2069,6 +2059,16 @@
                 "gw_points": 3,
                 "counted": 0,
                 "season_points": 82
+              },
+              {
+                "player_id": 8,
+                "name": "Calafiori",
+                "team": "ARS",
+                "starter": false,
+                "captain": false,
+                "gw_points": 0,
+                "counted": 0,
+                "season_points": 65
               }
             ],
             "multiplier_diffs": [
@@ -2092,7 +2092,7 @@
               }
             ],
             "shared": 6,
-            "gw_swing": -12
+            "gw_swing": -18
           }
         },
         {
