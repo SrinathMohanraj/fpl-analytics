@@ -1,18 +1,37 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "71a7cf9957da58dc910e",
   "position": {
     "x": 24,
     "y": 92,
-    "z": 2000,
+    "z": 1000,
     "height": 616,
     "width": 900,
-    "tabOrder": 2000
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "pivotTable",
     "query": {
       "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_gameweek"
+                    }
+                  },
+                  "Property": "gameweek"
+                }
+              },
+              "queryRef": "dim_gameweek.gameweek",
+              "nativeQueryRef": "gameweek",
+              "active": true
+            }
+          ]
+        },
         "Rows": {
           "projections": [
             {
@@ -28,25 +47,8 @@
               },
               "queryRef": "dim_team.short_name",
               "nativeQueryRef": "short_name",
+              "active": true,
               "displayName": "Team"
-            }
-          ]
-        },
-        "Columns": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_gameweek"
-                    }
-                  },
-                  "Property": "gameweek"
-                }
-              },
-              "queryRef": "dim_gameweek.gameweek",
-              "nativeQueryRef": "gameweek"
             }
           ]
         },

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "b3b29dd35e4c7bd93c1f",
   "position": {
     "x": 24,
     "y": 220,
-    "z": 2001,
+    "z": 4000,
     "height": 488,
     "width": 402,
-    "tabOrder": 2001
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "lineChart",
@@ -27,7 +27,26 @@
                 }
               },
               "queryRef": "dim_gameweek.gameweek",
-              "nativeQueryRef": "gameweek"
+              "nativeQueryRef": "gameweek",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_league_entry"
+                    }
+                  },
+                  "Property": "entry_name"
+                }
+              },
+              "queryRef": "dim_league_entry.entry_name",
+              "nativeQueryRef": "entry_name"
             }
           ]
         },
@@ -47,24 +66,6 @@
               "queryRef": "_Measures.League Rank",
               "nativeQueryRef": "League Rank",
               "displayName": "League rank"
-            }
-          ]
-        },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_league_entry"
-                    }
-                  },
-                  "Property": "entry_name"
-                }
-              },
-              "queryRef": "dim_league_entry.entry_name",
-              "nativeQueryRef": "entry_name"
             }
           ]
         }

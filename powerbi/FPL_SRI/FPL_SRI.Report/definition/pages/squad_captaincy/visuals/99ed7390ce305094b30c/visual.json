@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "99ed7390ce305094b30c",
   "position": {
     "x": 24,
     "y": 220,
-    "z": 2000,
+    "z": 4000,
     "height": 230,
     "width": 610,
-    "tabOrder": 2000
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_gameweek.gameweek",
-              "nativeQueryRef": "gameweek"
+              "nativeQueryRef": "gameweek",
+              "active": true
             }
           ]
         },

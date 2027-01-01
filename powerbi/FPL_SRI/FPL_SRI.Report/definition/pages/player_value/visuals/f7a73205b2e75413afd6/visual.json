@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f7a73205b2e75413afd6",
   "position": {
     "x": 24,
     "y": 92,
-    "z": 2000,
+    "z": 3000,
     "height": 616,
     "width": 760,
-    "tabOrder": 2000
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "scatterChart",
@@ -28,6 +28,7 @@
               },
               "queryRef": "dim_player.Player Label",
               "nativeQueryRef": "Player Label",
+              "active": true,
               "displayName": "Player"
             }
           ]
@@ -51,6 +52,25 @@
             }
           ]
         },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Starts (min starts)"
+                }
+              },
+              "queryRef": "_Measures.Starts (min starts)",
+              "nativeQueryRef": "Starts (min starts)",
+              "displayName": "Starts"
+            }
+          ]
+        },
         "X": {
           "projections": [
             {
@@ -66,6 +86,7 @@
               },
               "queryRef": "_Measures.Price (min starts)",
               "nativeQueryRef": "Price (min starts)",
+              "active": true,
               "displayName": "Price (£m)"
             }
           ]
@@ -86,25 +107,6 @@
               "queryRef": "_Measures.Points per 90 (min starts)",
               "nativeQueryRef": "Points per 90 (min starts)",
               "displayName": "Points per 90"
-            }
-          ]
-        },
-        "Size": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
-                  "Property": "Starts (min starts)"
-                }
-              },
-              "queryRef": "_Measures.Starts (min starts)",
-              "nativeQueryRef": "Starts (min starts)",
-              "displayName": "Starts"
             }
           ]
         }

@@ -1,6 +1,15 @@
 {
   "name": "FPL_SRI",
-  "dataColors": ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#4a3aa7", "#e34948"],
+  "dataColors": [
+    "#2a78d6",
+    "#eb6834",
+    "#1baf7a",
+    "#eda100",
+    "#e87ba4",
+    "#008300",
+    "#4a3aa7",
+    "#e34948"
+  ],
   "background": "#fcfcfb",
   "foreground": "#0b0b0b",
   "tableAccent": "#2a78d6",
@@ -11,16 +20,45 @@
   "center": "#f0efec",
   "minimum": "#cde2fb",
   "textClasses": {
-    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#0b0b0b" },
-    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#52514e" },
-    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#0b0b0b" },
-    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#52514e" }
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#0b0b0b"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#52514e"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#0b0b0b"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#52514e"
+    }
   },
   "visualStyles": {
     "*": {
       "*": {
-        "gridline": [{ "color": { "solid": { "color": "#e1e0d9" } }, "show": true }],
-        "border": [{ "show": false }]
+        "gridline": [
+          {
+            "color": {
+              "solid": {
+                "color": "#e1e0d9"
+              }
+            },
+            "show": true
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
       }
     }
   }

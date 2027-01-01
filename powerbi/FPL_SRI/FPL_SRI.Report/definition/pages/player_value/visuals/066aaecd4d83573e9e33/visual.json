@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "066aaecd4d83573e9e33",
   "position": {
     "x": 1000,
@@ -28,6 +28,7 @@
               },
               "queryRef": "dim_player.position",
               "nativeQueryRef": "position",
+              "active": true,
               "displayName": "Position"
             }
           ]

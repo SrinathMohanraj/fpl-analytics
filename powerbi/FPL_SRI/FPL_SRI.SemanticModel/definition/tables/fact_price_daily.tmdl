@@ -10,6 +10,8 @@ table fact_price_daily
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column gameweek
 		dataType: int64
 		formatString: 0
@@ -101,3 +103,4 @@ table fact_price_daily
 				    Typed
 
 	annotation PBI_ResultType = Table
+

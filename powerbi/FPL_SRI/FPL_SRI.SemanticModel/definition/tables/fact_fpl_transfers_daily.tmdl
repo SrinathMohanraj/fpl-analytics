@@ -10,6 +10,8 @@ table fact_fpl_transfers_daily
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column gameweek
 		dataType: double
 		formatString: 0.0
@@ -109,3 +111,4 @@ table fact_fpl_transfers_daily
 				    Typed
 
 	annotation PBI_ResultType = Table
+

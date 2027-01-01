@@ -27,6 +27,8 @@ table dim_gameweek
 
 		annotation SummarizationSetBy = Automatic
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column finished
 		dataType: boolean
 		lineageTag: b18b101a-47e4-5552-8343-9e9d9fea5727
@@ -59,3 +61,4 @@ table dim_gameweek
 				    Typed
 
 	annotation PBI_ResultType = Table
+

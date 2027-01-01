@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.6.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "99eeb138973e6315f987",
   "position": {
     "x": 776,
     "y": 220,
-    "z": 2001,
+    "z": 6000,
     "height": 488,
     "width": 480,
-    "tabOrder": 2001
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "fact_captain_backtest.gameweek",
-              "nativeQueryRef": "gameweek"
+              "nativeQueryRef": "gameweek",
+              "active": true
             }
           ]
         },
