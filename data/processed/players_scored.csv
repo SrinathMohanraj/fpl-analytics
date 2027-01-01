@@ -68,7 +68,7 @@ id,full_name,web_name,team_name,position,price_m,total_points,form,points_per_ga
 57,Đorđe Petrović,Petrović,Bournemouth,GKP,4.5,58,3.3,3.2,1620,0,0,6,0,3.9,29.4,a,,12.89,0.73,0.918
 58,Fraser Forster,Forster,Bournemouth,GKP,3.9,0,0.0,0.0,0,0,0,0,0,2.8,0.0,a,,0.0,0.0,0.178
 59,Will Dennis,Dennis,Bournemouth,GKP,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
-60,James Hill,Hill,Bournemouth,DEF,6.0,86,4.3,4.8,1574,1,2,5,7,11.3,71.8,d,75.0,14.33,0.72,0.934
+60,James Hill,Hill,Bournemouth,DEF,6.0,86,4.3,4.8,1574,1,2,5,7,11.2,71.8,d,75.0,14.33,0.72,0.934
 61,Adrien Truffert,Truffert,Bournemouth,DEF,5.4,49,1.5,2.9,1513,0,1,5,3,2.5,61.7,a,100.0,9.07,0.28,0.735
 62,Bafodé Diakité,Diakité,Bournemouth,DEF,4.9,8,0.3,1.0,102,0,0,0,0,0.1,3.7,a,,1.63,0.06,0.454
 63,Veljko Milosavljevic,Milosavljević,Bournemouth,DEF,4.9,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
@@ -76,7 +76,7 @@ id,full_name,web_name,team_name,position,price_m,total_points,form,points_per_ga
 65,Julián Araujo Zúñiga,J.Araujo,Bournemouth,DEF,4.4,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
 66,Julio Soler Barreto,Soler,Bournemouth,DEF,4.0,10,1.5,3.3,105,0,0,1,2,0.2,4.7,a,100.0,2.5,0.38,0.576
 67,Rayan Vitor Simplício Rocha,Rayan,Bournemouth,MID,6.3,48,2.2,2.7,1436,1,0,6,0,1.5,86.3,a,,7.62,0.35,0.711
-68,Marcus Tavernier,Tavernier,Bournemouth,MID,6.6,87,1.8,4.8,1391,6,1,5,17,23.2,131.9,a,,13.18,0.27,0.812
+68,Marcus Tavernier,Tavernier,Bournemouth,MID,6.6,87,1.8,4.8,1391,6,1,5,17,23.1,131.9,a,,13.18,0.27,0.812
 69,Alex Scott,Scott,Bournemouth,MID,5.9,44,1.7,3.4,880,1,3,2,5,2.0,59.0,a,100.0,7.46,0.29,0.692
 70,Justin Kluivert,Kluivert,Bournemouth,MID,5.9,68,4.2,4.5,1010,4,4,7,5,1.2,97.6,a,100.0,11.53,0.71,0.892
 71,Lewis Cook,Cook,Bournemouth,MID,4.8,24,0.7,1.7,548,0,1,5,0,0.1,19.7,a,,5.0,0.15,0.584
@@ -114,7 +114,7 @@ id,full_name,web_name,team_name,position,price_m,total_points,form,points_per_ga
 100,Fábio Freitas Gouveia Carvalho,Carvalho,Brentford,MID,5.0,23,1.8,3.3,30,3,1,0,0,0.0,26.6,a,100.0,4.6,0.36,0.632
 102,Yehor Yarmoliuk,Yarmoliuk,Brentford,MID,4.6,28,1.5,1.9,711,1,2,2,1,0.3,32.8,a,100.0,6.09,0.33,0.665
 103,Josh Dasilva,Dasilva,Brentford,MID,4.8,0,0.0,0.0,0,0,0,0,0,0.0,0.0,a,100.0,0.0,0.0,0.178
-105,Jaidon Anthony,Anthony,Brentford,MID,5.9,67,4.5,3.9,1123,3,4,6,6,0.7,95.1,a,,11.36,0.76,0.899
+105,Jaidon Anthony,Anthony,Brentford,MID,5.9,67,4.5,3.9,1123,3,4,6,6,0.8,95.1,a,,11.36,0.76,0.899
 106,Igor Thiago Nascimento Rodrigues,Thiago,Brentford,FWD,8.0,63,5.5,4.2,1264,4,6,5,9,13.6,85.0,a,100.0,7.88,0.69,0.8
 107,Kaye Furo,Furo,Brentford,FWD,4.4,0,0.0,0.0,0,0,0,0,0,0.4,0.0,a,100.0,0.0,0.0,0.178
 108,Callum Wilson,Wilson,Brentford,FWD,5.3,20,0.0,2.2,199,2,0,1,3,0.2,23.6,i,0.0,3.77,0.0,0.412
@@ -457,7 +457,7 @@ id,full_name,web_name,team_name,position,price_m,total_points,form,points_per_ga
 363,Giovanni Leoni,Leoni,Liverpool,DEF,3.9,1,0.2,1.0,1,0,0,0,0,0.0,0.1,a,100.0,0.26,0.05,0.393
 364,Kostas Tsimikas,Tsimikas,Liverpool,DEF,4.8,8,0.7,1.1,212,0,0,0,0,0.1,12.2,a,,1.67,0.15,0.482
 365,Calvin Ramsay,Ramsay,Liverpool,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
-366,Florian Wirtz,Wirtz,Liverpool,MID,8.1,105,6.3,5.8,1430,4,10,6,15,38.1,173.8,a,100.0,12.96,0.78,0.93
+366,Florian Wirtz,Wirtz,Liverpool,MID,8.1,105,6.3,5.8,1430,4,10,6,15,38.2,173.8,a,100.0,12.96,0.78,0.93
 367,Cody Gakpo,Gakpo,Liverpool,MID,7.0,58,3.0,5.8,778,3,3,5,8,5.1,73.2,d,75.0,8.29,0.43,0.747
 368,Dominik Szoboszlai,Szoboszlai,Liverpool,MID,6.9,78,5.0,4.9,1278,3,4,6,10,17.7,127.3,a,100.0,11.3,0.72,0.889
 369,Rio Ngumoha,Ngumoha,Liverpool,MID,5.7,34,1.8,2.1,561,1,2,1,2,0.7,50.2,a,,5.96,0.32,0.658
@@ -599,7 +599,7 @@ id,full_name,web_name,team_name,position,price_m,total_points,form,points_per_ga
 477,Zach Abbott,Abbott,Nott'm Forest,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
 478,Luca Netz,Netz,Nott'm Forest,DEF,4.4,10,0.8,1.0,350,0,0,0,0,0.0,18.6,a,,2.27,0.18,0.517
 479,Tyler Bindon,Bindon,Nott'm Forest,DEF,4.0,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178
-480,Morgan Gibbs-White,Gibbs-White,Nott'm Forest,MID,7.9,80,4.3,4.7,1530,4,4,2,12,13.0,146.2,a,100.0,10.13,0.54,0.83
+480,Morgan Gibbs-White,Gibbs-White,Nott'm Forest,MID,7.9,80,4.3,4.7,1530,4,4,2,12,13.1,146.2,a,100.0,10.13,0.54,0.83
 482,Callum Hudson-Odoi,Hudson-Odoi,Nott'm Forest,MID,5.7,6,0.3,0.9,89,0,0,0,0,0.1,5.9,a,100.0,1.05,0.05,0.432
 483,Dan Ndoye,Ndoye,Nott'm Forest,MID,5.4,55,4.0,3.2,961,4,1,2,5,0.4,66.4,d,25.0,10.19,0.74,0.871
 484,Omari Hutchinson,Hutchinson,Nott'm Forest,MID,5.4,0,0.0,0.0,0,0,0,0,0,0.1,0.0,u,0.0,0.0,0.0,0.178

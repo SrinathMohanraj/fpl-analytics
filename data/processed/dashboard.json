@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:31:27.203737+00:00",
+  "generated_at": "2027-01-01T10:41:40.642300+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 18,
@@ -432,16 +432,6 @@
       "value_score": 0.993
     },
     {
-      "web_name": "Vuskovic",
-      "team_name": "Brighton",
-      "position": "DEF",
-      "price_m": 5.7,
-      "total_points": 107,
-      "form": 6.0,
-      "points_per_million": 18.77,
-      "value_score": 0.991
-    },
-    {
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "MID",
@@ -452,6 +442,16 @@
       "value_score": 0.991
     },
     {
+      "web_name": "Vuskovic",
+      "team_name": "Brighton",
+      "position": "DEF",
+      "price_m": 5.7,
+      "total_points": 107,
+      "form": 6.0,
+      "points_per_million": 18.77,
+      "value_score": 0.991
+    },
+    {
       "web_name": "Elvedi",
       "team_name": "Leeds",
       "position": "DEF",
@@ -459,16 +459,6 @@
       "total_points": 75,
       "form": 6.2,
       "points_per_million": 16.3,
-      "value_score": 0.986
-    },
-    {
-      "web_name": "Hume",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 4.2,
-      "total_points": 68,
-      "form": 6.0,
-      "points_per_million": 16.19,
       "value_score": 0.986
     },
     {
@@ -492,6 +482,16 @@
       "value_score": 0.986
     },
     {
+      "web_name": "Hume",
+      "team_name": "Sunderland",
+      "position": "DEF",
+      "price_m": 4.2,
+      "total_points": 68,
+      "form": 6.0,
+      "points_per_million": 16.19,
+      "value_score": 0.986
+    },
+    {
       "web_name": "Ajayi",
       "team_name": "Hull City",
       "position": "DEF",
@@ -502,16 +502,6 @@
       "value_score": 0.985
     },
     {
-      "web_name": "O'Nien",
-      "team_name": "Sunderland",
-      "position": "DEF",
-      "price_m": 3.9,
-      "total_points": 59,
-      "form": 5.0,
-      "points_per_million": 15.13,
-      "value_score": 0.978
-    },
-    {
       "web_name": "Silva",
       "team_name": "Bournemouth",
       "position": "DEF",
@@ -519,6 +509,16 @@
       "total_points": 85,
       "form": 5.5,
       "points_per_million": 16.04,
+      "value_score": 0.978
+    },
+    {
+      "web_name": "O'Nien",
+      "team_name": "Sunderland",
+      "position": "DEF",
+      "price_m": 3.9,
+      "total_points": 59,
+      "form": 5.0,
+      "points_per_million": 15.13,
       "value_score": 0.978
     },
     {
@@ -532,16 +532,6 @@
       "value_score": 0.977
     },
     {
-      "web_name": "Trafford",
-      "team_name": "Leeds",
-      "position": "GKP",
-      "price_m": 5.3,
-      "total_points": 91,
-      "form": 4.7,
-      "points_per_million": 17.17,
-      "value_score": 0.976
-    },
-    {
       "web_name": "Egan",
       "team_name": "Hull City",
       "position": "DEF",
@@ -549,6 +539,16 @@
       "total_points": 62,
       "form": 4.0,
       "points_per_million": 15.9,
+      "value_score": 0.976
+    },
+    {
+      "web_name": "Trafford",
+      "team_name": "Leeds",
+      "position": "GKP",
+      "price_m": 5.3,
+      "total_points": 91,
+      "form": 4.7,
+      "points_per_million": 17.17,
       "value_score": 0.976
     }
   ],
@@ -3157,7 +3157,7 @@
     "squad_ids": [
       385,
       115,
-      31,
+      598,
       566,
       279,
       480,
@@ -3172,7 +3172,7 @@
       124
     ],
     "base_bank_m": 0.3,
-    "bank_m": 0.3,
+    "bank_m": 0.1,
     "sell_m": {
       "385": 5.2,
       "115": 5.4,
@@ -3191,9 +3191,19 @@
       "124": 5.9
     },
     "free_transfers": 2,
-    "applied": [],
+    "applied": [
+      {
+        "out_id": 31,
+        "out_name": "Konsa (ARS)",
+        "in_id": 598,
+        "in_name": "Elvedi (LEE)",
+        "sell_m": 4.4,
+        "buy_m": 4.6,
+        "source": "saved"
+      }
+    ],
     "notes": [],
-    "plan_file": null,
+    "plan_file": "gw19-20270101T1041.json",
     "pool": [
       {
         "id": 1,
@@ -10323,6 +10333,23 @@
       {
         "gameweek": 19,
         "rank": 11,
+        "player_id": 598,
+        "web_name": "Elvedi",
+        "position": "DEF",
+        "on_bench": false,
+        "fixtures": "EVE (H) FDR 3",
+        "expected_points": 3.97,
+        "form": 7.0,
+        "season_ppg": 4.69,
+        "threat": 0.56,
+        "minutes_security": 0.97,
+        "fixture_factor": 1.05,
+        "availability": 1.0,
+        "reason": "4.7 pts/game this season, 7.0 in last 4; average fixture"
+      },
+      {
+        "gameweek": 19,
+        "rank": 12,
         "player_id": 279,
         "web_name": "Ajayi",
         "position": "DEF",
@@ -10339,7 +10366,7 @@
       },
       {
         "gameweek": 19,
-        "rank": 12,
+        "rank": 13,
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF",
@@ -10356,7 +10383,7 @@
       },
       {
         "gameweek": 19,
-        "rank": 13,
+        "rank": 14,
         "player_id": 165,
         "web_name": "Jo\u00e3o Pedro",
         "position": "FWD",
@@ -10370,23 +10397,6 @@
         "fixture_factor": 1.05,
         "availability": 1.0,
         "reason": "7.8 pts/game this season, 5.8 in last 4; average fixture; xGI 0.42/GW; minutes at risk"
-      },
-      {
-        "gameweek": 19,
-        "rank": 14,
-        "player_id": 31,
-        "web_name": "Konsa",
-        "position": "DEF",
-        "on_bench": false,
-        "fixtures": "IPS (H) FDR 2",
-        "expected_points": 0.73,
-        "form": 0.5,
-        "season_ppg": 4.57,
-        "threat": 0.02,
-        "minutes_security": 0.25,
-        "fixture_factor": 1.2,
-        "availability": 1.0,
-        "reason": "4.6 pts/game this season, 0.5 in last 4; easy fixture; minutes at risk"
       },
       {
         "gameweek": 19,
@@ -10669,8 +10679,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 3.89,
+        "rival": "Ajayi",
+        "margin": 2.86,
         "minutes_security": 0.9,
         "availability": 1.0,
         "reason": "6.5 pts/game this season, 7.0 in last 4; easy fixture; xGI 0.46/GW"
@@ -10690,8 +10700,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 2.41,
+        "rival": "Ajayi",
+        "margin": 1.38,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "4.7 pts/game this season, 5.8 in last 4; average fixture"
@@ -10700,22 +10710,22 @@
         "gameweek": 19,
         "slot": 4,
         "role": "Start",
-        "player_id": 279,
-        "web_name": "Ajayi",
+        "player_id": 598,
+        "web_name": "Elvedi",
         "position": "DEF",
-        "fixtures": "SUN (A) FDR 3",
-        "expected_points": 2.78,
+        "fixtures": "EVE (H) FDR 3",
+        "expected_points": 3.97,
         "starts": true,
         "is_captain": false,
         "is_vice_captain": false,
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 1.03,
-        "minutes_security": 1.0,
+        "rival": "Ajayi",
+        "margin": 1.19,
+        "minutes_security": 0.97,
         "availability": 1.0,
-        "reason": "4.2 pts/game this season, 3.2 in last 4; average fixture"
+        "reason": "4.7 pts/game this season, 7.0 in last 4; average fixture"
       },
       {
         "gameweek": 19,
@@ -10732,8 +10742,8 @@
         "currently_starting": false,
         "change": "Start him",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 4.56,
+        "rival": "Ajayi",
+        "margin": 3.53,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "6.0 pts/game this season, 6.5 in last 4; easy fixture; xGI 0.76/GW"
@@ -10753,8 +10763,8 @@
         "currently_starting": false,
         "change": "Start him",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 3.2,
+        "rival": "Ajayi",
+        "margin": 2.17,
         "minutes_security": 0.8,
         "availability": 1.0,
         "reason": "5.8 pts/game this season, 6.5 in last 4; easy fixture; xGI 0.80/GW"
@@ -10774,8 +10784,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 3.18,
+        "rival": "Ajayi",
+        "margin": 2.15,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "5.9 pts/game this season, 8.0 in last 4; tough fixture; xGI 0.97/GW"
@@ -10795,8 +10805,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 2.9,
+        "rival": "Ajayi",
+        "margin": 1.87,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "4.7 pts/game this season, 3.8 in last 4; easy fixture; xGI 0.61/GW"
@@ -10816,8 +10826,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 2.69,
+        "rival": "Ajayi",
+        "margin": 1.66,
         "minutes_security": 0.9,
         "availability": 1.0,
         "reason": "3.8 pts/game this season, 7.0 in last 4; easy fixture; xGI 0.64/GW"
@@ -10837,8 +10847,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 4.97,
+        "rival": "Ajayi",
+        "margin": 3.94,
         "minutes_security": 1.0,
         "availability": 1.0,
         "reason": "7.1 pts/game this season, 8.2 in last 4; average fixture; xGI 1.01/GW"
@@ -10858,8 +10868,8 @@
         "currently_starting": true,
         "change": "",
         "borderline": false,
-        "rival": "Van Hecke",
-        "margin": 2.93,
+        "rival": "Ajayi",
+        "margin": 1.9,
         "minutes_security": 0.93,
         "availability": 1.0,
         "reason": "5.1 pts/game this season, 5.2 in last 4; average fixture; xGI 1.00/GW"
@@ -10889,6 +10899,27 @@
         "gameweek": 19,
         "slot": 13,
         "role": "Bench 1",
+        "player_id": 279,
+        "web_name": "Ajayi",
+        "position": "DEF",
+        "fixtures": "SUN (A) FDR 3",
+        "expected_points": 2.78,
+        "starts": false,
+        "is_captain": false,
+        "is_vice_captain": false,
+        "currently_starting": true,
+        "change": "Bench him",
+        "borderline": false,
+        "rival": "Elvedi",
+        "margin": 1.19,
+        "minutes_security": 1.0,
+        "availability": 1.0,
+        "reason": "4.2 pts/game this season, 3.2 in last 4; average fixture"
+      },
+      {
+        "gameweek": 19,
+        "slot": 14,
+        "role": "Bench 2",
         "player_id": 112,
         "web_name": "Van Hecke",
         "position": "DEF",
@@ -10900,16 +10931,16 @@
         "currently_starting": false,
         "change": "",
         "borderline": false,
-        "rival": "Ajayi",
-        "margin": 1.03,
+        "rival": "Elvedi",
+        "margin": 2.22,
         "minutes_security": 0.75,
         "availability": 1.0,
         "reason": "5.1 pts/game this season, 3.5 in last 4; tough fixture"
       },
       {
         "gameweek": 19,
-        "slot": 14,
-        "role": "Bench 2",
+        "slot": 15,
+        "role": "Bench 3",
         "player_id": 165,
         "web_name": "Jo\u00e3o Pedro",
         "position": "FWD",
@@ -10926,27 +10957,6 @@
         "minutes_security": 0.29,
         "availability": 1.0,
         "reason": "7.8 pts/game this season, 5.8 in last 4; average fixture; xGI 0.42/GW; minutes at risk"
-      },
-      {
-        "gameweek": 19,
-        "slot": 15,
-        "role": "Bench 3",
-        "player_id": 31,
-        "web_name": "Konsa",
-        "position": "DEF",
-        "fixtures": "IPS (H) FDR 2",
-        "expected_points": 0.73,
-        "starts": false,
-        "is_captain": false,
-        "is_vice_captain": false,
-        "currently_starting": true,
-        "change": "Bench him",
-        "borderline": false,
-        "rival": "Ajayi",
-        "margin": 2.05,
-        "minutes_security": 0.25,
-        "availability": 1.0,
-        "reason": "4.6 pts/game this season, 0.5 in last 4; easy fixture; minutes at risk"
       }
     ],
     "backtest": [
@@ -11203,8 +11213,8 @@
       "decider_better_weeks": 7,
       "decider_worse_weeks": 6,
       "same_weeks": 3,
-      "next_gw_xp_decider": 53.23,
-      "next_gw_xp_current": 44.36,
+      "next_gw_xp_decider": 54.42,
+      "next_gw_xp_current": 47.6,
       "next_gw_changes": 2
     }
   }
