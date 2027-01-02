@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:09:52.257551+00:00",
+  "generated_at": "2027-01-02T09:48:22.422840+00:00",
   "is_demo": false,
   "entry_id": 1702239,
   "current_gameweek": 19,
@@ -424,16 +424,6 @@
       "value_score": 0.993
     },
     {
-      "web_name": "Gomez",
-      "team_name": "Brighton",
-      "position": "MID",
-      "price_m": 5.1,
-      "total_points": 94,
-      "form": 5.8,
-      "points_per_million": 18.43,
-      "value_score": 0.993
-    },
-    {
       "web_name": "Justin",
       "team_name": "Leeds",
       "position": "DEF",
@@ -441,6 +431,16 @@
       "total_points": 89,
       "form": 4.7,
       "points_per_million": 19.35,
+      "value_score": 0.993
+    },
+    {
+      "web_name": "Gomez",
+      "team_name": "Brighton",
+      "position": "MID",
+      "price_m": 5.1,
+      "total_points": 94,
+      "form": 5.8,
+      "points_per_million": 18.43,
       "value_score": 0.993
     },
     {
@@ -902,7 +902,7 @@
       "price_m": 5.3,
       "total_points": 61,
       "form": 6.5,
-      "selected_by_percent": 1.9
+      "selected_by_percent": 2.0
     },
     {
       "web_name": "Elvedi",
@@ -6123,7 +6123,7 @@
         "team": "EVE",
         "pos": "MID",
         "price": 6.5,
-        "xp": 2.98,
+        "xp": 2.97,
         "fix": "AVL (H) FDR 3",
         "status": "a"
       },
@@ -6163,7 +6163,7 @@
         "team": "EVE",
         "pos": "MID",
         "price": 4.7,
-        "xp": 0.95,
+        "xp": 1.01,
         "fix": "AVL (H) FDR 3",
         "status": "a"
       },
@@ -7403,7 +7403,7 @@
         "team": "LEE",
         "pos": "DEF",
         "price": 5.0,
-        "xp": 3.55,
+        "xp": 3.54,
         "fix": "MCI (H) FDR 4",
         "status": "a"
       },
@@ -7463,7 +7463,7 @@
         "team": "LEE",
         "pos": "MID",
         "price": 5.6,
-        "xp": 1.07,
+        "xp": 1.05,
         "fix": "MCI (H) FDR 4",
         "status": "a"
       },
@@ -7553,7 +7553,7 @@
         "team": "LEE",
         "pos": "FWD",
         "price": 6.6,
-        "xp": 4.8,
+        "xp": 4.78,
         "fix": "MCI (H) FDR 4",
         "status": "a"
       },
@@ -10220,14 +10220,14 @@
         "position": "FWD",
         "on_bench": false,
         "fixtures": "MCI (H) FDR 4",
-        "expected_points": 4.8,
+        "expected_points": 4.78,
         "form": 7.75,
         "season_ppg": 5.42,
-        "threat": 4.86,
+        "threat": 4.76,
         "minutes_security": 0.93,
         "fixture_factor": 0.9,
         "availability": 1.0,
-        "reason": "5.4 pts/game this season, 7.8 in last 4; tough fixture; xGI 1.22/GW"
+        "reason": "5.4 pts/game this season, 7.8 in last 4; tough fixture; xGI 1.19/GW"
       },
       {
         "gameweek": 20,
@@ -10905,7 +10905,7 @@
         "web_name": "Calvert-Lewin",
         "position": "FWD",
         "fixtures": "MCI (H) FDR 4",
-        "expected_points": 4.8,
+        "expected_points": 4.78,
         "starts": true,
         "is_captain": true,
         "is_vice_captain": false,
@@ -10913,10 +10913,10 @@
         "change": "",
         "borderline": false,
         "rival": "Tzolis",
-        "margin": 2.46,
+        "margin": 2.44,
         "minutes_security": 0.93,
         "availability": 1.0,
-        "reason": "5.4 pts/game this season, 7.8 in last 4; tough fixture; xGI 1.22/GW"
+        "reason": "5.4 pts/game this season, 7.8 in last 4; tough fixture; xGI 1.19/GW"
       },
       {
         "gameweek": 20,
@@ -11278,8 +11278,8 @@
       "decider_better_weeks": 7,
       "decider_worse_weeks": 6,
       "same_weeks": 3,
-      "next_gw_xp_decider": 36.4,
-      "next_gw_xp_current": 33.49,
+      "next_gw_xp_decider": 36.38,
+      "next_gw_xp_current": 33.47,
       "next_gw_changes": 3
     }
   }
